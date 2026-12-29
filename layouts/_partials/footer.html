@@ -1,0 +1,7 @@
+<footer class="site-footer">
+  <p>{{ i18n "licence" }}</p>
+  <nav aria-label="{{ i18n "footernav" }}">
+    <a href="{{ site.Params.repo }}">GitHub</a>
+    {{- with site.GetPage "imprint" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+  </nav>
+</footer>

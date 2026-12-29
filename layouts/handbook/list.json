@@ -1,0 +1,1 @@
+{{- $out := slice }}{{ range .RegularPages }}{{ $out = $out | append (dict "title" .LinkTitle "url" .RelPermalink "text" (.Plain | htmlUnescape | strings.TrimSpace)) }}{{ end }}{{ $out | jsonify }}

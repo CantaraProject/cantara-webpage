@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{- $h := .Params }}
+{{- $dawn := resources.Get "img/dawn.jpg" }}
+{{- $webp := $dawn.Process "webp q82" }}
+<section class="hero" style="--dawn:url('{{ $webp.RelPermalink }}')">
+  <img class="logo" src="{{ (resources.Get "img/cantara-logo.svg").RelPermalink }}" width="112" height="112" alt="Cantara-Logo">
+  <h1>Cantara</h1>
+  <p class="lead">{{ $h.lead }}</p>
+  <p class="actions">
+    <a class="button primary" href="{{ (site.GetPage "download").RelPermalink }}">{{ i18n "download" }}</a>
+    <a class="button" href="#live">{{ i18n "try" }}</a>
+  </p>
+  <p class="small">{{ $h.platforms }}</p>
+</section>
+
+<section class="film">
+  <video controls preload="none" playsinline poster="{{ (resources.Get "img/poster.jpg").RelPermalink }}" width="1920" height="1080" aria-label="{{ $h.film.title }}">
+    <source src="{{ "media/cantara-demo.mp4" | relURL }}" type="video/mp4">
+    <a href="{{ "media/cantara-demo.mp4" | relURL }}">{{ $h.film.title }}</a>
+  </video>
+  <p>{{ $h.film.text }}</p>
+</section>
+
+<div class="intro prose">{{ .Content }}</div>
+
+{{- range $i, $f := $h.features }}
+<section class="feature{{ with $f.class }} {{ . }}{{ end }}">
+  <div>
+    <h2>{{ $f.title }}</h2>
+    {{ $f.text | $.Page.RenderString (dict "display" "block") }}
+    {{- with $f.link }}<p><a href="{{ (site.GetPage .page).RelPermalink }}">{{ .label }}</a></p>{{ end }}
+  </div>
+  {{- $src := printf "img/shots/%s/%s.webp" site.Params.shots $f.image }}
+  {{- if eq $f.image "devices" }}{{ $src = "img/devices.webp" }}{{ end }}
+  {{ partial "img.html" (dict "src" $src "alt" $f.alt "sizes" "(min-width: 60rem) 40rem, 100vw") }}
+</section>
+{{- end }}
+
+<section class="live" id="live">
+  <h2>{{ $h.live.title }}</h2>
+  <p>{{ $h.live.text }}</p>
+  <div class="stage" data-demo="{{ site.Params.demo }}" data-title="{{ $h.live.title }}">
+    {{ partial "img.html" (dict "src" (printf "img/shots/%s/%s.webp" site.Params.shots "home") "alt" $h.live.alt "sizes" "(min-width: 76rem) 72rem, 100vw") }}
+    <button type="button" class="button primary" hidden>{{ $h.live.button }}</button>
+  </div>
+  <p class="small">{{ $h.live.note }} <a href="{{ site.Params.demo }}" target="_blank" rel="noopener">{{ $h.live.tab }}</a></p>
+</section>
+
+<section class="closing">
+  <h2>{{ $h.closing.title }}</h2>
+  {{ $h.closing.text | .RenderString (dict "display" "block") }}
+  <p class="actions">
+    <a class="button primary" href="{{ (site.GetPage "handbook/quick-start").RelPermalink }}">{{ $h.closing.start }}</a>
+    <a class="button" href="{{ (site.GetPage "handbook").RelPermalink }}">{{ $h.closing.handbook }}</a>
+  </p>
+</section>
+{{ end }}

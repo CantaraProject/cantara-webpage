@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Cantara</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{- if eq .Permalink ("de/" | absURL) }}
+  <script>
+    var zh = /^zh/i.test((navigator.languages || [navigator.language])[0] || "");
+    location.replace(zh ? {{ "zh/" | relURL }} : {{ "de/" | relURL }});
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ .Permalink }}"></noscript>
+  {{- else }}
+  <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+  {{- end }}
+</head>
+<body><p><a href="{{ "de/" | relURL }}">Deutsch</a> · <a href="{{ "zh/" | relURL }}">中文</a></p></body>
+</html>

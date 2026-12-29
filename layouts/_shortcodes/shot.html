@@ -1,0 +1,8 @@
+{{- /* Bildschirmfoto mit nummerierten roten Markierungen. Der Inhalt ist die
+       nummerierte Liste, die sie erklärt. */ -}}
+<figure class="shot{{ with .Get "class" }} {{ . }}{{ end }}">
+  {{ partial "img.html" (dict "src" (printf "img/shots/%s/%s.webp" site.Params.shots (.Get "name")) "alt" (.Get "alt")) }}
+  {{- with .Inner | strings.TrimSpace }}
+  <figcaption>{{ . | $.Page.RenderString (dict "display" "block") }}</figcaption>
+  {{- end }}
+</figure>

@@ -1,0 +1,35 @@
+{{- $root := .FirstSection -}}
+<div class="handbook">
+  <aside class="chapters">
+    <details open>
+      <summary>{{ i18n "chapters" }}</summary>
+      <form class="search" role="search" data-index="{{ ($root.OutputFormats.Get "json").RelPermalink }}" data-none="{{ i18n "noresults" }}">
+        <input type="search" placeholder="{{ i18n "search" }}" aria-label="{{ i18n "search" }}" autocomplete="off">
+        <ol class="results" aria-live="polite" hidden></ol>
+      </form>
+      {{- $here := . }}
+      {{- range $part := seq 1 5 }}
+      <p class="part">{{ i18n (printf "part_%d" $part) }}</p>
+      <ul>
+        {{- range where $root.RegularPages "Params.part" $part }}
+        <li><a href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a></li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </details>
+  </aside>
+  <article class="prose">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    {{- if .IsPage }}
+    <nav class="pager" aria-label="{{ i18n "pager" }}">
+      {{- $pages := $root.RegularPages }}
+      {{- with $pages.Next . }}<a rel="prev" href="{{ .RelPermalink }}"><small>{{ i18n "prev" }}</small>{{ .LinkTitle }}</a>{{ end }}
+      {{- with $pages.Prev . }}<a rel="next" href="{{ .RelPermalink }}"><small>{{ i18n "next" }}</small>{{ .LinkTitle }}</a>{{ end }}
+    </nav>
+    {{- end }}
+  </article>
+  {{- if and .IsPage (gt (len .Fragments.Headings) 0) }}
+  <aside class="toc"><p>{{ i18n "onpage" }}</p>{{ .TableOfContents }}</aside>
+  {{- end }}
+</div>

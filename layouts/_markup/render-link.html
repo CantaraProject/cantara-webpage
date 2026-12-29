@@ -1,0 +1,9 @@
+{{- /* Links auf andere Seiten werden als ref geschrieben: [Text](handbook/songs) */ -}}
+{{- $u := urls.Parse .Destination }}{{ $href := .Destination }}
+{{- if and (not $u.IsAbs) (not (hasPrefix .Destination "#")) (not (hasPrefix .Destination "mailto:")) }}
+{{- $p := site.GetPage $u.Path }}
+{{- if not $p }}{{ errorf "%s: Link ohne Ziel: %s" .Page.Path .Destination }}{{ else }}
+{{- $href = $p.RelPermalink }}{{ with $u.Fragment }}{{ $href = printf "%s#%s" $href . }}{{ end }}{{ end }}
+{{- end -}}
+<a href="{{ $href | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /**/ -}}
