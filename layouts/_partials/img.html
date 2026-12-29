@@ -1,5 +1,7 @@
-{{- /* Bild aus assets/ in zwei Breiten. Erwartet: src, alt, sizes, optional eager. */ -}}
+{{- /* Bild aus assets/ in zwei Breiten. Erwartet: src, alt, sizes, optional eager.
+       Gibt es ein Bildschirmfoto in einer Sprache nicht, erscheint das englische. */ -}}
 {{- $img := resources.Get .src }}
+{{- if not $img }}{{ $img = resources.Get (replaceRE "img/shots/[^/]+/" "img/shots/en/" .src) }}{{ end }}
 {{- if not $img }}{{ errorf "Bild fehlt: %s" .src }}{{ end }}
 {{- $small := $img }}{{ if gt $img.Width 1000 }}{{ $small = $img.Resize "1000x webp q80" }}{{ end -}}
 <img src="{{ $img.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $img.RelPermalink }} {{ $img.Width }}w" sizes="{{ .sizes | default "(min-width: 60rem) 46rem, 100vw" }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"{{ if not .eager }} loading="lazy"{{ end }}>

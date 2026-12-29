@@ -11,13 +11,13 @@ part: 5
 ### 列表中找不到某首诗歌
 
 - 检查[扩展名](handbook/repositories#filetypes)。`.txt` 文件不会被识别。
-- 在 *Settings → Repositories* 中单击 *Refresh repositories*。
+- 在 *设置 → 存储库* 中单击 *刷新存储库*。
 - 如果文件在六层以上的子文件夹中，Cantara 找不到它。
 - 在 Android 上，Cantara 需要[访问所有文件的权限](handbook/installation#android)。
 
 ### 没有“New element”，或无法使用
 
-Cantara 需要可以写入的位置，请添加电脑上的一个文件夹作为诗歌库。公共的浏览器版不能新建内容。
+Cantara 需要可以写入的位置，请添加电脑上的一个文件夹作为存储库。公共的浏览器版不能新建内容。
 
 ### 视频一直黑屏
 
@@ -31,7 +31,7 @@ Cantara 需要可以写入的位置，请添加电脑上的一个文件夹作为
 
 ### 之后才连接投影仪
 
-在屏幕设置中单击 *Refresh*。如果演示已经开始，单击 *Apply now* 移动窗口。
+在屏幕设置中单击 *刷新*。如果演示已经开始，单击 *立即应用* 移动窗口。
 
 ## 网络
 
@@ -61,7 +61,7 @@ Cantara 需要可以写入的位置，请添加电脑上的一个文件夹作为
 | Linux | `~/.config/cantara` |
 | Linux（Flatpak） | `~/.var/app/app.cantara.Cantara/config/cantara` |
 
-文件名是 `settings.json`。复制之前请先退出 Cantara。诗歌不在这里，而在您的诗歌库中。
+文件名是 `settings.json`。复制之前请先退出 Cantara。诗歌不在这里，而在您的存储库中。
 
 ### Cantara 提示无法读取设置
 
@@ -69,4 +69,4 @@ Cantara 需要可以写入的位置，请添加电脑上的一个文件夹作为
 
 ## 日志
 
-如果问题一直存在，请在 *Settings → About the program* 中单击 *Save the log…* 保存日志，并[报告问题](help)。
+如果问题一直存在，请在 *设置 → 关于本程序* 中单击 *保存日志…* 保存日志，并[报告问题](help)。

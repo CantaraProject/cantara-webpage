@@ -81,3 +81,15 @@ if (search) {
     }
   });
 }
+
+// Sprachauswahl: ein Klick daneben oder Escape schließt sie.
+const langs = document.querySelector('.langs');
+document.addEventListener('click', (event) => {
+  if (!langs.contains(event.target)) langs.open = false;
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && langs.open) {
+    langs.open = false;
+    langs.querySelector('summary').focus();
+  }
+});

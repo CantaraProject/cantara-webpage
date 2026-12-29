@@ -82,7 +82,11 @@ Gegenüber dem installierten Programm gelten diese Einschränkungen:
 
 Die Browser-Version, die ein [Cantara-Server](handbook/server-use) ausliefert, kann mehr. Sie arbeitet mit den Bibliotheken dieses Servers und speichert Änderungen dort.
 
-## Selbst übersetzen
+## Sprache der Oberfläche {#sprache}
+
+Cantara richtet sich nach der Sprache Ihres Systems. Eine andere wählen Sie unter *Einstellungen → Benutzeroberfläche*. Die Änderung gilt sofort und betrifft Ihre Lieder nicht.
+
+## Selbst kompilieren
 
 Wer Cantara aus dem Quellcode bauen möchte, braucht eine aktuelle Rust-Version:
 

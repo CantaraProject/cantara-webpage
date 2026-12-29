@@ -82,6 +82,10 @@ Compared with the installed program, these limits apply:
 
 The browser version provided by a [Cantara server](handbook/server-use) can do more. It works with the libraries on that server and saves changes there.
 
+## Language of the interface {#language}
+
+Cantara uses the language of your system. To choose another one, open *Settings → User interface*. The change takes effect at once and does not affect your songs.
+
 ## Building it yourself
 
 To build Cantara from source, you need a current version of Rust:

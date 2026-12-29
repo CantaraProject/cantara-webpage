@@ -40,7 +40,7 @@
   <h2>{{ $h.live.title }}</h2>
   <p>{{ $h.live.text }}</p>
   <div class="stage" data-demo="{{ site.Params.demo }}" data-title="{{ $h.live.title }}">
-    {{ partial "img.html" (dict "src" (printf "img/shots/%s/%s.webp" site.Params.shots "home") "alt" $h.live.alt "sizes" "(min-width: 76rem) 72rem, 100vw") }}
+    {{ partial "img.html" (dict "src" (printf "img/shots/%s/%s.webp" site.Params.shots "plain-selection") "alt" $h.live.alt "sizes" "(min-width: 76rem) 72rem, 100vw") }}
     <button type="button" class="button primary" hidden>{{ $h.live.button }}</button>
   </div>
   <p class="small">{{ $h.live.note }} <a href="{{ site.Params.demo }}" target="_blank" rel="noopener">{{ $h.live.tab }}</a></p>

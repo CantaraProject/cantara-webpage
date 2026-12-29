@@ -20,6 +20,6 @@ Three things help: what you did, what you expected, and what happened instead. P
 ## Contributing
 
 - **Contribute songs:** The public collections [hymns-de](https://github.com/CantaraProject/hymns-de) and [hymns-en](https://github.com/CantaraProject/hymns-en) contain songs in the public domain. You can have a collection of your own added to the [directory of collections](https://github.com/CantaraProject/song-repository-directory).
-- **Translate:** The interface is available in English and German so far. All texts are in the `locales` folder of the [source code](https://github.com/CantaraProject/Cantara).
+- **Translate:** The interface is available in 31 languages, and corrections from native speakers are welcome. The translations are in the `translations` folder of the [source code](https://github.com/CantaraProject/Cantara), the English and German originals in `locales`.
 - **Program:** Cantara 3 is written in Rust with the Dioxus framework. The file [CONTRIBUTING.md](https://github.com/CantaraProject/Cantara/blob/master/CONTRIBUTING.md) describes how changes are checked.
 - **Spread the word:** Tell other churches about Cantara.

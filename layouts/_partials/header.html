@@ -9,9 +9,15 @@
     <a href="{{ .RelPermalink }}"{{ if or (eq $here .) ($here.IsDescendant .) }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
     {{- end }}{{ end }}
   </nav>
-  <div class="langs">
-    {{- range .AllTranslations }}
-    <a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}"{{ if eq .Language site.Language }} aria-current="true"{{ end }}>{{ .Language.Label }}</a>
-    {{- end }}
-  </div>
+  <details class="langs">
+    <summary aria-label="{{ i18n "language" }}: {{ site.Language.Label }}">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c5 5 5 13.4 0 18.4M12 2.8c-5 5-5 13.4 0 18.4"/></svg>
+      {{ site.Language.Label }}
+    </summary>
+    <ul>
+      {{- range .AllTranslations }}
+      <li><a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}"{{ if eq .Language site.Language }} aria-current="true"{{ end }}>{{ .Language.Label }}</a></li>
+      {{- end }}
+    </ul>
+  </details>
 </header>

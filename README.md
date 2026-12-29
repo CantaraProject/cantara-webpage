@@ -1,6 +1,6 @@
 # Webseite für Cantara 3
 
-Startseite und Handbuch von [Cantara 3](https://github.com/CantaraProject/Cantara) auf Englisch, Deutsch und Chinesisch. Unter der Startadresse öffnet sich die Sprache, die im Browser eingestellt ist, sonst Englisch. Die Seite wird mit [Hugo](https://gohugo.io) aus Markdown-Dateien erzeugt und braucht weder ein fremdes Theme noch Node.js.
+Startseite und Handbuch von [Cantara 3](https://github.com/CantaraProject/Cantara) in zehn Sprachen: Englisch, Deutsch, Spanisch, Portugiesisch, Französisch, Ukrainisch, Russisch, Arabisch, Farsi und Chinesisch. Unter der Startadresse öffnet sich die Sprache, die im Browser eingestellt ist, sonst Englisch. Die Seite wird mit [Hugo](https://gohugo.io) aus Markdown-Dateien erzeugt und braucht weder ein fremdes Theme noch Node.js.
 
 ## Lokal ansehen
 
@@ -16,10 +16,10 @@ Die Seite steht dann unter <http://localhost:1313>. `hugo` ohne weitere Angaben 
 
 | Pfad | Inhalt |
 |---|---|
-| `content/en`, `content/de`, `content/zh` | alle Texte, das Handbuch unter `handbook/` |
+| `content/<sprache>` | alle Texte, das Handbuch unter `handbook/` |
 | `i18n/` | kurze Beschriftungen wie „Nächstes Kapitel“ |
 | `layouts/`, `assets/css`, `assets/js` | Vorlagen, Gestaltung, Suche |
-| `assets/img/shots/de`, `…/en` | Bildschirmfotos für das Handbuch |
+| `assets/img/shots/<sprache>` | Bildschirmfotos für das Handbuch |
 | `static/media` | Vorführvideo |
 | `hugo.toml` | Sprachen, Adressen und Einstellungen |
 
@@ -50,11 +50,13 @@ Ein Bildschirmfoto mit Erklärung der roten Nummern:
 {{< /shot >}}
 ```
 
-Die Markierungen gehören zum Bild. Die Startseite verwendet eigene Bilder ohne Markierungen (`plain-…`). Ändert sich ein Bild, ist es unter gleichem Namen in `shots/de` und `shots/en` zu ersetzen.
+Die Markierungen gehören zum Bild. Die Startseite verwendet eigene Bilder ohne Markierungen (`plain-…`). Ändert sich ein Bild, ist es unter gleichem Namen in jedem Sprachordner von `shots` zu ersetzen. Fehlt ein Bild in einer Sprache, erscheint das englische. Das gilt für `slide` (nur Liedtext) und `share` (aus dem englischen Vorführvideo).
+
+Schräg gesetzte Namen wie `*Einstellungen*` stehen so in der Oberfläche von Cantara. Ändert sich dort eine Übersetzung, muss auch das Handbuch angepasst werden.
 
 ## Eine Sprache hinzufügen
 
-1. In `hugo.toml` einen Abschnitt `[languages.xx]` nach dem Muster der vorhandenen anlegen. `shots` bestimmt, ob deutsche oder englische Bildschirmfotos erscheinen.
+1. In `hugo.toml` einen Abschnitt `[languages.xx]` nach dem Muster der vorhandenen anlegen. `shots` nennt den Ordner mit den Bildschirmfotos. Sprachen, die von rechts nach links geschrieben werden, brauchen zusätzlich `direction = "rtl"`.
 2. `i18n/en.toml` nach `i18n/xx.toml` kopieren und übersetzen.
 3. `content/en` nach `content/xx` kopieren und übersetzen. Die Dateinamen bleiben gleich, damit die Sprachauswahl die passende Seite findet.
 
