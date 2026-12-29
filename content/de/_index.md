@@ -1,24 +1,24 @@
 ---
 title: Cantara
-lead: Ein Programm, mit dem Gemeinden Lieder, Noten und Predigtfolien vorbereiten und im Gottesdienst zeigen.
-platforms: Für Windows, macOS, Linux und Android. Kostenlos und quelloffen.
+lead: Ein Programm für die umfassende Darstellung von Liedern, Noten und Präsentationen in christlichen Gemeinden.
+platforms: Cantara ist eine kostenlose und quelloffene Software für Linux, Windows, macOS und Android.
 film:
   title: Vorführung von Cantara 3
   text: Der Film zeigt in 81 Sekunden, wie eine Präsentation entsteht und auf mehreren Geräten zugleich läuft. Er hat Musik und englische Untertitel.
 features:
-  - title: Der Ablauf entsteht durch Anklicken
+  - title: Unkompliziertes Zusammenstellen von Gottesdienstabläufen
     image: plain-selection
     alt: Auswahlfenster mit Liederliste, Ablauf und Einstellungen
     text: |
-      Links steht Ihre Liedersammlung, daneben der Ablauf des Gottesdienstes. Ein Klick übernimmt ein Lied, die Reihenfolge ändern Sie durch Ziehen. Das Suchfeld kennt auch die Liedtexte und die Nummern im Gesangbuch.
+      Wählen Sie Elemente (Lieder, Präsentationen, Videos) aus der linken Spalte aus, rechts daneben sehen Sie den geplanten Ablauf des Gottesdienstes. Die Reihenfolge ändern Sie durch Ziehen. Die Volltextsuche unterstützt auch Tags und Metainformationen (wie zum Beispiel Liednummern aus dem Gesangbuch).
 
-      Bilder, Videos, PDF-Dateien und Präsentationen aus PowerPoint oder LibreOffice reihen Sie genauso ein wie Lieder.
-    link: {page: handbook/quick-start, label: Die erste Präsentation Schritt für Schritt}
-  - title: Vorn steht der Text, bei Ihnen der Überblick
+      Neben Liedern werden auch Bilder, Videos, PDF-Dateien und Präsentationen aus PowerPoint oder LibreOffice unterstützt.
+    link: {page: handbook/quick-start, label: Die erste Präsentation Schritt für Schritt erklärt}
+  - title: Verschiedene Darstellungsformen der Präsentationen für einen umfassenden Überblick
     image: plain-console
     alt: Moderatorenkonsole mit Liedtext, Live-Vorschau und Steuerung
     text: |
-      Während der Beamer die Folie zeigt, sehen Sie auf Ihrem eigenen Bildschirm den ganzen Text, eine Vorschau und alle Elemente des Ablaufs. Wird ein Lied spontan gewünscht, nehmen Sie es in die laufende Präsentation auf.
+      Während der Beamer die Folie zeigt, sehen Sie auf Ihrem eigenen Bildschirm den ganzen Text, die Noten, eine Vorschau und alle Elemente des Ablaufs. Wird ein Lied spontan gewünscht, nehmen Sie es in die laufende Präsentation auf.
     link: {page: handbook/presenting, label: Präsentieren und steuern}
   - title: Musiker lesen die Noten auf ihrem eigenen Gerät
     image: plain-team
@@ -26,7 +26,7 @@ features:
     text: |
       Die Mitarbeiteransicht öffnet sich im Browser eines Tablets oder Telefons. Sie folgt der Präsentation oder lässt sich frei durchblättern, und jeder stellt die Größe ein, die er braucht.
 
-      Cantara transponiert Lieder in eine andere Tonart und zeigt die Melodie auf Wunsch in chinesischer Ziffernnotation (Jianpu).
+      Cantara transponiert Lieder in eine andere Tonart und unterstützt verschiedene Notationsformen (westliche Notation, chinesische Ziffernnotation).
     link: {page: handbook/network, label: Andere Geräte einbinden}
   - title: Eine Präsentation, viele Bildschirme
     image: devices
