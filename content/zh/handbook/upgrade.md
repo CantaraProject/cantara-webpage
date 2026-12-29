@@ -30,7 +30,7 @@ Cantara 2 保存的 `.songtex` 和 `.json` 流程文件，可以用 *Import...* 
 |---|---|
 | 一个诗歌文件夹 | 任意多个[诗歌库](handbook/repositories) |
 | 一种演示样式 | 多个[外观设计](handbook/designs)和[诗歌幻灯片设置](handbook/song-slides) |
-| 诗歌信息中写 `{author}` | `{{author}}` |
-| `{%author%}词：{author}{%end%}` | `{{#if author}}词：{{author}}{{/if}}` |
+| 诗歌信息中写 `{author}`（视版本而定） | `{{author}}` |
+| `{%author%}词：{author}{%end%}`（视版本而定） | `{{#if author}}词：{{author}}{{/if}}` |
 | 用第二个窗口控制 | [演示控制台](handbook/presenting#console)，也可以用手机控制 |
-| 只有诗歌和图片 | 另有 PDF、PowerPoint、视频和 Markdown |
+| 只有诗歌 | 另有图片、PDF、PowerPoint、视频和 Markdown |

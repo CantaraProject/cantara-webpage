@@ -30,7 +30,7 @@ Gespeicherte Abläufe aus Cantara 2 mit den Endungen `.songtex` und `.json` öff
 |---|---|
 | ein Song-Repository-Ordner | beliebig viele [Quellen](handbook/repositories) |
 | ein Präsentationsstil | mehrere [Designs](handbook/designs) und [Liedfolieneinstellungen](handbook/song-slides) |
-| `{author}` in der Metadatenzeile (je nach Version)| `{{author}}` |
-| `{%author%}Autor: {author}{%end%}` (je nach Version)| `{{#if author}}Autor: {{author}}{{/if}}` |
+| `{author}` in der Metadatenzeile (je nach Version) | `{{author}}` |
+| `{%author%}Autor: {author}{%end%}` (je nach Version) | `{{#if author}}Autor: {{author}}{{/if}}` |
 | zweites Fenster zur Steuerung | [Moderatorenkonsole](handbook/presenting#konsole), auch vom Telefon aus |
 | nur Lieder | zusätzlich Bilder, PDF, PowerPoint, Videos und Markdown |

@@ -1,32 +1,32 @@
 ---
 title: Cantara
-lead: 帮助教会准备诗歌、乐谱和讲道幻灯片，并在聚会中投影的软件。
-platforms: 支持 Windows、macOS、Linux 和 Android，免费且开放源代码。
+lead: 为基督教会全面呈现诗歌、乐谱和演示文稿的软件。
+platforms: Cantara 是免费的开源软件，支持 Linux、Windows、macOS 和 Android。
 film:
   title: Cantara 3 演示视频
   text: 视频长 81 秒，展示如何准备一场演示，并让它同时出现在多台设备上。视频配有音乐和英文字幕。
 features:
-  - title: 点选诗歌，排好聚会流程
+  - title: 轻松编排聚会流程
     image: plain-selection
     alt: 选择窗口，包含诗歌列表、聚会流程和选项
     text: |
-      左边是诗歌库，旁边是本次聚会的流程。单击诗歌即可加入，拖动即可调整顺序。搜索框不仅查找歌名，也查找歌词和诗歌本编号。
+      在左栏选择内容（诗歌、演示文稿、视频），右边就是本次聚会的流程。拖动即可调整顺序。全文搜索也支持标签和诗歌信息，例如诗歌本中的编号。
 
-      图片、视频、PDF 以及 PowerPoint 或 LibreOffice 的演示文稿，也用同样的方法加入流程。
-    link: {page: handbook/quick-start, label: 一步步完成第一场演示}
-  - title: 会众看歌词，操作者看全局
+      除了诗歌，还支持图片、视频、PDF 文件以及 PowerPoint 或 LibreOffice 的演示文稿。
+    link: {page: handbook/quick-start, label: 逐步讲解第一场演示}
+  - title: 多种显示方式，全面掌握演示
     image: plain-console
     alt: 演示控制台，包含歌词、实时预览和控制按钮
     text: |
-      投影仪显示当前幻灯片时，您自己的屏幕上会显示完整歌词、预览和流程中的所有内容。如果临时要加唱一首诗歌，可以直接加进正在进行的演示。
+      投影仪显示当前幻灯片时，您自己的屏幕上会显示完整歌词、乐谱、预览和流程中的所有内容。如果临时要加唱一首诗歌，可以直接加进正在进行的演示。
     link: {page: handbook/presenting, label: 演示与控制}
   - title: 乐手在自己的设备上看谱
     image: plain-team
     alt: 同工视图，显示乐谱和各节歌词
     text: |
-      同工视图可以在平板或手机的浏览器中打开。它可以跟随演示翻页，也可以自由翻阅，每个人都能调到适合自己的大小。
+      同工视图可以在平板或手机的浏览器中打开。它可以跟随演示翻页，也可以自由翻阅，每个人都能调到适合自己的大小。乐谱可以紧凑显示，各节歌词排在同一旋律下面，也可以按演唱顺序依次展开。
 
-      Cantara 可以为诗歌移调，也可以用简谱显示旋律。
+      Cantara 可以为诗歌移调，并支持不同的记谱方式（五线谱和简谱）。
     link: {page: handbook/network, label: 连接其他设备}
   - title: 一场演示，多个屏幕
     image: devices

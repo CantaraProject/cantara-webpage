@@ -1,0 +1,56 @@
+---
+title: Cantara
+lead: A complete way to present songs, sheet music and presentations in Christian churches.
+platforms: Cantara is free, open-source software for Linux, Windows, macOS and Android.
+film:
+  title: Cantara 3 demonstration
+  text: In 81 seconds, the film shows how a presentation is put together and runs on several devices at once. It has music and English captions.
+features:
+  - title: Put together the order of service with ease
+    image: plain-selection
+    alt: Selection window with the song list, the running order and the options
+    text: |
+      Choose elements (songs, presentations, videos) from the column on the left. Next to it you see the running order planned for the service, which you rearrange by dragging. The full-text search also covers tags and song details, such as the number in a hymnal.
+
+      Besides songs, Cantara supports pictures, videos, PDF files and presentations from PowerPoint or LibreOffice.
+    link: {page: handbook/quick-start, label: Your first presentation explained step by step}
+  - title: Different views of the presentation keep you in the picture
+    image: plain-console
+    alt: Presenter console with lyrics, live preview and controls
+    text: |
+      While the projector shows the slide, your own screen shows the full lyrics, the notes, a preview and every element of the running order. If someone asks for a song on the spur of the moment, you add it to the running presentation.
+    link: {page: handbook/presenting, label: Presenting and controlling}
+  - title: Musicians read the notes on their own device
+    image: plain-team
+    alt: Team view with notes and all verses
+    text: |
+      The team view opens in the browser of a tablet or phone. It follows the presentation or can be paged through freely, and everyone sets the size they need. The notes appear in compact form, with all verses under one melody, or written out one after the other, just as they are sung.
+
+      Cantara transposes songs into another key and supports different kinds of notation (Western staff notation and Chinese numbered notation).
+    link: {page: handbook/network, label: Connect other devices}
+  - title: One presentation, many screens
+    image: devices
+    alt: Projector, stage monitor, two phones, a tablet and a laptop showing the same presentation
+    class: wide
+    text: |
+      The projector shows the slides for the congregation, while a monitor on the stage adds the next slide and the time. On the local network, a browser is all this takes.
+
+      With a Cantara server of your own, it reaches beyond the building. The server also looks after a church's shared song collection and the services it has planned.
+live:
+  title: Try Cantara in the browser
+  text: The browser version contains several hundred songs in the public domain and runs without installation. Put together a running order and start the presentation. It opens in a new tab.
+  alt: Cantara's selection window with three songs in the running order
+  button: Start Cantara here
+  note: Starting it loads data from GitHub Pages. Some features exist only in the installed program, among them presenting over the network and editing your own files.
+  tab: Open in a separate tab
+closing:
+  title: Where to go from here
+  text: |
+    The handbook begins with the most common case, a presentation with a few songs. Later chapters cover designs of your own, songs in several languages, stage monitors and running a server.
+
+    Have you been using Cantara 2? Cantara 3 takes over your settings when it first starts. The chapter [Moving from Cantara 2](handbook/upgrade) has the details.
+  start: Go to the quick start
+  handbook: Open the handbook
+---
+
+Cantara is developed by volunteers who use it in their own services. Version 3 has been rewritten from the ground up and is still being tested: preview versions appear regularly, and individual features may change before the final release.

@@ -50,7 +50,18 @@ Die Mitarbeiteransicht ist für alle gedacht, die spielen und singen. Sie steuer
 3. Die Größe stellt jeder für sich ein. Das Gerät merkt sie sich.
 {{< /shot >}}
 
-Dazwischen wählen Sie, was zu sehen ist: *Noten*, *Text*, *Folien* oder die *Übersicht*. Noten gibt es *Kompakt*, also jede Melodie einmal mit allen Strophen darunter, oder *Wie gesungen* mit allen Wiederholungen.
+Dazwischen wählen Sie, was zu sehen ist: *Noten*, *Text*, *Folien* oder die *Übersicht*.
+
+### Noten kompakt oder nacheinander {#notendarstellung}
+
+Für die Noten gibt es zwei Darstellungen:
+
+{{< shot name="team-notes" alt="Mitarbeiteransicht in der Darstellung Wie gesungen, die aktuelle Strophe ist rot umrandet" >}}
+1. *Kompakt* zeigt jede Melodie nur einmal, mit allen Strophen darunter, wie in einem Gesangbuch. Das Lied braucht wenig Platz, und Sie müssen kaum blättern.
+2. *Wie gesungen* schreibt alle Strophen und Refrains nacheinander aus, mit allen Wiederholungen. Unter den Noten steht immer nur der Text, der gerade an der Reihe ist.
+{{< /shot >}}
+
+*Kompakt* passt, wenn Sie das Lied kennen und den Überblick behalten möchten. *Wie gesungen* ist bequemer bei vielen Strophen oder einem ungewohnten Ablauf, weil Sie nur von oben nach unten lesen. In beiden Darstellungen hebt die Synchronisierung hervor, was gerade gesungen wird. Auf schmalen Bildschirmen stehen beide in einem gemeinsamen Auswahlfeld, zum Beispiel als *Noten · Kompakt*.
 
 Auf dem Computer mit Cantara öffnen Sie die Ansicht über *Mitarbeiteransicht öffnen*. Solange keine Präsentation läuft, zeigt sie dort den aktuellen Ablauf und eignet sich damit auch für die Probe.
 

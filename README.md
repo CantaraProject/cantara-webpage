@@ -1,6 +1,6 @@
 # Webseite für Cantara 3
 
-Startseite und Handbuch von [Cantara 3](https://github.com/CantaraProject/Cantara) auf Deutsch und Chinesisch. Die Seite wird mit [Hugo](https://gohugo.io) aus Markdown-Dateien erzeugt und braucht weder ein fremdes Theme noch Node.js.
+Startseite und Handbuch von [Cantara 3](https://github.com/CantaraProject/Cantara) auf Englisch, Deutsch und Chinesisch. Unter der Startadresse öffnet sich die Sprache, die im Browser eingestellt ist, sonst Englisch. Die Seite wird mit [Hugo](https://gohugo.io) aus Markdown-Dateien erzeugt und braucht weder ein fremdes Theme noch Node.js.
 
 ## Lokal ansehen
 
@@ -16,7 +16,7 @@ Die Seite steht dann unter <http://localhost:1313>. `hugo` ohne weitere Angaben 
 
 | Pfad | Inhalt |
 |---|---|
-| `content/de`, `content/zh` | alle Texte, das Handbuch unter `handbook/` |
+| `content/en`, `content/de`, `content/zh` | alle Texte, das Handbuch unter `handbook/` |
 | `i18n/` | kurze Beschriftungen wie „Nächstes Kapitel“ |
 | `layouts/`, `assets/css`, `assets/js` | Vorlagen, Gestaltung, Suche |
 | `assets/img/shots/de`, `…/en` | Bildschirmfotos für das Handbuch |
@@ -55,8 +55,8 @@ Die Markierungen gehören zum Bild. Die Startseite verwendet eigene Bilder ohne 
 ## Eine Sprache hinzufügen
 
 1. In `hugo.toml` einen Abschnitt `[languages.xx]` nach dem Muster der vorhandenen anlegen. `shots` bestimmt, ob deutsche oder englische Bildschirmfotos erscheinen.
-2. `i18n/zh.toml` nach `i18n/xx.toml` kopieren und übersetzen.
-3. `content/zh` nach `content/xx` kopieren und übersetzen. Die Dateinamen bleiben gleich, damit die Sprachauswahl die passende Seite findet.
+2. `i18n/en.toml` nach `i18n/xx.toml` kopieren und übersetzen.
+3. `content/en` nach `content/xx` kopieren und übersetzen. Die Dateinamen bleiben gleich, damit die Sprachauswahl die passende Seite findet.
 
 ## Veröffentlichen
 

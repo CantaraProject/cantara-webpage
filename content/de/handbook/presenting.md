@@ -17,13 +17,25 @@ Nach dem Klick auf *Präsentation starten…* öffnet sich das Fenster mit den F
 5. *Auswahl bearbeiten* führt zum Ablauf, ohne die Präsentation zu beenden.
 {{< /shot >}}
 
-In der Mitte steht der ganze Text. Klicken Sie auf einen Abschnitt, um genau diese Folie zu zeigen. Oben rechts schalten Sie mit *Noten* die Melodie ein.
+In der Mitte steht der ganze Text. Klicken Sie auf einen Abschnitt, um genau diese Folie zu zeigen.
 
 *Übersicht* zeigt alle Folien als kleine Bilder. Der Regler darüber ändert ihre Größe.
 
 {{< shot name="grid" alt="Übersicht aller Folien als Vorschaubilder" >}}
 1. Hier wechseln Sie zwischen Text und Übersicht.
 {{< /shot >}}
+
+### Noten in der Konsole {#noten}
+
+Wer beim Steuern auch spielt oder singt, kann die Noten gleich in der Konsole mitlesen. Auf dem Beamer ändert sich dadurch nichts.
+
+{{< shot name="console-notes" alt="Moderatorenkonsole mit den Noten der ersten Strophe und der Live-Vorschau daneben" >}}
+1. *Noten* ersetzt den Text der Lieder durch Noten mit unterlegtem Text. Ein weiterer Klick führt zum reinen Text zurück.
+{{< /shot >}}
+
+Die Strophen und Refrains stehen in der Reihenfolge, in der sie gesungen werden. Ein Klick auf eine Strophe zeigt ihre Folie. Verteilt sich eine Strophe auf mehrere Folien, stehen ihre Noten einmal darüber, und darunter folgen die Textabschnitte zum Anklicken. Lieder ohne Noten erscheinen weiterhin als Text.
+
+Die Schaltfläche ist in der Ansicht *Text* zu sehen, sobald der Ablauf mindestens ein Lied mit Noten enthält. Cantara merkt sich, ob sie eingeschaltet ist. Zum Musizieren auf einem eigenen Gerät eignet sich die [Mitarbeiteransicht](handbook/network#mitarbeiteransicht) besser.
 
 ## Tasten
 

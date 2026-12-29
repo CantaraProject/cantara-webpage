@@ -24,7 +24,7 @@ features:
     image: plain-team
     alt: Mitarbeiteransicht mit Noten und allen Strophen
     text: |
-      Die Mitarbeiteransicht öffnet sich im Browser eines Tablets oder Telefons. Sie folgt der Präsentation oder lässt sich frei durchblättern, und jeder stellt die Größe ein, die er braucht.
+      Die Mitarbeiteransicht öffnet sich im Browser eines Tablets oder Telefons. Sie folgt der Präsentation oder lässt sich frei durchblättern, und jeder stellt die Größe ein, die er braucht. Die Noten erscheinen kompakt mit allen Strophen unter einer Melodie oder nacheinander ausgeschrieben, so wie gesungen wird.
 
       Cantara transponiert Lieder in eine andere Tonart und unterstützt verschiedene Notationsformen (westliche Notation, chinesische Ziffernnotation).
     link: {page: handbook/network, label: Andere Geräte einbinden}
