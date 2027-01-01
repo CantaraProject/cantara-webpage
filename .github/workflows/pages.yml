@@ -1,6 +1,6 @@
-# Baut die Seite mit Hugo und veröffentlicht sie auf GitHub Pages.
-# Einmalig nötig: Settings → Pages → Source: "GitHub Actions".
-name: Webseite veröffentlichen
+# Builds the site with Hugo and publishes it on GitHub Pages.
+# Required once: Settings → Pages → Source: "GitHub Actions".
+name: Publish website
 
 on:
   push:
@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Hugo installieren
+      - name: Install Hugo
         run: |
           file="hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
           curl -fsSLO "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${file}"
@@ -33,16 +33,16 @@ jobs:
           tar -xzf "$file" -C "$RUNNER_TEMP/hugo" hugo
           rm "$file"
           echo "$RUNNER_TEMP/hugo" >> "$GITHUB_PATH"
-      - name: Adresse der Seite ermitteln
+      - name: Determine site address
         id: pages
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v6
-      - name: Seite bauen
+      - name: Build site
         env:
           BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           hugo --minify --panicOnWarning --baseURL "${BASE_URL:-https://new.cantara.app}/"
-          # GitHub Pages sucht die Fehlerseite nur im obersten Verzeichnis.
+          # GitHub Pages only looks for the error page in the top-level directory.
           cp public/en/404.html public/404.html
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
