@@ -2,7 +2,7 @@
 title: "آماده کردن مخزن‌های سرود"
 linkTitle: "مخزن‌های سرود"
 description: "افزودن پوشه، مجموعهٔ عمومی، GitHub و پروندهٔ ZIP به عنوان مخزن."
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -49,9 +49,9 @@ Cantara تنها می‌تواند در چنین پوشه‌ای یا در کت�
 | سرود | `.song`، `.song.yml`، `.song.yaml`، `.ccli` (CCLI SongSelect)، `.sng` (SongBeamer) |
 | تصویر | `.png`، `.jpg`، `.jpeg` |
 | ویدئو | `.mp4`، `.m4v`، `.webm`، `.ogv`، `.mov` |
-| PDF | `.pdf` |
-| ارائه | `.pptx`، `.ppsx`، `.pptm`، `.ppsm`، `.potx`، `.odp`، `.otp` |
+| فایل‌های ارائه | `.pdf`، `.pptx`، `.ppsx`، `.pptm`، `.ppsm`، `.potx`، `.odp`، `.otp` |
 | Markdown | `.md` |
+| [ترجمه‌های کتاب مقدس](handbook/bible) | `.bible.json`، `.osis`، `.osis.xml`، `.usfm`، `.sfm`، `_usfm.zip`، `.usfm.zip` |
 
 پرونده‌های CCLI SongSelect معمولاً با پسوند `.txt` بارگیری می‌شوند. آن را به `.ccli` تغییر دهید تا Cantara آن‌ها را بیابد.
 

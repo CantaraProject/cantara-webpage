@@ -1,7 +1,7 @@
 ---
 title: "Importar e exportar"
 description: "Guardar alinhamentos, exportar para PowerPoint e PDF, imprimir cânticos e acrescentar ficheiros."
-weight: 9
+weight: 90
 part: 3
 ---
 
@@ -30,6 +30,8 @@ Os dois botões estão em baixo na janela de seleção.
 **Seleção do Cantara** é o formato certo se prepara no sábado e apresenta no domingo. O ficheiro contém tudo o que é preciso e abre-se em qualquer computador com o Cantara 3. Para o Cantara 2, a mesma caixa de diálogo oferece os formatos `.songtex` e `.json`, que só aceitam cânticos.
 
 Ao exportar para **PowerPoint**, os diapositivos de ficheiros `.pptx` existentes conservam-se com as suas animações. Se tiverem outro formato de página ou vierem de um ficheiro `.odp`, são inseridos como imagens.
+
+Os acordes sobre o texto não aparecem na exportação para PowerPoint nem no PDF dos diapositivos, que contêm só o texto. As passagens bíblicas são guardadas com o texto completo. Por isso também podem ser mostradas num computador sem a tradução.
 
 ### Modelos de texto próprios
 

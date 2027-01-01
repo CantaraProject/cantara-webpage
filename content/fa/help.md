@@ -20,6 +20,6 @@ Cantara پروژه‌ای داوطلبانه است و پشتیبانی حرفه
 ## مشارکت
 
 - **افزودن سرود:** مجموعه‌های عمومی [hymns-de](https://github.com/CantaraProject/hymns-de) و [hymns-en](https://github.com/CantaraProject/hymns-en) سرودهایی از مالکیت عمومی دارند. مجموعهٔ خود را نیز می‌توانید در [فهرست مجموعه‌ها](https://github.com/CantaraProject/song-repository-directory) ثبت کنید. هنوز مجموعه‌ای به فارسی وجود ندارد.
-- **ترجمه:** رابط کاربری به 31 زبان در دسترس است و از اصلاح‌های گویشوران بومی استقبال می‌کنیم. ترجمه‌ها در پوشهٔ `translations` از [کد منبع](https://github.com/CantaraProject/Cantara) و متن‌های اصلی انگلیسی و آلمانی در `locales` هستند.
+- **ترجمه:** رابط کاربری به 40 زبان در دسترس است و از اصلاح‌های گویشوران بومی استقبال می‌کنیم. ترجمه‌ها در پوشهٔ `translations` از [کد منبع](https://github.com/CantaraProject/Cantara) و متن‌های اصلی انگلیسی و آلمانی در `locales` هستند.
 - **برنامه‌نویسی:** Cantara 3 به زبان Rust و با چارچوب Dioxus نوشته شده است. پروندهٔ [CONTRIBUTING.md](https://github.com/CantaraProject/Cantara/blob/master/CONTRIBUTING.md) توضیح می‌دهد تغییرها چگونه بررسی می‌شوند.
 - **معرفی:** Cantara را به کلیساهای دیگر معرفی کنید.

@@ -2,7 +2,7 @@
 title: "Configurar repositorios de canciones"
 linkTitle: "Repositorios de canciones"
 description: "Añadir carpetas, colecciones públicas, GitHub y archivos ZIP como repositorios."
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -49,9 +49,9 @@ Ambos tipos se guardan en su dispositivo y por eso funcionan también sin intern
 | Canciones | `.song`, `.song.yml`, `.song.yaml`, `.ccli` (CCLI SongSelect), `.sng` (SongBeamer) |
 | Imágenes | `.png`, `.jpg`, `.jpeg` |
 | Vídeos | `.mp4`, `.m4v`, `.webm`, `.ogv`, `.mov` |
-| PDF | `.pdf` |
-| Presentaciones | `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
+| Archivos de presentación | `.pdf`, `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
 | Markdown | `.md` |
+| [Traducciones de la Biblia](handbook/bible) | `.bible.json`, `.osis`, `.osis.xml`, `.usfm`, `.sfm`, `_usfm.zip`, `.usfm.zip` |
 
 Los archivos de CCLI SongSelect suelen descargarse con la extensión `.txt`. Cámbiela por `.ccli` para que Cantara los encuentre.
 

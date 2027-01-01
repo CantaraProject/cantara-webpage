@@ -2,7 +2,7 @@
 title: 查看、新建和编辑诗歌
 linkTitle: 编辑诗歌
 description: 详细视图、用粘贴的歌词新建诗歌、乐谱、移调和诗歌本编号。
-weight: 6
+weight: 60
 part: 3
 ---
 
@@ -14,7 +14,15 @@ part: 3
 3. *导出* 用这首诗歌生成歌谱或其他文件，见[导入与导出](handbook/import-export#songsheet)。
 {{< /shot >}}
 
-如果诗歌带有乐谱，可以用 *文本* 和 *乐谱* 切换显示，两者的大小都可以调整。
+在上方可以切换 *文本*、*带和弦的歌词* 和 *乐谱*，具体有哪些取决于诗歌的内容。每种显示的大小都可以调整。
+
+### 带和弦的歌词 {#chords}
+
+{{< shot name="chords" alt="详细视图中的诗歌，和弦位于对应的字上方" >}}
+1. *带和弦的歌词* 把和弦准确地显示在弹奏时对应的字上方。
+{{< /shot >}}
+
+这些位置由 Cantara 根据乐谱算出，因此诗歌需要同时有和弦和旋律。移调时和弦会一起改变。[演讲者控制台](handbook/presenting#chords)、[团队视图](handbook/network#teamview)和[幻灯片](handbook/song-slides)也有同样的显示方式。
 
 ## 新建诗歌 {#new}
 

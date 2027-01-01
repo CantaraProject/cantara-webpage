@@ -2,7 +2,7 @@
 title: "Utiliser un serveur Cantara"
 linkTitle: "Utiliser un serveur"
 description: "Partager des bibliothèques, des déroulés et des designs, et diffuser des présentations par Internet."
-weight: 11
+weight: 110
 part: 4
 ---
 
@@ -13,6 +13,8 @@ Avez-vous besoin d’un serveur ? Pour une personne et un ordinateur, un dossie
 ## Se connecter dans le navigateur
 
 Ouvrez l’adresse du serveur. Si vous avez reçu une invitation, créez votre compte à l’aide du lien envoyé. Une fois connecté, vous utilisez Cantara dans le navigateur avec les bibliothèques partagées avec vous.
+
+Si vous avez oublié votre mot de passe, demandez sur la page de connexion un lien pour en choisir un nouveau. Si le serveur n’envoie pas d’e-mails, la personne qui le gère crée ce lien pour vous.
 
 ## Relier l’application installée {#login}
 
@@ -55,6 +57,33 @@ Contrairement au [réseau local](handbook/network), les spectateurs peuvent ici 
 3. Transmettez le lien. Il y en a un pour regarder et un pour piloter.
 
 Avec le lien pour regarder, on suit la présentation sans compte et on peut aussi ouvrir la vue d’équipe. Pour piloter, il faut se connecter, sauf si vous activez *Commander sans connexion*. À la fin de la présentation, le lien n’est plus valable.
+
+### Relier la présentation à son déroulé {#order}
+
+Si le déroulé est enregistré sur le serveur, la présentation partagée peut lui être associée. Les membres de votre Église n’ont alors plus besoin de lien.
+
+{{< shot name="server-share" alt="Partage par le serveur avec déroulé et autorisations" >}}
+1. *Fait partie du déroulé* indique le déroulé. Si vous l’avez ouvert depuis le serveur ou enregistré dessus, il est déjà sélectionné.
+2. Sous *Autorisations des membres*, vous décidez qui peut faire quoi. Les valeurs de départ viennent de votre Église.
+{{< /shot >}}
+
+| Autorisation | Permet |
+|---|---|
+| *Aucun accès* | rien, mais le déroulé montre qu’il est en cours de présentation |
+| *Regarder* | de suivre la présentation |
+| *Regarder et vue d'équipe* | en plus, la partition, les textes et les diapositives dans la vue d’équipe |
+| *Commander* | en plus, la console de présentation |
+
+L’autorisation vaut pour tous les membres, pour un groupe ou pour des personnes précises. Si plusieurs s’appliquent, la plus étendue compte. Celui qui partage la présentation peut toujours la piloter, tout comme les administrateurs.
+
+### Rejoindre une présentation en cours {#join}
+
+{{< shot name="server-join" alt="Liste des déroulés sur le serveur, l’un d’eux est en cours de présentation" >}}
+1. Derrière *Serveur*, vous voyez pour chaque déroulé s’il est en cours de présentation, et par qui.
+2. Avec *Rejoindre*, *Commander* ou *Vue d'équipe*, vous ouvrez ce qui est partagé avec vous.
+{{< /shot >}}
+
+Les mêmes boutons se trouvent au-dessus du déroulé dès que vous l’avez ouvert. Si la présentation ne commence que plus tard, ils apparaissent d’eux-mêmes peu après.
 
 ## Se déconnecter
 

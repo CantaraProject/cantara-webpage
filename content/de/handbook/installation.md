@@ -1,7 +1,7 @@
 ---
 title: Installation
 description: Cantara unter Windows, macOS, Linux und Android installieren oder im Browser nutzen.
-weight: 2
+weight: 20
 part: 1
 ---
 
@@ -71,7 +71,7 @@ Lässt sich eine neue Version nicht über die alte installieren, müssen Sie die
 
 ## Im Browser {#browser}
 
-Die [Browser-Version](https://cantaraproject.github.io/Cantara/) braucht keine Installation und bringt gemeinfreie Lieder mit. Sie öffnet sich in der Detailansicht, weil sie häufig zum Nachschlagen dient. Zum Auswahlfenster führt die Schaltfläche *Auswahl* unten rechts. Die Präsentation öffnet sich in einem neuen Tab. Erscheint er nicht, hat Ihr Browser vermutlich ein Pop-up blockiert.
+Die [Browser-Version](https://cantaraproject.github.io/Cantara/) braucht keine Installation und bringt gemeinfreie Lieder mit. Die Präsentation öffnet sich in einem neuen Tab. Erscheint er nicht, hat Ihr Browser vermutlich ein Pop-up blockiert.
 
 Gegenüber dem installierten Programm gelten diese Einschränkungen:
 
@@ -79,12 +79,15 @@ Gegenüber dem installierten Programm gelten diese Einschränkungen:
 - Das Zeigen und Steuern im lokalen Netzwerk fehlt.
 - Ein Ablauf lässt sich nicht als PDF exportieren.
 - Das Hinzufügen von GitHub-Verzeichnissen kann scheitern, weil Browser den Abruf von GitHub nicht immer zulassen.
+- Eine Bibelübersetzung von eBible.org laden Sie zuerst herunter und fügen die Datei dann [von Hand hinzu](handbook/bible#add).
 
 Die Browser-Version, die ein [Cantara-Server](handbook/server-use) ausliefert, kann mehr. Sie arbeitet mit den Bibliotheken dieses Servers und speichert Änderungen dort.
 
 ## Sprache der Oberfläche {#sprache}
 
 Cantara richtet sich nach der Sprache Ihres Systems. Eine andere wählen Sie unter *Einstellungen → Benutzeroberfläche*. Die Änderung gilt sofort und betrifft Ihre Lieder nicht.
+
+An derselben Stelle bestimmen Sie mit *Standardansicht*, ob Cantara mit dem Auswahlfenster oder mit der Detailansicht beginnt. Wer Cantara vor allem zum Nachschlagen von Liedern benutzt, spart sich so einen Klick.
 
 ## Selbst kompilieren
 

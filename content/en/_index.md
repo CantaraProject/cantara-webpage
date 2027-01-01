@@ -12,7 +12,7 @@ features:
     text: |
       Choose elements (songs, presentations, videos) from the column on the left. Next to it you see the running order planned for the service, which you rearrange by dragging. The full-text search also covers tags and song details, such as the number in a hymnal.
 
-      Besides songs, Cantara supports pictures, videos, PDF files and presentations from PowerPoint or LibreOffice.
+      Besides songs, Cantara supports Bible passages, pictures, videos and short Markdown texts, as well as presentations from PDF, PowerPoint and LibreOffice files.
     link: {page: handbook/quick-start, label: Your first presentation explained step by step}
   - title: Different views of the presentation keep you in the picture
     image: plain-console
@@ -20,13 +20,21 @@ features:
     text: |
       While the projector shows the slide, your own screen shows the full lyrics, the notes, a preview and every element of the running order. If someone asks for a song on the spur of the moment, you add it to the running presentation.
     link: {page: handbook/presenting, label: Presenting and controlling}
+  - title: Bible texts in one or more translations
+    image: plain-bible
+    alt: Slide with a Bible passage in two translations side by side
+    text: |
+      For the reading, choose book, chapter and verse. Cantara divides the text into easily readable slides by itself and, if you like, shows several translations side by side or one below the other. Differences in verse numbering are taken into account.
+
+      More than 30 freely available translations can be added in the settings. In the detail view you can also read the Bible and compare translations.
+    link: {page: handbook/bible, label: Show and read Bible passages}
   - title: Musicians read the notes on their own device
     image: plain-team
     alt: Team view with notes and all verses
     text: |
       The team view opens in the browser of a tablet or phone. It follows the presentation or can be paged through freely, and everyone sets the size they need. The notes appear in compact form, with all verses under one melody, or written out one after the other, just as they are sung.
 
-      Cantara transposes songs into another key and supports different kinds of notation (Western staff notation and Chinese numbered notation).
+      If you play without notes, you can have the text shown with the chords above the right syllables. Cantara transposes songs into another key and supports different kinds of notation (Western staff notation and Chinese numbered notation).
     link: {page: handbook/network, label: Connect other devices}
   - title: One presentation, many screens
     image: devices
@@ -35,7 +43,7 @@ features:
     text: |
       The projector shows the slides for the congregation, while a monitor on the stage adds the next slide and the time. On the local network, a browser is all this takes.
 
-      With a Cantara server of your own, it reaches beyond the building. The server also looks after a church's shared song collection and the services it has planned.
+      With a Cantara server of your own, it reaches beyond the building. The server also looks after a church's shared song collection and the services it has planned. A shared presentation belongs to its running order there: team members open it and join with one click.
 live:
   title: Try Cantara in the browser
   text: The browser version contains several hundred songs in the public domain and runs without installation. Put together a running order and start the presentation. It opens in a new tab.
@@ -47,6 +55,8 @@ closing:
   title: Where to go from here
   text: |
     The handbook begins with the most common case, a presentation with a few songs. Later chapters cover designs of your own, songs in several languages, stage monitors and running a server.
+
+    The [examples from practice](handbook/scenarios) show how churches can use Cantara, from the home group to the service with a Bible reading, liturgy and announcements in a continuous loop.
 
     Have you been using Cantara 2? Cantara 3 takes over your settings when it first starts. The chapter [Moving from Cantara 2](handbook/upgrade) has the details.
   start: Go to the quick start

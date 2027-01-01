@@ -1,7 +1,7 @@
 ---
 title: "Installation"
 description: "Installer Cantara sous Windows, macOS, Linux et Android, ou l’utiliser dans le navigateur."
-weight: 2
+weight: 20
 part: 1
 ---
 
@@ -71,7 +71,7 @@ Si une nouvelle version ne peut pas s’installer par-dessus l’ancienne, il fa
 
 ## Dans le navigateur {#browser}
 
-La [version pour navigateur](https://cantaraproject.github.io/Cantara/) ne demande aucune installation et contient des chants du domaine public. Elle s’ouvre sur la vue détaillée, car elle sert souvent à la consultation. Le bouton *Sélection*, en bas à droite, mène à la fenêtre de sélection. La présentation s’ouvre dans un nouvel onglet. Si elle n’apparaît pas, votre navigateur a sans doute bloqué une fenêtre surgissante.
+La [version pour navigateur](https://cantaraproject.github.io/Cantara/) ne demande aucune installation et contient des chants du domaine public. La présentation s’ouvre dans un nouvel onglet. S’il n’apparaît pas, votre navigateur a probablement bloqué une fenêtre pop-up.
 
 Par rapport à l’application installée, elle a les limites suivantes :
 
@@ -79,12 +79,15 @@ Par rapport à l’application installée, elle a les limites suivantes :
 - Elle ne permet ni d’afficher ni de piloter des présentations sur le réseau local.
 - Elle ne peut pas exporter un déroulé au format PDF.
 - L’ajout de dépôts GitHub peut échouer, car les navigateurs n’autorisent pas toujours le téléchargement depuis GitHub.
+- Une traduction de la Bible provenant d’eBible.org se télécharge d’abord, puis [s’ajoute à la main](handbook/bible#add).
 
 La version pour navigateur proposée par un [serveur Cantara](handbook/server-use) en fait davantage : elle travaille avec les bibliothèques de ce serveur et y enregistre les modifications.
 
 ## Langue de l’interface {#language}
 
 Cantara utilise la langue de votre système. Pour en choisir une autre, ouvrez *Paramètres → Interface utilisateur*. Le changement prend effet aussitôt et ne concerne pas vos chants.
+
+Au même endroit, *Vue par défaut* détermine si Cantara s’ouvre sur la fenêtre de sélection ou sur la vue détaillée. Qui utilise surtout Cantara pour consulter des chants s’épargne ainsi un clic.
 
 ## Compiler soi-même
 

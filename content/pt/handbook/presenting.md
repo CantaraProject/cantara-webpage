@@ -1,7 +1,7 @@
 ---
 title: "Apresentar"
 description: "A consola do apresentador, as teclas, vários ecrãs e alterações durante a apresentação."
-weight: 5
+weight: 50
 part: 2
 ---
 
@@ -36,6 +36,10 @@ Quem controla a apresentação e ao mesmo tempo toca ou canta pode ler a partitu
 As estrofes e os refrões estão pela ordem em que são cantados. Um clique numa estrofe mostra o seu diapositivo. Se uma estrofe ocupar vários diapositivos, a partitura aparece uma só vez em cima, e por baixo seguem os trechos de texto em que pode clicar. Os cânticos sem partitura continuam a aparecer como texto.
 
 O botão está visível na vista *Texto* quando o alinhamento contém pelo menos um cântico com partitura. O Cantara lembra-se se está ativado. Para tocar com um dispositivo próprio é mais adequada a [vista da equipa](handbook/network#teamview).
+
+### Acordes na consola {#chords}
+
+Se o alinhamento contiver um cântico com acordes e melodia, aparece ao lado o botão *Texto com acordes*. Coloca os acordes sobre as sílabas em que são tocados. O projetor continua a mostrar o que definiu para ele.
 
 ## Teclas
 

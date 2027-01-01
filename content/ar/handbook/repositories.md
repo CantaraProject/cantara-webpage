@@ -2,7 +2,7 @@
 title: "إعداد مستودعات الترانيم"
 linkTitle: "مستودعات الترانيم"
 description: "إضافة المجلدات والمجموعات العامة وGitHub وملفات ZIP كمستودعات."
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -49,9 +49,9 @@ part: 1
 | الترانيم | `.song`، `.song.yml`، `.song.yaml`، `.ccli` (CCLI SongSelect)، `.sng` (SongBeamer) |
 | الصور | `.png`، `.jpg`، `.jpeg` |
 | الفيديو | `.mp4`، `.m4v`، `.webm`، `.ogv`، `.mov` |
-| PDF | `.pdf` |
-| العروض التقديمية | `.pptx`، `.ppsx`، `.pptm`، `.ppsm`، `.potx`، `.odp`، `.otp` |
+| ملفات العروض | `.pdf`، `.pptx`، `.ppsx`، `.pptm`، `.ppsm`، `.potx`، `.odp`، `.otp` |
 | Markdown | `.md` |
+| [ترجمات الكتاب المقدس](handbook/bible) | `.bible.json`، `.osis`، `.osis.xml`، `.usfm`، `.sfm`، `_usfm.zip`، `.usfm.zip` |
 
 تُنزَّل ملفات CCLI SongSelect عادةً بالامتداد `.txt`. غيّره إلى `.ccli` ليعثر عليها Cantara.
 

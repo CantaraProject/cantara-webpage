@@ -1,7 +1,7 @@
 ---
 title: "Importar y exportar"
 description: "Guardar programas, exportar a PowerPoint y PDF, imprimir canciones e incorporar archivos."
-weight: 9
+weight: 90
 part: 3
 ---
 
@@ -30,6 +30,8 @@ Ambos botones están en la parte inferior de la ventana de selección.
 **Selección de Cantara** es el formato adecuado si prepara el sábado y presenta el domingo. El archivo contiene todo lo necesario y se abre en cualquier ordenador con Cantara 3. Para Cantara 2, el mismo cuadro ofrece los formatos `.songtex` y `.json`, que solo admiten canciones.
 
 Al exportar a **PowerPoint**, las diapositivas de archivos `.pptx` existentes se conservan con sus animaciones. Si tienen otro formato de página o proceden de un archivo `.odp`, se insertan como imágenes.
+
+Los acordes sobre el texto no aparecen ni en la exportación a PowerPoint ni en el PDF de las diapositivas, que solo contienen el texto. Los pasajes bíblicos se guardan con su texto completo. Por eso también se pueden mostrar en un ordenador que no tenga la traducción.
 
 ### Plantillas de texto propias
 

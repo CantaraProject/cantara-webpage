@@ -2,7 +2,7 @@
 title: "Designs: how the slides look"
 linkTitle: Designs
 description: Use the included designs, create your own and pass them on.
-weight: 7
+weight: 70
 part: 3
 ---
 
@@ -50,7 +50,7 @@ In the editor, you set:
 
 ## A different design for each kind of content
 
-Under *Default design for each type of source*, you give songs, pictures, videos, PDF files, presentations and Markdown texts a default design each. It applies as long as an element in the running order has no design of its own.
+Under *Default design for each type of source*, you give songs, pictures, presentation files, Markdown texts, videos and Bible passages a default design each. It applies as long as an element in the running order has no design of its own.
 
 ## Designs for those on stage {#monitor}
 

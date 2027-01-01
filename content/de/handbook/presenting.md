@@ -1,7 +1,7 @@
 ---
 title: Präsentieren
 description: Die Moderatorenkonsole, Tasten, mehrere Bildschirme und Änderungen während der Präsentation.
-weight: 5
+weight: 50
 part: 2
 ---
 
@@ -36,6 +36,10 @@ Wer beim Steuern auch spielt oder singt, kann die Noten gleich in der Konsole mi
 Die Strophen und Refrains stehen in der Reihenfolge, in der sie gesungen werden. Ein Klick auf eine Strophe zeigt ihre Folie. Verteilt sich eine Strophe auf mehrere Folien, stehen ihre Noten einmal darüber, und darunter folgen die Textabschnitte zum Anklicken. Lieder ohne Noten erscheinen weiterhin als Text.
 
 Die Schaltfläche ist in der Ansicht *Text* zu sehen, sobald der Ablauf mindestens ein Lied mit Noten enthält. Cantara merkt sich, ob sie eingeschaltet ist. Zum Musizieren auf einem eigenen Gerät eignet sich die [Mitarbeiteransicht](handbook/network#mitarbeiteransicht) besser.
+
+### Akkorde in der Konsole {#chords}
+
+Enthält der Ablauf ein Lied mit Akkorden und Melodie, steht daneben die Schaltfläche *Text mit Akkorden*. Sie setzt die Akkorde über die Silben, auf denen sie gespielt werden. Auf dem Beamer erscheint weiterhin das, was Sie für ihn eingestellt haben.
 
 ## Tasten
 

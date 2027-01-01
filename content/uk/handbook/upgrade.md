@@ -1,7 +1,7 @@
 ---
 title: "Перехід із Cantara 2 на Cantara 3"
 description: "Що переносить Cantara 3 і що змінилося порівняно з попередньою версією."
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Cantara 3 і далі читає файли `.song` і сама їх не змі
 | `{author}` у рядку з відомостями (залежить від версії) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (залежить від версії) | `{{#if author}}Author: {{author}}{{/if}}` |
 | друге вікно для керування | [консоль доповідача](handbook/presenting#console), також із телефона |
-| лише пісні | ще зображення, PDF, PowerPoint, відео та Markdown |
+| лише пісні | ще біблійні уривки, зображення, PDF, PowerPoint, відео та Markdown |

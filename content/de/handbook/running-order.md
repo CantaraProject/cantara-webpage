@@ -2,7 +2,7 @@
 title: Den Ablauf zusammenstellen
 linkTitle: Ablauf zusammenstellen
 description: Lieder suchen, Bilder, Videos, PDF und PowerPoint einreihen und jedes Element einzeln einstellen.
-weight: 4
+weight: 40
 part: 2
 ---
 
@@ -19,9 +19,11 @@ Sie müssen das Suchfeld nicht erst anklicken. Tippen Sie einfach los.
 
 Mit <kbd>↓</kbd> und <kbd>↑</kbd> wandern Sie durch die Treffer, <kbd>Enter</kbd> übernimmt den markierten. <kbd>Alt</kbd> zusammen mit einer Ziffer nimmt den Treffer mit dieser Nummer, <kbd>Esc</kbd> leert das Suchfeld.
 
+In dasselbe Feld können Sie auch die Adresse einer Präsentation eingeben, die auf einem anderen Computer läuft. Cantara bietet dann an, ihr beizutreten, siehe [Andere Geräte im Netzwerk](handbook/network#remote).
+
 ## Die Arten von Inhalten
 
-Die Symbole am linken Rand wechseln zwischen Liedern, Bildern, Videos, PDF-Dateien, Präsentationen und Markdown-Texten. Hinzugefügt wird alles auf dieselbe Weise, nämlich mit einem Klick.
+Die Symbole am linken Rand wechseln zwischen Liedern, Bildern, Videos, Präsentationsdateien, Markdown-Texten und der Bibel. Hinzugefügt wird fast alles auf dieselbe Weise, nämlich mit einem Klick. Nur bei der Bibel wählen Sie zuerst die Stelle aus, siehe [Bibelstellen](handbook/bible).
 
 Dateien, die in keiner Quelle liegen, ziehen Sie aus dem Dateimanager in das Fenster. Sie gehören dann nur zum aktuellen Ablauf und sind nach dem Beenden von Cantara nicht mehr vorhanden. Dauerhaft übernehmen Sie sie mit [*Importieren…*](handbook/import-export#importieren).
 
@@ -41,13 +43,15 @@ Klicken Sie im Ablauf auf ein Element. Der Bereich *Spezifisch* zeigt dann, was 
 
 {{< shot name="song-options" alt="Bereich Spezifisch mit den Strophen eines Liedes" >}}
 1. Alles unter *Spezifisch* gilt nur für das markierte Element an dieser Stelle des Ablaufs.
-2. Entfernen Sie die Haken der Strophen, die nicht gesungen werden.
+2. Unter *Ablauf* stehen die Teile des Liedes so, wie sie gesungen werden. Ziehen Sie einen Teil an eine andere Stelle, verdoppeln Sie ihn oder nehmen Sie ihn heraus.
 {{< /shot >}}
+
+Herausgenommene Teile stehen darunter bei *Nicht im Ablauf* und lassen sich von dort zurückholen. Hat ein Lied mehrere gespeicherte Reihenfolgen, wählen Sie sie über der Liste aus.
 
 Für Lieder gibt es außerdem:
 
 - **Sprachen:** welche Sprachen eines mehrsprachigen Liedes erscheinen und in welcher Reihenfolge.
-- **Text und Noten:** nur Text, Noten und Text oder zusätzlich Akkorde. Enthält ein Lied keine Noten, erscheint der Text.
+- **Text und Noten:** nur Text, *Text mit Akkorden*, Noten oder Noten mit Akkorden. Angeboten wird, was das Lied enthält. Ohne Noten erscheint der Text.
 - **Tonart:** in Halbtonschritten höher oder tiefer.
 
 Für alle Elemente einstellbar sind:
@@ -56,11 +60,17 @@ Für alle Elemente einstellbar sind:
 - **Folien-Übergang:** Einblenden, Einschieben, Einzoomen oder Morphen, bei dem sich eine Folie in die nächste verwandelt.
 - **Automatisch weiterblättern:** Sie geben die Sekunden je Folie an und legen fest, ob nach der letzten Folie das nächste Element folgt oder das aktuelle von vorn beginnt. Mit einem Bild pro Ansage wird daraus eine Endlosschleife vor dem Gottesdienst.
 
-## PDF-Dateien
+Ein ausführliches Beispiel für eine solche Endlosschleife steht unter [Ein vollständiger Gottesdienst](handbook/scenarios#service).
+
+## Präsentationsdateien: PDF, PowerPoint und LibreOffice {#powerpoint}
+
+PDF-Dateien und Präsentationen stehen gemeinsam in der Liste *Präsentationsdateien*. Für den Ablauf macht es keinen Unterschied, in welchem Format eine Predigt vorliegt: Sie wird angeklickt, erscheint Folie für Folie und lässt sich gleich einstellen.
+
+### PDF
 
 Jede Seite wird zu einer Folie. Soll nur ein Teil gezeigt werden, tragen Sie ihn unter *Spezifisch* im Feld *Seiten* ein, zum Beispiel `1-4`, `1,3-5` oder `1-3+6`. Ein leeres Feld zeigt das ganze Dokument.
 
-## PowerPoint und LibreOffice {#powerpoint}
+### PowerPoint und LibreOffice
 
 Cantara zeigt Präsentationen im Format `.pptx` und `.odp` selbst an. PowerPoint oder LibreOffice müssen nicht installiert sein. Animationen laufen mit: *Weiter* spielt zuerst den nächsten Effekt ab und blättert um, wenn keiner mehr übrig ist.
 
@@ -96,3 +106,5 @@ Der Gottesdienst beginnt um **10 Uhr**.
 - Kirchenkaffee im Foyer
 - Probe des Chors um 12 Uhr
 ```
+
+Auch Gebete, das Glaubensbekenntnis und andere liturgische Texte passen gut hierher. Für Bibeltexte gibt es [eigene Elemente](handbook/bible), die Verszahlen und Übersetzung kennen.

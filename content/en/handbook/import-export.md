@@ -1,7 +1,7 @@
 ---
 title: Import and export
 description: Save running orders, export to PowerPoint and PDF, print song sheets and bring in files.
-weight: 9
+weight: 90
 part: 3
 ---
 
@@ -30,6 +30,8 @@ Both buttons are at the bottom of the selection window.
 **Cantara selection** is the right format if you prepare on Saturday and present on Sunday. The file contains everything it needs and opens on any computer with Cantara 3. For Cantara 2, the same dialog offers the formats `.songtex` and `.json`, which hold songs only.
 
 The **PowerPoint** export takes over slides from existing `.pptx` files together with their animations. If they have a different page format or come from an `.odp` file, they are inserted as pictures.
+
+Chords above the text appear neither in the PowerPoint export nor in the PDF of the slides, which contain the text only. Bible passages are saved with their wording. They can therefore be shown on a computer that does not have the translation.
 
 ### Your own text templates
 

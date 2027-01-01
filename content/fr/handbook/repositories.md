@@ -2,7 +2,7 @@
 title: "Configurer des dépôts de chants"
 linkTitle: "Dépôts de chants"
 description: "Ajouter des dossiers, des recueils publics, GitHub et des archives ZIP comme dépôts."
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -49,9 +49,9 @@ Ces deux types de dépôts sont enregistrés sur votre appareil et fonctionnent 
 | Chants | `.song`, `.song.yml`, `.song.yaml`, `.ccli` (CCLI SongSelect), `.sng` (SongBeamer) |
 | Images | `.png`, `.jpg`, `.jpeg` |
 | Vidéos | `.mp4`, `.m4v`, `.webm`, `.ogv`, `.mov` |
-| PDF | `.pdf` |
-| Présentations | `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
+| Fichiers de présentation | `.pdf`, `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
 | Markdown | `.md` |
+| [Traductions de la Bible](handbook/bible) | `.bible.json`, `.osis`, `.osis.xml`, `.usfm`, `.sfm`, `_usfm.zip`, `.usfm.zip` |
 
 Les fichiers de CCLI SongSelect se téléchargent en général avec l’extension `.txt`. Remplacez-la par `.ccli` pour que Cantara les trouve.
 

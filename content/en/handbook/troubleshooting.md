@@ -2,7 +2,7 @@
 title: When something does not work
 linkTitle: Troubleshooting
 description: Answers to common difficulties, where settings are stored, and the log.
-weight: 15
+weight: 150
 part: 5
 ---
 
@@ -22,6 +22,14 @@ Cantara needs somewhere to write. Add a folder on your computer as a repository.
 ### A video stays black
 
 The format is usually to blame. Convert the video to MP4 with H.264. If that does not help on Linux, your distribution is probably missing some GStreamer plugins. The AppImage includes them.
+
+### There is no Bible translation
+
+Cantara does not come with a Bible. [Add a translation](handbook/bible#add) under *Settings → Bible*.
+
+### “Text with chords” is not offered
+
+The chords are placed above the syllables according to the melody. If a song has no chords or no notes, this display is not available. Both can be added in the [`.song.yml`](handbook/song-format) format.
 
 ## Screens
 

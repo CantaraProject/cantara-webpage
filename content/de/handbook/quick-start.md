@@ -2,7 +2,7 @@
 title: "Schnellstart: eine Präsentation mit ein paar Liedern"
 linkTitle: Schnellstart
 description: In wenigen Minuten vom ersten Start zur fertigen Liedpräsentation.
-weight: 1
+weight: 10
 part: 1
 ---
 
@@ -55,3 +55,5 @@ Damit haben Sie alles, was Sie für einen Liederabend oder einen einfachen Gotte
 - Predigtfolien, Bilder und Videos nehmen Sie in [Den Ablauf zusammenstellen](handbook/running-order) hinzu.
 - Eigene Lieder legen Sie in [Lieder bearbeiten](handbook/songs) an.
 - Wie Sie den fertigen Ablauf für Sonntag speichern, steht in [Import und Export](handbook/import-export).
+- Bibelstellen für die Lesung beschreibt [Bibelstellen zeigen und lesen](handbook/bible).
+- Ganze Abläufe, vom Hauskreis bis zum Gottesdienst mit Musikteam, finden Sie in den [Beispielen aus der Praxis](handbook/scenarios).

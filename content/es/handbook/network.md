@@ -2,7 +2,7 @@
 title: "Otros dispositivos de la red"
 linkTitle: "Otros dispositivos"
 description: "Mostrar y controlar presentaciones en la red local, usar la vista del equipo y monitores de escenario."
-weight: 10
+weight: 100
 part: 4
 ---
 
@@ -50,7 +50,7 @@ La vista del equipo está pensada para quienes tocan y cantan. No controla la pr
 3. Cada persona ajusta el tamaño para sí. El dispositivo lo recuerda.
 {{< /shot >}}
 
-Entre ambos elige lo que quiere ver: *Partitura*, *Texto*, *Diapositivas* u *Vista general*.
+Entre ambos elige lo que quiere ver: *Partitura*, *Texto*, *Texto con acordes*, *Diapositivas* o *Vista general*.
 
 ### Partitura compacta o escrita de principio a fin {#notation-layout}
 
@@ -63,7 +63,26 @@ La partitura tiene dos presentaciones:
 
 *Compacto* conviene si conoce la canción y quiere tener una visión de conjunto. *Como se canta* es más cómodo con muchas estrofas o un orden poco habitual, porque solo se lee de arriba abajo. En ambas, al seguir la presentación se resalta lo que se está cantando. En pantallas estrechas, las dos están reunidas en un campo de selección, por ejemplo como *Partitura · Compacto*.
 
+### Texto con acordes y columnas {#chords}
+
+{{< shot name="team-chords" alt="Vista del equipo con acordes sobre el texto en dos columnas" >}}
+1. *Texto con acordes* coloca los acordes sobre las sílabas. Se ofrece para canciones que contienen acordes y melodía.
+2. El control *Ancho de las columnas* estrecha la partitura y el texto. Si hay espacio suficiente, quedan varias columnas juntas y hay que desplazarse menos.
+{{< /shot >}}
+
+El botón con la flecha doble abre el control; en pantallas muy anchas está siempre visible. El dispositivo recuerda el tamaño y el ancho de cada vista por separado.
+
 En el ordenador con Cantara, abra esta vista con *Abrir la vista del equipo*. Mientras no haya una presentación en marcha, muestra el programa actual, por lo que también sirve para ensayar.
+
+## Abrir una presentación de otro ordenador {#remote}
+
+Un ordenador con Cantara instalado también puede seguir o controlar la presentación. Dibuja él mismo las diapositivas y por eso transmite pocos datos.
+
+1. Introduzca la dirección de la presentación en el campo de búsqueda, por ejemplo `192.168.1.20:8420` o el enlace de un [servidor de Cantara](handbook/server-use#share).
+2. Cantara indica lo que se comparte en esa dirección: la presentación, la consola del presentador y la vista del equipo.
+3. Haga clic en lo que desee. Se abre en una ventana propia, incluso junto a una presentación suya.
+
+Si hace falta una contraseña, Cantara la pide. Si se corta la conexión, la última diapositiva permanece y Cantara vuelve a conectarse por sí mismo. En el teléfono y en la versión para navegador se abre en su lugar la página web de la presentación. En la red local, ambos ordenadores necesitan una versión actual.
 
 ## Vistas: lo adecuado para cada pantalla {#views}
 

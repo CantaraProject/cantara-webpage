@@ -1,7 +1,7 @@
 ---
 title: Die Liedformate
 description: Aufbau der Dateien .song und .song.yml mit Noten, Akkorden, Sprachen und Reihenfolgen.
-weight: 14
+weight: 140
 part: 5
 ---
 

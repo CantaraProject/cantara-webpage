@@ -2,7 +2,7 @@
 title: "Diapositivas de canciones: cómo se reparte la letra"
 linkTitle: "Diapositivas de canciones"
 description: "Líneas por diapositiva, varios idiomas, partitura, diapositiva de título y datos de la canción."
-weight: 8
+weight: 80
 part: 3
 ---
 
@@ -27,6 +27,8 @@ En *Disposición* elige una de tres posibilidades:
 - **Partitura e idiomas:** Usted compone línea por línea lo que aparece. La partitura incluye la letra del primer idioma, y los demás siguen debajo.
 
 Si a una canción le falta el idioma deseado, Cantara muestra el predeterminado. El interruptor del jianpu sustituye en las diapositivas el pentagrama por números.
+
+Con el interruptor *Texto con acordes*, las diapositivas muestran los acordes sobre las sílabas. Normalmente no es para el proyector, sino para una pantalla de la banda: cree para ello una configuración de diapositivas propia y asígnela a la [vista](handbook/network#views) adecuada.
 
 ### Ejemplo: español e inglés juntos {#bilingual}
 

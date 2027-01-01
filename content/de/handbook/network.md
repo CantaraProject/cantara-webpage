@@ -2,7 +2,7 @@
 title: Andere Geräte im Netzwerk
 linkTitle: Andere Geräte
 description: Präsentationen im lokalen Netzwerk zeigen und steuern, Mitarbeiteransicht und Bühnenmonitor.
-weight: 10
+weight: 100
 part: 4
 ---
 
@@ -50,7 +50,7 @@ Die Mitarbeiteransicht ist für alle gedacht, die spielen und singen. Sie steuer
 3. Die Größe stellt jeder für sich ein. Das Gerät merkt sie sich.
 {{< /shot >}}
 
-Dazwischen wählen Sie, was zu sehen ist: *Noten*, *Text*, *Folien* oder die *Übersicht*.
+Dazwischen wählen Sie, was zu sehen ist: *Noten*, *Text*, *Text mit Akkorden*, *Folien* oder die *Übersicht*.
 
 ### Noten kompakt oder nacheinander {#notendarstellung}
 
@@ -63,7 +63,26 @@ Für die Noten gibt es zwei Darstellungen:
 
 *Kompakt* passt, wenn Sie das Lied kennen und den Überblick behalten möchten. *Wie gesungen* ist bequemer bei vielen Strophen oder einem ungewohnten Ablauf, weil Sie nur von oben nach unten lesen. In beiden Darstellungen hebt die Synchronisierung hervor, was gerade gesungen wird. Auf schmalen Bildschirmen stehen beide in einem gemeinsamen Auswahlfeld, zum Beispiel als *Noten · Kompakt*.
 
+### Text mit Akkorden und Spalten {#chords}
+
+{{< shot name="team-chords" alt="Mitarbeiteransicht mit Akkorden über dem Text in zwei Spalten" >}}
+1. *Text mit Akkorden* setzt die Akkorde über die Silben. Die Ansicht wird bei Liedern angeboten, die Akkorde und eine Melodie enthalten.
+2. Der Regler *Breite der Spalten* macht Noten und Text schmaler. Ist genug Platz, stehen mehrere Spalten nebeneinander, und Sie müssen weniger scrollen.
+{{< /shot >}}
+
+Den Regler öffnet die Schaltfläche mit dem Doppelpfeil, auf sehr breiten Bildschirmen ist er immer zu sehen. Das Gerät merkt sich Größe und Breite für jede Ansicht getrennt.
+
 Auf dem Computer mit Cantara öffnen Sie die Ansicht über *Mitarbeiteransicht öffnen*. Solange keine Präsentation läuft, zeigt sie dort den aktuellen Ablauf und eignet sich damit auch für die Probe.
+
+## Eine Präsentation von einem anderen Computer öffnen {#remote}
+
+Auch ein Computer mit installiertem Cantara kann mitlesen oder steuern. Er zeichnet die Folien selbst und überträgt deshalb nur wenige Daten.
+
+1. Geben Sie die Adresse der Präsentation in das Suchfeld ein, zum Beispiel `192.168.1.20:8420` oder den Link eines [Cantara-Servers](handbook/server-use#teilen).
+2. Cantara zeigt an, was unter dieser Adresse freigegeben ist: die Präsentation, die Moderatorenkonsole und die Mitarbeiteransicht.
+3. Klicken Sie auf das Gewünschte. Es öffnet sich in einem eigenen Fenster, auch neben einer eigenen Präsentation.
+
+Ist ein Passwort nötig, fragt Cantara danach. Bricht die Verbindung ab, bleibt die letzte Folie stehen, und Cantara verbindet sich von selbst wieder. Auf dem Telefon und in der Browser-Version öffnet sich stattdessen die Internetseite der Präsentation. Im lokalen Netzwerk muss auf beiden Computern eine aktuelle Version laufen.
 
 ## Darstellungen: für jeden Bildschirm das Passende {#darstellungen}
 

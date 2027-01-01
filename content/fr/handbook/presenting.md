@@ -1,7 +1,7 @@
 ---
 title: "Présenter"
 description: "La console de présentation, les touches, plusieurs écrans et les changements en cours de présentation."
-weight: 5
+weight: 50
 part: 2
 ---
 
@@ -36,6 +36,10 @@ La personne qui pilote tout en jouant ou en chantant peut lire la partition dire
 Les strophes et les refrains suivent l’ordre dans lequel on les chante. Un clic sur une strophe affiche sa diapositive. Si une strophe occupe plusieurs diapositives, sa partition apparaît une seule fois en haut, suivie des passages de texte sur lesquels vous pouvez cliquer. Les chants sans partition restent affichés sous forme de texte.
 
 Le bouton est visible dans la vue *Texte* dès que le déroulé contient au moins un chant avec partition. Cantara retient s’il est activé. Pour jouer avec son propre appareil, la [vue d’équipe](handbook/network#teamview) convient mieux.
+
+### Les accords dans la console {#chords}
+
+Si le déroulé contient un chant avec accords et mélodie, le bouton *Texte avec accords* se trouve à côté. Il place les accords au-dessus des syllabes sur lesquelles ils sont joués. Le vidéoprojecteur continue d’afficher ce que vous avez réglé pour lui.
 
 ## Touches
 

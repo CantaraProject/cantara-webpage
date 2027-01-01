@@ -8,9 +8,11 @@ Dieses Handbuch beginnt mit dem häufigsten Fall: Sie möchten für den nächste
 | Ich möchte … | Kapitel |
 |---|---|
 | schnell eine Präsentation mit einigen Liedern erstellen | [Schnellstart](handbook/quick-start) |
+| sehen, wie andere Cantara einsetzen | [Beispiele aus der Praxis](handbook/scenarios) |
 | Cantara installieren | [Installation](handbook/installation) |
 | meine Lieder einbinden oder fertige Sammlungen nutzen | [Liederverzeichnisse](handbook/repositories) |
 | den Ablauf mit Bildern, Videos und Predigtfolien ergänzen | [Den Ablauf zusammenstellen](handbook/running-order) |
+| Bibeltexte zeigen oder lesen | [Bibelstellen](handbook/bible) |
 | die Präsentation vorführen und steuern | [Präsentieren](handbook/presenting) |
 | ein Lied schreiben, verbessern oder transponieren | [Lieder bearbeiten](handbook/songs) |
 | Farben, Schrift und Hintergrund ändern | [Designs](handbook/designs) |
@@ -21,4 +23,4 @@ Dieses Handbuch beginnt mit dem häufigsten Fall: Sie möchten für den nächste
 | selbst einen Server betreiben | [Einen Cantara-Server betreiben](handbook/server-host) |
 
 > [!NOTE]
-> Das Handbuch beschreibt den Entwicklungsstand vom Dezember 2026. In einer älteren Vorabversion können einzelne Funktionen fehlen oder anders heißen. Die Bilder stammen aus der Browser-Version, die im Programm vorhandene Schaltflächen teilweise nicht enthält.
+> Das Handbuch beschreibt den Entwicklungsstand vom Januar 2027. In einer älteren Vorabversion können einzelne Funktionen fehlen oder anders heißen. Die Bilder stammen aus der Browser-Version, die im Programm vorhandene Schaltflächen teilweise nicht enthält.

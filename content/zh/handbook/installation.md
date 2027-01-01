@@ -1,7 +1,7 @@
 ---
 title: 安装
 description: 在 Windows、macOS、Linux 和 Android 上安装 Cantara，或在浏览器中使用。
-weight: 2
+weight: 20
 part: 1
 ---
 
@@ -71,7 +71,7 @@ Cantara 支持 Android 7 及以上的手机和平板。
 
 ## 在浏览器中使用 {#browser}
 
-[浏览器版](https://cantaraproject.github.io/Cantara/)无需安装，并自带公有领域的诗歌。它主要用于查阅诗歌，所以启动后先显示详细视图。单击右下角的 *选集* 可以进入选择窗口。演示会在新标签页中打开。如果没有出现，多半是浏览器拦截了弹出窗口。
+[浏览器版](https://cantaraproject.github.io/Cantara/)无需安装，自带公有领域的诗歌。演示会在新标签页中打开。如果没有出现，多半是浏览器拦截了弹出窗口。
 
 与安装版相比，它有以下限制：
 
@@ -79,12 +79,15 @@ Cantara 支持 Android 7 及以上的手机和平板。
 - 不能在本地网络中投放和控制演示。
 - 不能把流程导出为 PDF。
 - 添加 GitHub 存储库可能失败，因为浏览器不一定允许从 GitHub 读取数据。
+- eBible.org 的圣经译本要先下载，再[手动添加文件](handbook/bible#add)。
 
 [Cantara 服务器](handbook/server-use)提供的浏览器版功能更多，它使用服务器上的资料库，并把修改保存在那里。
 
 ## 界面语言 {#language}
 
 Cantara 使用系统的语言。如需更换，请打开 *设置 → 用户界面*，修改立即生效。诗歌不受影响。
+
+在同一个地方，可以用 *默认视图* 决定 Cantara 启动时打开选择窗口还是详细视图。如果主要用 Cantara 查找诗歌，这样可以少点一次。
 
 ## 自行编译
 

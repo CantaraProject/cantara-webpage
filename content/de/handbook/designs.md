@@ -2,7 +2,7 @@
 title: "Designs: das Aussehen der Folien"
 linkTitle: Designs
 description: Mitgelieferte Designs verwenden, eigene erstellen und weitergeben.
-weight: 7
+weight: 70
 part: 3
 ---
 
@@ -50,7 +50,7 @@ Im Editor stellen Sie ein:
 
 ## Je nach Inhalt ein anderes Design
 
-Unter *Standard-Design je Quelltyp* geben Sie Liedern, Bildern, Videos, PDF-Dateien, Präsentationen und Markdown-Texten je ein eigenes Standarddesign. Es gilt, solange ein Element im Ablauf kein eigenes Design hat.
+Unter *Standard-Design je Quelltyp* geben Sie Liedern, Bildern, Präsentationsdateien, Markdown-Texten, Videos und Bibelstellen je ein eigenes Standarddesign. Es gilt, solange ein Element im Ablauf kein eigenes Design hat.
 
 ## Designs für Mitwirkende {#monitor}
 

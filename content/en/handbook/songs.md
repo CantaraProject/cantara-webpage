@@ -2,7 +2,7 @@
 title: Viewing, creating and editing songs
 linkTitle: Editing songs
 description: The detail view, new songs from pasted text, notes, transposing and hymnal numbers.
-weight: 6
+weight: 60
 part: 3
 ---
 
@@ -14,7 +14,15 @@ Songs are viewed and edited in the detail view. Open it with the *Detail View...
 3. *Export* creates a song sheet or another file from this song, see [Import and export](handbook/import-export#songsheet).
 {{< /shot >}}
 
-If a song has notes, switch between *Text* and *Notation*. The size of both can be adjusted.
+At the top you switch between *Text*, *Text with chords* and *Notation*, depending on what the song contains. The size of each can be adjusted.
+
+### Text with chords {#chords}
+
+{{< shot name="chords" alt="Song in the detail view with the chords above the syllables" >}}
+1. *Text with chords* shows the chords exactly above the syllables on which they are played.
+{{< /shot >}}
+
+Cantara works out these places from the notes. A song therefore needs both chords and a melody. When you transpose it, the chords change along with it. You find the same display in the [presenter console](handbook/presenting#chords), in the [team view](handbook/network#teamview) and on the [slides](handbook/song-slides).
 
 ## Creating a new song {#new}
 

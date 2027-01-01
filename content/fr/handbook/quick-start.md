@@ -2,7 +2,7 @@
 title: "Démarrage rapide : une présentation avec quelques chants"
 linkTitle: "Démarrage rapide"
 description: "Du premier lancement à la présentation prête en quelques minutes."
-weight: 1
+weight: 10
 part: 1
 ---
 
@@ -55,3 +55,5 @@ Vous avez là tout ce qu’il faut pour une soirée de chants ou un culte simple
 - Dans [Préparer le déroulé](handbook/running-order), vous ajoutez les diapositives de la prédication, des images et des vidéos.
 - Dans [Modifier des chants](handbook/songs), vous créez vos propres chants.
 - [Importer et exporter](handbook/import-export) explique comment enregistrer le déroulé terminé pour dimanche.
+- [Afficher et lire des passages bibliques](handbook/bible) décrit les passages pour la lecture.
+- Les [exemples pratiques](handbook/scenarios) présentent des déroulés complets, du groupe de maison au culte avec équipe musicale.

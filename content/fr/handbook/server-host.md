@@ -2,7 +2,7 @@
 title: "Gérer un serveur Cantara"
 linkTitle: "Gérer un serveur"
 description: "Installation avec Docker, HTTPS, membres et droits, connexion, courrier et sauvegardes."
-weight: 12
+weight: 120
 part: 4
 ---
 
@@ -28,11 +28,11 @@ Ouvrez `deploy/.env` et renseignez au moins ces valeurs :
 
 | Variable | Signification |
 |---|---|
-| `POSTGRES_PASSWORD` | mot de passe de la base de données |
+| `POSTGRES_PASSWORD` | mot de passe de la base de données, lettres et chiffres uniquement |
 | `CANTARA_PUBLIC_URL` | adresse à laquelle on accède au serveur, sans barre oblique à la fin |
 | `CANTARA_TENANT_NAME` | nom de votre Église |
 | `CANTARA_BOOTSTRAP_ADMIN_EMAIL` | adresse électronique du premier administrateur |
-| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | son mot de passe pour la première connexion |
+| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | son mot de passe pour la première connexion, au moins 10 caractères |
 
 Lancez ensuite le serveur :
 
@@ -43,7 +43,9 @@ docker compose -f deploy/docker-compose.yml up -d
 La première fois, l’image est construite sur votre machine, ce qui peut prendre un moment. Le serveur répond ensuite à l’adresse `http://localhost:8080`. Connectez-vous comme administrateur et changez le mot de passe.
 
 > [!WARNING]
-> Le fichier d’exemple contient des valeurs provisoires comme `change-me`. Remplacez-les toutes avant que le serveur soit accessible depuis Internet.
+> Dans le fichier d’exemple, les mots de passe sont vides. Choisissez les vôtres, par exemple avec `openssl rand -hex 24`. Sans mot de passe d’administrateur choisi par vous, le serveur ne démarre pas.
+
+Au départ, le serveur n’est accessible que depuis l’ordinateur sur lequel il tourne. Les autres appareils s’y connectent par un proxy inverse, comme le montre la section suivante. Pour un simple essai sur votre propre réseau, ouvrez-le avec `CANTARA_BIND=0.0.0.0`. Les mots de passe sont alors transmis sans chiffrement.
 
 ## HTTPS avec un proxy inverse
 
@@ -77,10 +79,9 @@ Les lignes contenant `Upgrade` sont nécessaires aux présentations partagées. 
 
 ```ini
 CANTARA_PUBLIC_URL=https://songs.example.org
-CANTARA_BEHIND_PROXY=true
 ```
 
-`CANTARA_BEHIND_PROXY` ne doit être activé que s’il y a réellement un proxy devant. Le serveur compte alors aussi les tentatives de connexion par adresse réseau. Veillez à ce que le port 8080 ne soit pas accessible en plus de l’extérieur.
+Si l’adresse commence par `https://`, le serveur suppose qu’un proxy se trouve devant lui et compte aussi les tentatives de connexion par adresse réseau. Si ce n’est pas le cas, indiquez `CANTARA_BEHIND_PROXY=false`. Laissez `CANTARA_BIND` à sa valeur par défaut, pour que le port 8080 ne soit pas aussi accessible de l’extérieur.
 
 ## Membres, groupes et bibliothèques {#admin}
 
@@ -99,6 +100,16 @@ L’administration s’ouvre dans le navigateur sous `/admin`, ou dans l’appli
 
 Les administrateurs peuvent toujours tout faire dans leur organisation. Les droits valent pour des bibliothèques entières. Si seules quelques personnes doivent voir un chant, placez-le dans une bibliothèque à part.
 
+### Valeurs par défaut de l’organisation {#defaults}
+
+Sur la même page, les administrateurs règlent aussi :
+
+- *Présentations partagées* : ce que les membres peuvent faire d’une présentation partagée, tant que rien d’autre n’est choisi lors du partage. Les niveaux sont expliqués dans [Utiliser un serveur Cantara](handbook/server-use#order).
+- *Taille maximale des fichiers* : en mégaoctets, pour les chants, les images, les vidéos et les autres types de fichiers. Sans indication, les chants et les textes Markdown peuvent atteindre 5 Mo, et tout le reste ce que permet le serveur.
+- *Comptes de ce serveur* : uniquement pour la personne qui gère le serveur. Vous y bloquez des comptes et créez avec *Lien pour un nouveau mot de passe* un lien pour quelqu’un qui a oublié son mot de passe.
+
+Les [traductions de la Bible](handbook/bible) se placent dans une bibliothèque, comme les chants. Elles sont alors à la disposition de tous ceux qui peuvent lire cette bibliothèque.
+
 ## Invitations par courrier électronique
 
 ```ini
@@ -110,6 +121,8 @@ CANTARA_MAIL_FROM=Cantara <cantara@example.org>
 ```
 
 `starttls` utilise le port 587 et `tls` le port 465. Si un message ne peut pas être envoyé, l’invitation reste valable et vous transmettez le lien vous-même.
+
+Une fois l’envoi d’e-mails configuré, les nouveaux utilisateurs confirment aussi leur adresse, et un mot de passe oublié peut être réinitialisé sans votre aide.
 
 ## Connexion avec des comptes existants (OpenID Connect)
 
@@ -125,7 +138,7 @@ Si vous le souhaitez, toute personne qui se connecte par cette voie devient memb
 | `CANTARA_ALLOW_SHARING` | `true` | partager des présentations par lien |
 | `CANTARA_SINGLE_TENANT` | `true` | une organisation par serveur, `false` pour plusieurs |
 | `CANTARA_DATA` | volume Docker | répertoire des fichiers, par exemple `/srv/cantara/files` |
-| `CANTARA_MAX_UPLOAD_BYTES` | 2 Gio | taille maximale d’un fichier |
+| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | taille maximale d’un fichier, peut être limitée davantage [par type de fichier](#defaults) |
 | `CANTARA_MAX_ORGANISATION_BYTES` | sans limite | espace par organisation |
 | `CANTARA_SESSION_DAYS` | 30 | jours avant la déconnexion d’un navigateur inactif |
 | `CANTARA_PROGRAM_DAYS` | 180 | de même pour l’application installée |

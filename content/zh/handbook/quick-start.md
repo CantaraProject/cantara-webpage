@@ -2,7 +2,7 @@
 title: 快速入门：用几首诗歌做一场演示
 linkTitle: 快速入门
 description: 几分钟内，从首次启动到完成诗歌演示。
-weight: 1
+weight: 10
 part: 1
 ---
 
@@ -55,3 +55,5 @@ part: 1
 - 加入讲道幻灯片、图片和视频，请看[编排流程](handbook/running-order)。
 - 录入自己的诗歌，请看[编辑诗歌](handbook/songs)。
 - 把排好的流程保存到主日使用，请看[导入与导出](handbook/import-export)。
+- 准备读经的经文，请看[展示和阅读经文](handbook/bible)。
+- 从家庭小组到有音乐团队的聚会，完整的流程请看[使用实例](handbook/scenarios)。

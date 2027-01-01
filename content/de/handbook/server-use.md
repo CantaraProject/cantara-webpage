@@ -2,7 +2,7 @@
 title: Einen Cantara-Server nutzen
 linkTitle: Einen Server nutzen
 description: Gemeinsame Bibliotheken, Abläufe und Designs verwenden und Präsentationen über das Internet teilen.
-weight: 11
+weight: 110
 part: 4
 ---
 
@@ -13,6 +13,8 @@ Brauchen Sie einen Server? Für eine Person mit einem Computer genügt ein Ordne
 ## Im Browser anmelden
 
 Öffnen Sie die Adresse des Servers. Mit einer Einladung legen Sie über den zugeschickten Link Ihr Konto an. Nach der Anmeldung steht Ihnen Cantara im Browser zur Verfügung, mit den Bibliotheken, die für Sie freigegeben sind.
+
+Haben Sie Ihr Passwort vergessen, fordern Sie auf der Anmeldeseite einen Link für ein neues an. Verschickt der Server keine E-Mails, erstellt die Person, die ihn verwaltet, einen solchen Link für Sie.
 
 ## Das installierte Programm verbinden {#anmelden}
 
@@ -55,6 +57,33 @@ Im Unterschied zum [lokalen Netzwerk](handbook/network) dürfen die Zuschauer hi
 3. Geben Sie den Link weiter. Es gibt je einen zum Ansehen und einen zum Steuern.
 
 Wer den Link zum Ansehen hat, sieht die Präsentation ohne Konto und kann auch die Mitarbeiteransicht öffnen. Zum Steuern ist eine Anmeldung nötig, solange Sie *Steuern ohne Anmeldung* nicht einschalten. Endet die Präsentation, wird der Link ungültig.
+
+### Die Präsentation mit ihrem Ablauf verbinden {#order}
+
+Ist der Ablauf auf dem Server gespeichert, kann die geteilte Präsentation ihm zugeordnet werden. Dann brauchen Mitglieder Ihrer Gemeinde keinen Link mehr.
+
+{{< shot name="server-share" alt="Teilen über den Server mit Ablauf und Berechtigungen" >}}
+1. *Gehört zum Ablauf* nennt den Ablauf. Haben Sie ihn vom Server geöffnet oder dort gespeichert, ist er bereits ausgewählt.
+2. Unter *Berechtigungen für Mitglieder* legen Sie fest, wer was darf. Die Vorgaben stammen von Ihrer Gemeinde.
+{{< /shot >}}
+
+| Berechtigung | Erlaubt |
+|---|---|
+| *Kein Zugriff* | nichts, der Ablauf zeigt aber, dass er gerade präsentiert wird |
+| *Ansehen* | die Präsentation mitverfolgen |
+| *Ansehen und Mitarbeiteransicht* | zusätzlich Noten, Texte und Folien in der Mitarbeiteransicht |
+| *Steuern* | zusätzlich die Moderatorenkonsole |
+
+Die Berechtigung gilt für alle Mitglieder, für eine Gruppe oder für einzelne Personen. Trifft mehreres zu, zählt die weitreichendste. Wer die Präsentation teilt, darf sie immer steuern, ebenso die Administratoren.
+
+### Einer laufenden Präsentation beitreten {#join}
+
+{{< shot name="server-join" alt="Liste der Abläufe auf dem Server, einer wird gerade präsentiert" >}}
+1. Hinter *Server* sehen Sie bei jedem Ablauf, ob und von wem er gerade präsentiert wird.
+2. Mit *Beitreten*, *Steuern* oder *Mitarbeiteransicht* öffnen Sie, was für Sie freigegeben ist.
+{{< /shot >}}
+
+Dieselben Schaltflächen stehen über dem Ablauf, sobald Sie ihn geöffnet haben. Beginnt die Präsentation erst später, erscheinen sie nach kurzer Zeit von selbst.
 
 ## Abmelden
 

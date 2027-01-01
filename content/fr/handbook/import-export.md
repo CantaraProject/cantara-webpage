@@ -1,7 +1,7 @@
 ---
 title: "Importer et exporter"
 description: "Enregistrer des déroulés, exporter vers PowerPoint et PDF, imprimer des chants et ajouter des fichiers."
-weight: 9
+weight: 90
 part: 3
 ---
 
@@ -30,6 +30,8 @@ Les deux boutons se trouvent en bas de la fenêtre de sélection.
 **Sélection Cantara** est le bon format si vous préparez le samedi et présentez le dimanche. Le fichier contient tout le nécessaire et s’ouvre sur n’importe quel ordinateur doté de Cantara 3. Pour Cantara 2, la même boîte de dialogue propose les formats `.songtex` et `.json`, qui ne peuvent contenir que des chants.
 
 Lors d’une exportation vers **PowerPoint**, les diapositives issues de fichiers `.pptx` existants gardent leurs animations. Si elles ont un autre format de page ou proviennent d’un fichier `.odp`, elles sont insérées comme images.
+
+Les accords au-dessus du texte n’apparaissent ni dans l’export PowerPoint ni dans le PDF des diapositives, qui ne contiennent que le texte. Les passages bibliques sont enregistrés avec leur texte. Ils peuvent donc aussi s’afficher sur un ordinateur qui n’a pas la traduction.
 
 ### Vos propres modèles de texte
 

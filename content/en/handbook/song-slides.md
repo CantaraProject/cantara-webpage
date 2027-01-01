@@ -2,7 +2,7 @@
 title: "Song slides: how songs are divided"
 linkTitle: Song slides
 description: Lines per slide, several languages, notes, title slide and song details.
-weight: 8
+weight: 80
 part: 3
 ---
 
@@ -27,6 +27,8 @@ Under *Layout*, you choose one of three options:
 - **Notation and languages:** You put together line by line what appears. The notes include the words of the first language, and further languages follow below.
 
 If a song lacks the chosen language, Cantara shows the default language. The switch for *Jianpu* replaces the staff on the slides with numbers.
+
+With the switch *Text with chords*, the slides show the chords above the syllables. Usually this is not meant for the projector but for a screen in front of the band: create song slide settings of their own for it and assign them to the right [view](handbook/network#views).
 
 ### Example: English and Chinese together {#bilingual}
 

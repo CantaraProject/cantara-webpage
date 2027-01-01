@@ -1,7 +1,7 @@
 ---
 title: 从 Cantara 2 升级
 description: Cantara 3 会接收哪些设置，与旧版本有什么不同。
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Cantara 2 保存的 `.songtex` 和 `.json` 流程文件，可以用 *导入...* 
 | 诗歌信息中写 `{author}`（视版本而定） | `{{author}}` |
 | `{%author%}词：{author}{%end%}`（视版本而定） | `{{#if author}}词：{{author}}{{/if}}` |
 | 用第二个窗口控制 | [演讲者控制台](handbook/presenting#console)，也可以用手机控制 |
-| 只有诗歌 | 另有图片、PDF、PowerPoint、视频和 Markdown |
+| 只有诗歌 | 另有圣经经文、图片、PDF、PowerPoint、视频和 Markdown |

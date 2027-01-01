@@ -8,9 +8,11 @@ This handbook begins with the most common case: you want to show a few songs at 
 | I want to … | Chapter |
 |---|---|
 | quickly create a presentation with a few songs | [Quick start](handbook/quick-start) |
+| see how others use Cantara | [Examples from practice](handbook/scenarios) |
 | install Cantara | [Installation](handbook/installation) |
 | add my songs or use ready-made collections | [Song repositories](handbook/repositories) |
 | add pictures, videos and sermon slides | [Putting together the running order](handbook/running-order) |
+| show or read Bible texts | [Bible passages](handbook/bible) |
 | run and control the presentation | [Presenting](handbook/presenting) |
 | write, correct or transpose a song | [Editing songs](handbook/songs) |
 | change colors, fonts and background | [Designs](handbook/designs) |
@@ -21,4 +23,4 @@ This handbook begins with the most common case: you want to show a few songs at 
 | run a server myself | [Running a Cantara server](handbook/server-host) |
 
 > [!NOTE]
-> The handbook describes the state of development in December 2026. In an older preview version, some features may be missing or have different names. The pictures come from the browser version, which lacks some of the buttons found in the installed program.
+> The handbook describes the state of development in January 2027. In an older preview version, some features may be missing or have different names. The pictures come from the browser version, which lacks some of the buttons found in the installed program.

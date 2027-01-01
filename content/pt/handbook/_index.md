@@ -8,9 +8,11 @@ Este manual começa pelo caso mais comum: quer mostrar alguns cânticos no próx
 | Quero… | Capítulo |
 |---|---|
 | criar rapidamente uma apresentação com alguns cânticos | [Início rápido](handbook/quick-start) |
+| ver como outros usam o Cantara | [Exemplos práticos](handbook/scenarios) |
 | instalar o Cantara | [Instalação](handbook/installation) |
 | acrescentar os meus cânticos ou usar coleções prontas | [Repositórios de cânticos](handbook/repositories) |
 | acrescentar imagens, vídeos e diapositivos da pregação | [Preparar o alinhamento](handbook/running-order) |
+| mostrar ou ler textos bíblicos | [Passagens bíblicas](handbook/bible) |
 | mostrar e controlar a apresentação | [Apresentar](handbook/presenting) |
 | escrever, corrigir ou transpor um cântico | [Editar cânticos](handbook/songs) |
 | mudar cores, tipo de letra e fundo | [Designs](handbook/designs) |
@@ -21,4 +23,4 @@ Este manual começa pelo caso mais comum: quer mostrar alguns cânticos no próx
 | gerir um servidor próprio | [Gerir um servidor Cantara](handbook/server-host) |
 
 > [!NOTE]
-> O manual descreve o estado de desenvolvimento de dezembro de 2026. Numa versão preliminar mais antiga podem faltar funções ou ter outro nome. As imagens vêm da versão para o navegador, que não tem alguns dos botões da aplicação instalada.
+> O manual descreve o estado de desenvolvimento de janeiro de 2027. Numa versão preliminar mais antiga podem faltar funções ou ter outro nome. As imagens vêm da versão para o navegador, que não tem alguns dos botões da aplicação instalada.

@@ -1,7 +1,7 @@
 ---
 title: "Os formatos de cântico"
 description: "Estrutura dos ficheiros .song e .song.yml com partitura, acordes, idiomas e ordens."
-weight: 14
+weight: 140
 part: 5
 ---
 

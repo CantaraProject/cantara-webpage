@@ -2,7 +2,7 @@
 title: "Diapositivos de cânticos: como a letra se divide"
 linkTitle: "Diapositivos de cânticos"
 description: "Linhas por diapositivo, vários idiomas, partitura, diapositivo de título e dados do cântico."
-weight: 8
+weight: 80
 part: 3
 ---
 
@@ -27,6 +27,8 @@ Em *Disposição* escolhe uma de três possibilidades:
 - **Partitura e idiomas:** Compõe linha a linha o que aparece. A partitura inclui a letra do primeiro idioma, e os outros seguem por baixo.
 
 Se a um cântico faltar o idioma pretendido, o Cantara mostra o predefinido. O interruptor do jianpu substitui nos diapositivos a pauta por números.
+
+Com o interruptor *Texto com acordes*, os diapositivos mostram os acordes sobre as sílabas. Normalmente isto não se destina ao projetor, mas a um ecrã da banda: crie para isso definições de diapositivos próprias e atribua-as à [vista](handbook/network#views) certa.
 
 ### Exemplo: português e inglês juntos {#bilingual}
 

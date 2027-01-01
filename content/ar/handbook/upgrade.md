@@ -1,7 +1,7 @@
 ---
 title: "الانتقال من Cantara 2 إلى Cantara 3"
 description: "ما الذي ينقله Cantara 3 وما الذي تغيّر عن الإصدار السابق."
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ part: 5
 | `{author}` في سطر البيانات (بحسب الإصدار) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (بحسب الإصدار) | `{{#if author}}Author: {{author}}{{/if}}` |
 | نافذة ثانية للتحكم | [لوحة تحكم مقدّم العرض](handbook/presenting#console)، ومن الهاتف أيضًا |
-| الترانيم وحدها | صور وPDF وPowerPoint وفيديو وMarkdown أيضًا |
+| الترانيم وحدها | المقاطع الكتابية والصور وPDF وPowerPoint والفيديو وMarkdown أيضًا |

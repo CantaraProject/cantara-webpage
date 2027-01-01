@@ -2,7 +2,7 @@
 title: "Designs: o aspeto dos diapositivos"
 linkTitle: "Designs"
 description: "Usar os designs incluídos, criar os próprios e partilhá-los."
-weight: 7
+weight: 70
 part: 3
 ---
 
@@ -50,7 +50,7 @@ No editor ajustam-se:
 
 ## Um design diferente conforme o conteúdo
 
-Em *Design predefinido para cada tipo de fonte* atribui um design predefinido a cânticos, imagens, vídeos, ficheiros PDF, apresentações e textos Markdown. Vale enquanto um elemento do alinhamento não tiver um design próprio.
+Em *Design predefinido para cada tipo de fonte* atribui um design predefinido a cânticos, imagens, ficheiros de apresentação, textos Markdown, vídeos e passagens bíblicas. Vale enquanto um elemento do alinhamento não tiver um design próprio.
 
 ## Designs para quem participa {#monitor}
 

@@ -20,6 +20,6 @@ Ajudam três informações: o que fez, o que esperava e o que aconteceu em vez d
 ## Colaborar
 
 - **Contribuir com cânticos:** As coleções públicas [hymns-de](https://github.com/CantaraProject/hymns-de) e [hymns-en](https://github.com/CantaraProject/hymns-en) contêm cânticos do domínio público. Também pode inscrever uma coleção própria no [diretório de coleções](https://github.com/CantaraProject/song-repository-directory). Ainda não há nenhuma em português.
-- **Traduzir:** A interface está disponível em 31 idiomas, e as correções de falantes nativos são bem-vindas. As traduções estão na pasta `translations` do [código-fonte](https://github.com/CantaraProject/Cantara); os originais em inglês e alemão, em `locales`.
+- **Traduzir:** A interface está disponível em 40 idiomas, e as correções de falantes nativos são bem-vindas. As traduções estão na pasta `translations` do [código-fonte](https://github.com/CantaraProject/Cantara); os originais em inglês e alemão, em `locales`.
 - **Programar:** O Cantara 3 está escrito em Rust com a framework Dioxus. O ficheiro [CONTRIBUTING.md](https://github.com/CantaraProject/Cantara/blob/master/CONTRIBUTING.md) descreve como se verificam as alterações.
 - **Recomendar:** Fale do Cantara a outras igrejas.

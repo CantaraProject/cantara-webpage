@@ -1,7 +1,7 @@
 ---
 title: "Passer de Cantara 2 à Cantara 3"
 description: "Ce que Cantara 3 reprend et ce qui a changé par rapport à la version précédente."
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Les déroulés enregistrés dans Cantara 2 avec les extensions `.songtex` et `.j
 | `{author}` dans la ligne de métadonnées (selon la version) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (selon la version) | `{{#if author}}Author: {{author}}{{/if}}` |
 | seconde fenêtre pour le pilotage | [console de présentation](handbook/presenting#console), aussi depuis le téléphone |
-| des chants seulement | aussi des images, PDF, fichiers PowerPoint, vidéos et textes Markdown |
+| des chants seulement | aussi des passages bibliques, images, PDF, fichiers PowerPoint, vidéos et textes Markdown |

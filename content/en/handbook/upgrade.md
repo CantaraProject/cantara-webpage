@@ -1,7 +1,7 @@
 ---
 title: Moving from Cantara 2
 description: What Cantara 3 takes over and what has changed since the previous version.
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Running orders saved in Cantara 2 with the extensions `.songtex` and `.json` can
 | `{author}` in the metadata line (depending on the version) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (depending on the version) | `{{#if author}}Author: {{author}}{{/if}}` |
 | second window for controlling | [presenter console](handbook/presenting#console), also from a phone |
-| songs only | also pictures, PDF, PowerPoint, videos and Markdown |
+| songs only | also Bible passages, pictures, PDF, PowerPoint, videos and Markdown |

@@ -1,7 +1,7 @@
 ---
 title: Umstieg von Cantara 2
 description: Was Cantara 3 übernimmt und was sich gegenüber der Vorgängerversion ändert.
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Gespeicherte Abläufe aus Cantara 2 mit den Endungen `.songtex` und `.json` öff
 | `{author}` in der Metadatenzeile (je nach Version) | `{{author}}` |
 | `{%author%}Autor: {author}{%end%}` (je nach Version) | `{{#if author}}Autor: {{author}}{{/if}}` |
 | zweites Fenster zur Steuerung | [Moderatorenkonsole](handbook/presenting#konsole), auch vom Telefon aus |
-| nur Lieder | zusätzlich Bilder, PDF, PowerPoint, Videos und Markdown |
+| nur Lieder | zusätzlich Bibelstellen, Bilder, PDF, PowerPoint, Videos und Markdown |

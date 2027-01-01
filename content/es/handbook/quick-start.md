@@ -2,7 +2,7 @@
 title: "Inicio rápido: una presentación con algunas canciones"
 linkTitle: "Inicio rápido"
 description: "Del primer inicio a la presentación terminada en pocos minutos."
-weight: 1
+weight: 10
 part: 1
 ---
 
@@ -55,3 +55,5 @@ Con esto tiene todo lo necesario para una velada de canto o un culto sencillo.
 - En [Preparar el programa](handbook/running-order) añade diapositivas de la predicación, imágenes y vídeos.
 - En [Editar canciones](handbook/songs) crea sus propias canciones.
 - [Importar y exportar](handbook/import-export) explica cómo guardar el programa terminado para el domingo.
+- [Mostrar y leer pasajes bíblicos](handbook/bible) describe los pasajes para la lectura.
+- En los [ejemplos prácticos](handbook/scenarios) encontrará programas completos, desde el grupo en casa hasta el culto con equipo de música.

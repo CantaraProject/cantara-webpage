@@ -1,7 +1,7 @@
 ---
 title: "Presentar"
 description: "La consola del presentador, las teclas, varias pantallas y los cambios durante la presentación."
-weight: 5
+weight: 50
 part: 2
 ---
 
@@ -36,6 +36,10 @@ Quien controla la presentación y además toca o canta puede leer la partitura e
 Las estrofas y los estribillos están en el orden en que se cantan. Un clic en una estrofa muestra su diapositiva. Si una estrofa ocupa varias diapositivas, su partitura aparece una sola vez arriba, y debajo siguen los fragmentos de texto en los que puede hacer clic. Las canciones sin partitura siguen apareciendo como texto.
 
 El botón se ve en la vista *Texto* cuando el programa contiene al menos una canción con partitura. Cantara recuerda si está activado. Para tocar con un dispositivo propio es más adecuada la [vista del equipo](handbook/network#teamview).
+
+### Acordes en la consola {#chords}
+
+Si el programa contiene una canción con acordes y melodía, al lado aparece el botón *Texto con acordes*. Coloca los acordes sobre las sílabas en las que se tocan. El proyector sigue mostrando lo que haya configurado para él.
 
 ## Teclas
 

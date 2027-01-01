@@ -2,7 +2,7 @@
 title: "Quick start: a presentation with a few songs"
 linkTitle: Quick start
 description: From the first start to a finished song presentation in a few minutes.
-weight: 1
+weight: 10
 part: 1
 ---
 
@@ -55,3 +55,5 @@ That is everything you need for an evening of singing or a simple service.
 - Add sermon slides, pictures and videos in [Putting together the running order](handbook/running-order).
 - Create your own songs in [Editing songs](handbook/songs).
 - [Import and export](handbook/import-export) explains how to save the finished running order for Sunday.
+- Bible passages for the reading are described in [Showing and reading Bible passages](handbook/bible).
+- Complete running orders, from the home group to the service with a music team, can be found in the [examples from practice](handbook/scenarios).

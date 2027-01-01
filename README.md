@@ -20,6 +20,7 @@ Die Seite steht dann unter <http://localhost:1313>. `hugo` ohne weitere Angaben 
 | `i18n/` | kurze Beschriftungen wie „Nächstes Kapitel“ |
 | `layouts/`, `assets/css`, `assets/js` | Vorlagen, Gestaltung, Suche |
 | `assets/img/shots/<sprache>` | Bildschirmfotos für das Handbuch |
+| `tools/shots` | Programme, die diese Bildschirmfotos aufnehmen, siehe [Anleitung](tools/shots/README.md) |
 | `static/media` | Vorführvideo |
 | `hugo.toml` | Sprachen, Adressen und Einstellungen |
 
@@ -32,7 +33,7 @@ Ein Handbuchkapitel beginnt mit diesen Angaben:
 title: Überschrift der Seite
 linkTitle: Kurzer Name für die Navigation
 description: Ein Satz zum Inhalt.
-weight: 5   # Reihenfolge
+weight: 50  # Reihenfolge, in Zehnerschritten
 part: 2     # Abschnitt in der Navigation, Namen in i18n/*.toml
 ---
 ```
@@ -50,7 +51,7 @@ Ein Bildschirmfoto mit Erklärung der roten Nummern:
 {{< /shot >}}
 ```
 
-Die Markierungen gehören zum Bild. Die Startseite verwendet eigene Bilder ohne Markierungen (`plain-…`). Ändert sich ein Bild, ist es unter gleichem Namen in jedem Sprachordner von `shots` zu ersetzen. Fehlt ein Bild in einer Sprache, erscheint das englische. Das gilt für `slide` (nur Liedtext) und `share` (aus dem englischen Vorführvideo).
+Die Markierungen gehören zum Bild. Die Startseite und die Beispiele verwenden eigene Bilder ohne Markierungen (`plain-…`). Ändert sich die Oberfläche von Cantara, nehmen die Programme in [`tools/shots`](tools/shots/README.md) die Bilder in allen Sprachen neu auf. Fehlt ein Bild in einer Sprache, erscheint das englische. Das gilt nur noch für `share` (aus dem englischen Vorführvideo).
 
 Schräg gesetzte Namen wie `*Einstellungen*` stehen so in der Oberfläche von Cantara. Ändert sich dort eine Übersetzung, muss auch das Handbuch angepasst werden.
 

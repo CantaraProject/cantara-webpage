@@ -2,7 +2,7 @@
 title: "Ver, crear y editar canciones"
 linkTitle: "Editar canciones"
 description: "La vista detallada, canciones nuevas a partir de texto pegado, partituras, transporte y números de himnario."
-weight: 6
+weight: 60
 part: 3
 ---
 
@@ -14,7 +14,15 @@ Las canciones se ven y se editan en la vista detallada. Se abre con el botón *V
 3. *Exportar* crea una hoja con la canción u otro archivo, véase [Importar y exportar](handbook/import-export#songsheet).
 {{< /shot >}}
 
-Si una canción tiene partitura, cambie de vista con *Texto* y *Partitura*. El tamaño de ambas se puede ajustar.
+Arriba cambia entre *Texto*, *Texto con acordes* y *Partitura*, según lo que contenga la canción. El tamaño de cada vista se puede ajustar.
+
+### Texto con acordes {#chords}
+
+{{< shot name="chords" alt="Canción en la vista detallada con los acordes sobre las sílabas" >}}
+1. *Texto con acordes* muestra los acordes justo encima de las sílabas en las que se tocan.
+{{< /shot >}}
+
+Cantara calcula estos lugares a partir de las notas. Por eso una canción necesita acordes y melodía. Al transportarla, los acordes cambian con ella. La misma vista existe en la [consola del presentador](handbook/presenting#chords), en la [vista del equipo](handbook/network#teamview) y en las [diapositivas](handbook/song-slides).
 
 ## Crear una canción nueva {#new}
 

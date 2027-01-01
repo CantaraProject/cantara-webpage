@@ -1,7 +1,7 @@
 ---
 title: "رفتن از Cantara 2 به Cantara 3"
 description: "Cantara 3 چه چیزهایی را برمی‌گیرد و چه چیزی نسبت به نسخهٔ پیشین تغییر کرده است."
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Cantara 3 همچنان پرونده‌های `.song` را می‌خواند و �
 | `{author}` در سطر اطلاعات (بسته به نسخه) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (بسته به نسخه) | `{{#if author}}Author: {{author}}{{/if}}` |
 | پنجرهٔ دوم برای کنترل | [میز فرمان ارائه‌دهنده](handbook/presenting#console)، از تلفن نیز |
-| تنها سرود | تصویر، PDF، ‏PowerPoint، ویدئو و Markdown نیز |
+| تنها سرود | بخش‌های کتاب مقدس، تصویر، PDF، ‏PowerPoint، ویدئو و Markdown نیز |

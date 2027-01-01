@@ -2,7 +2,7 @@
 title: Running a Cantara server
 linkTitle: Running a server
 description: Installation with Docker, HTTPS, members and permissions, login, email and backups.
-weight: 12
+weight: 120
 part: 4
 ---
 
@@ -28,11 +28,11 @@ Open `deploy/.env` and enter at least these values:
 
 | Variable | Meaning |
 |---|---|
-| `POSTGRES_PASSWORD` | password of the database |
+| `POSTGRES_PASSWORD` | password of the database, letters and digits only |
 | `CANTARA_PUBLIC_URL` | address at which the server can be reached, without a trailing slash |
 | `CANTARA_TENANT_NAME` | name of your church |
 | `CANTARA_BOOTSTRAP_ADMIN_EMAIL` | email address of the first administrator |
-| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | their password for the first login |
+| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | their password for the first login, at least 10 characters |
 
 Then start the server:
 
@@ -43,7 +43,9 @@ docker compose -f deploy/docker-compose.yml up -d
 The first time, the image is built on your machine, which can take a while. After that, the server answers at `http://localhost:8080`. Log in as administrator and change the password.
 
 > [!WARNING]
-> The example file contains placeholders such as `change-me`. Replace all of them before the server can be reached from the internet.
+> In the example file, the passwords are empty. Choose your own, for example with `openssl rand -hex 24`. Without an administrator password of your own choice, the server does not start.
+
+At first, the server can only be reached from the computer it runs on. Other devices connect through a reverse proxy, as the next section shows. Only for a trial on your own network, open it with `CANTARA_BIND=0.0.0.0`. Passwords are then transferred unencrypted.
 
 ## HTTPS with a reverse proxy
 
@@ -77,10 +79,9 @@ The lines with `Upgrade` are needed for shared presentations. Also set the follo
 
 ```ini
 CANTARA_PUBLIC_URL=https://songs.example.org
-CANTARA_BEHIND_PROXY=true
 ```
 
-`CANTARA_BEHIND_PROXY` may only be switched on if there really is a proxy in front. The server then also counts login attempts by network address. Make sure that port 8080 cannot additionally be reached from outside.
+If the address begins with `https://`, the server assumes that there is a proxy in front of it and also counts login attempts per network address. If this is not the case, set `CANTARA_BEHIND_PROXY=false`. Leave `CANTARA_BIND` at its default so that port 8080 cannot be reached from outside as well.
 
 ## Members, groups and libraries {#admin}
 
@@ -99,6 +100,16 @@ Open the administration in the browser at `/admin`, or in the program with *Admi
 
 Administrators may always do everything within their organization. Permissions apply to whole libraries. If only a few people are to see a song, it belongs in a library of its own.
 
+### Defaults for the organization {#defaults}
+
+On the same page, administrators also set:
+
+- *Shared presentations*: what members may do with a shared presentation unless something else is chosen when sharing. The levels are explained in [Using a Cantara server](handbook/server-use#order).
+- *Largest size of a file*: in megabytes, for songs, pictures, videos and the other kinds of files. Unless you set something else, songs and Markdown texts may be up to 5 MB, everything else as large as the server permits.
+- *Accounts on this server*: only for the person who runs the server. Here you block accounts, and *Link for a new password* creates a link for somebody who has forgotten their password.
+
+You put [Bible translations](handbook/bible) into a library like songs. They are then available to everybody who may read this library.
+
 ## Invitations by email
 
 ```ini
@@ -110,6 +121,8 @@ CANTARA_MAIL_FROM=Cantara <cantara@example.org>
 ```
 
 `starttls` uses port 587, `tls` port 465. If a message cannot be sent, the invitation remains valid, and you pass on the link yourself.
+
+Once e-mail is set up, new users also confirm their address, and a forgotten password can be reset without your help.
 
 ## Login with existing accounts (OpenID Connect)
 
@@ -125,7 +138,7 @@ If you wish, everyone who logs in this way becomes a member, even without an inv
 | `CANTARA_ALLOW_SHARING` | `true` | share presentations through links |
 | `CANTARA_SINGLE_TENANT` | `true` | one organization per server, `false` for several |
 | `CANTARA_DATA` | Docker volume | directory for the files, for example `/srv/cantara/files` |
-| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | largest file allowed |
+| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | largest file allowed, can be limited further [for each kind of file](#defaults) |
 | `CANTARA_MAX_ORGANISATION_BYTES` | unlimited | storage per organization |
 | `CANTARA_SESSION_DAYS` | 30 | days until an unused browser is logged out |
 | `CANTARA_PROGRAM_DAYS` | 180 | the same for the installed program |

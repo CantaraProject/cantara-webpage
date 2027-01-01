@@ -1,7 +1,7 @@
 ---
 title: "Instalación"
 description: "Instalar Cantara en Windows, macOS, Linux y Android, o usarlo en el navegador."
-weight: 2
+weight: 20
 part: 1
 ---
 
@@ -71,7 +71,7 @@ Si una versión nueva no se puede instalar sobre la anterior, tendrá que desins
 
 ## En el navegador {#browser}
 
-La [versión para el navegador](https://cantaraproject.github.io/Cantara/) no necesita instalación y trae canciones de dominio público. Se abre en la vista detallada, porque a menudo se usa para consultar. El botón *Selección*, abajo a la derecha, lleva a la ventana de selección. La presentación se abre en una pestaña nueva. Si no aparece, probablemente su navegador ha bloqueado una ventana emergente.
+La [versión para navegador](https://cantaraproject.github.io/Cantara/) no requiere instalación e incluye canciones de dominio público. La presentación se abre en una pestaña nueva. Si no aparece, probablemente el navegador haya bloqueado una ventana emergente.
 
 En comparación con la aplicación instalada, tiene estas limitaciones:
 
@@ -79,12 +79,15 @@ En comparación con la aplicación instalada, tiene estas limitaciones:
 - No permite mostrar ni controlar presentaciones en la red local.
 - No puede exportar un programa como PDF.
 - Añadir repositorios de GitHub puede fallar, porque los navegadores no siempre permiten la descarga desde GitHub.
+- Una traducción de la Biblia de eBible.org primero se descarga y después [se añade a mano](handbook/bible#add).
 
 La versión para el navegador que ofrece un [servidor de Cantara](handbook/server-use) puede hacer más: trabaja con las bibliotecas de ese servidor y guarda allí los cambios.
 
 ## Idioma de la interfaz {#language}
 
 Cantara usa el idioma de su sistema. Para elegir otro, abra *Configuración → Interfaz de usuario*. El cambio se aplica de inmediato y no afecta a sus canciones.
+
+En el mismo lugar, *Vista predeterminada* determina si Cantara empieza con la ventana de selección o con la vista detallada. Quien usa Cantara sobre todo para consultar canciones se ahorra así un clic.
 
 ## Compilarlo usted mismo
 

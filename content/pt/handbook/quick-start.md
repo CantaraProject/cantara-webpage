@@ -2,7 +2,7 @@
 title: "Início rápido: uma apresentação com alguns cânticos"
 linkTitle: "Início rápido"
 description: "Do primeiro arranque à apresentação pronta em poucos minutos."
-weight: 1
+weight: 10
 part: 1
 ---
 
@@ -55,3 +55,5 @@ Com isto tem tudo o que precisa para um serão de cânticos ou um culto simples.
 - Em [Preparar o alinhamento](handbook/running-order) acrescenta diapositivos da pregação, imagens e vídeos.
 - Em [Editar cânticos](handbook/songs) cria os seus próprios cânticos.
 - [Importar e exportar](handbook/import-export) explica como guardar o alinhamento pronto para domingo.
+- [Mostrar e ler passagens bíblicas](handbook/bible) descreve as passagens para a leitura.
+- Nos [exemplos práticos](handbook/scenarios) encontra alinhamentos completos, do grupo em casa ao culto com equipa de música.
