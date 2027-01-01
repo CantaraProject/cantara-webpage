@@ -1,7 +1,8 @@
 <footer class="site-footer">
+  <blockquote>{{ i18n "verse" }} <cite>{{ i18n "verseref" }}</cite></blockquote>
   <p>{{ i18n "licence" }}</p>
   <nav aria-label="{{ i18n "footernav" }}">
-    <a href="{{ site.Params.repo }}">GitHub</a>
+    <a href="{{ site.Params.repo }}">{{ i18n "github" }}</a>
     {{- with site.GetPage "imprint" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
   </nav>
 </footer>

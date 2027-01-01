@@ -64,3 +64,9 @@ Schräg gesetzte Namen wie `*Einstellungen*` stehen so in der Oberfläche von Ca
 ## Veröffentlichen
 
 `.github/workflows/pages.yml` baut die Seite bei jedem Push auf `master` oder `main` und veröffentlicht sie auf GitHub Pages. Dafür muss im Repository unter *Settings → Pages* als Quelle „GitHub Actions“ gewählt sein. Die Adresse übernimmt der Workflow von GitHub, auch bei einer eigenen Domain oder einem Unterpfad.
+
+Die Seite erscheint zunächst unter `new.cantara.app`. Sobald Cantara 3 als stabile Version veröffentlicht ist, übernimmt sie `cantara.app`, und die bisherige Webseite zieht auf `old.cantara.app` um. Dann sind anzupassen:
+
+1. in `hugo.toml` `baseURL` auf `https://cantara.app/` und `oldsite` auf `https://old.cantara.app`,
+2. in `.github/workflows/pages.yml` die Ersatzadresse hinter `BASE_URL`,
+3. im Repository unter *Settings → Pages* die eigene Domain.

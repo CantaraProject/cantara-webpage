@@ -1,7 +1,7 @@
 ---
 title: Cantara
 lead: Ein freies Programm für die umfassende Darstellung von Liedern, Noten und Präsentationen in christlichen Gemeinden.
-platforms: Cantara ist kostenlose und quelloffen. Es läuft unter Linux, Windows, macOS, Android und auf dem Webbrowser.
+platforms: Cantara ist kostenlos und quelloffen. Es läuft unter Linux, Windows, macOS, Android und im Webbrowser.
 film:
   title: Vorführung von Cantara 3
   text: Der Film zeigt in 81 Sekunden, wie eine Präsentation entsteht und auf mehreren Geräten zugleich läuft. Er hat Musik und englische Untertitel.
@@ -65,7 +65,7 @@ closing:
 
 Herzlich willkommen auf dieser Webseite!
 
-Cantara ist eine Software zur umfassenden Unterstützung gottesdienstlicher Abläufe in christlichen Gemeinden. Ursprünglich in den [Versionen 1 und 2](https://cantara.app) als reine Liedpräsentationssoftware entwickelt, wird es weltweit in vielen Gemeinden und Hauskreisen eingesetzt.
-Mit Version 3 folgen umfassende Erweiterungen wie Noten- und Akkordanzeige, verschiedene Views und Präsentationsfreigaben, umfassende Eingangsformatunterstützung, sowie kollaborative Zusammenarbeit mittels eines Servers.
+Cantara ist eine Software zur umfassenden Unterstützung gottesdienstlicher Abläufe in christlichen Gemeinden. Ursprünglich in den [Versionen 1 und 2]({{% param "oldsite" %}}) als reine Liedpräsentationssoftware entwickelt, wird es weltweit in vielen Gemeinden und Hauskreisen eingesetzt.
+Mit Version 3 folgen umfassende Erweiterungen wie Noten- und Akkordanzeige, verschiedene Views und Präsentationsfreigaben, umfassende Eingangsformatunterstützung sowie kollaborative Zusammenarbeit mittels eines Servers.
 Cantara wird von Freiwilligen entwickelt, die es selbst im Gottesdienst einsetzen.
 Die Webseite enthält umfassende Ressourcen zur Installation, Einrichtung und Verwendung von Cantara. Wir wünschen beim Ausprobieren und Verwenden viel Freude und Gottes Segen!

@@ -1,7 +1,7 @@
 ---
 title: Cantara
-lead: "Un programme complet pour afficher des chants, des partitions et des présentations dans les Églises chrétiennes."
-platforms: "Cantara est un logiciel gratuit et open source pour Linux, Windows, macOS et Android."
+lead: "Un programme libre et complet pour afficher des chants, des partitions et des présentations dans les Églises chrétiennes."
+platforms: "Cantara est gratuit et open source. Il fonctionne sous Linux, Windows, macOS, Android et dans le navigateur web."
 film:
   title: "Démonstration de Cantara 3"
   text: "La vidéo montre en 81 secondes comment on prépare une présentation et comment elle fonctionne sur plusieurs appareils à la fois. Elle est accompagnée de musique et de sous-titres anglais."
@@ -63,4 +63,9 @@ closing:
   handbook: "Ouvrir le manuel"
 ---
 
-Cantara est développé par des bénévoles qui l’utilisent dans leurs propres cultes. La version 3 a été entièrement réécrite et se trouve encore en phase de test : des versions préliminaires paraissent régulièrement, et certaines fonctions peuvent changer avant la version définitive.
+Bienvenue sur ce site !
+
+Cantara est un logiciel qui offre un soutien complet au déroulement des cultes dans les Églises chrétiennes. Conçu à l’origine, dans les [versions 1 et 2]({{% param "oldsite" %}}), uniquement pour la présentation de chants, il est utilisé dans de nombreuses Églises et groupes de maison à travers le monde.
+La version 3 apporte de vastes nouveautés : affichage des partitions et des accords, différentes vues et partage de présentations, prise en charge de nombreux formats d’entrée et travail collaboratif au moyen d’un serveur.
+Cantara est développé par des bénévoles qui l’utilisent dans leurs propres cultes.
+Ce site contient de nombreuses ressources pour installer, configurer et utiliser Cantara. Nous vous souhaitons beaucoup de joie à l’essayer et à l’utiliser, et que Dieu vous bénisse !

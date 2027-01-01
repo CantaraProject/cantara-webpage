@@ -1,7 +1,7 @@
 ---
 title: Cantara
-lead: A complete way to present songs, sheet music and presentations in Christian churches.
-platforms: Cantara is free, open-source software for Linux, Windows, macOS and Android.
+lead: A free and complete program for presenting songs, sheet music and presentations in Christian churches.
+platforms: Cantara is free of charge and open source. It runs on Linux, Windows, macOS, Android and in the web browser.
 film:
   title: Cantara 3 demonstration
   text: In 81 seconds, the film shows how a presentation is put together and runs on several devices at once. It has music and English captions.
@@ -63,4 +63,9 @@ closing:
   handbook: Open the handbook
 ---
 
-Cantara is developed by volunteers who use it in their own services. Version 3 has been rewritten from the ground up and is still being tested: preview versions appear regularly, and individual features may change before the final release.
+A warm welcome to this website!
+
+Cantara is software that supports every part of a church service in Christian congregations. Originally developed in [versions 1 and 2]({{% param "oldsite" %}}) purely for presenting songs, it is used in many churches and home groups around the world.
+Version 3 adds far-reaching extensions: sheet music and chord display, different views and shared presentations, support for a wide range of input formats, and working together through a server.
+Cantara is developed by volunteers who use it in their own services.
+This website offers extensive resources for installing, setting up and using Cantara. We hope you enjoy trying it out and using it, and wish you God’s blessing!
