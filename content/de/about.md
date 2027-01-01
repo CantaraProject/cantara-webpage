@@ -4,13 +4,13 @@ linkTitle: "Über"
 description: "Wie Cantara entstanden ist und welches Ziel das Projekt verfolgt."
 ---
 
-Die Idee von Cantara begann 2015 in einer evangelischen Jugendgruppe in Chemnitz/Deutschland aus dem Wunsch heraus, im Rahmen einer christlichen Freizeit schnell Lieder für den gemeinsamen Gesang auswählen und über einen Beamer für den gemeinsamen Gesang projizieren zu können. Hierbei war es wichtig, ein einfaches Liedformat zu haben, über das Texte schnell und auch spontan hinzugefügt werden könnten.
+Die Idee von Cantara begann 2015 in einer evangelischen Jugendgruppe in Chemnitz/Deutschland aus dem Wunsch heraus, im Rahmen einer christlichen Freizeit schnell Lieder auswählen und über einen Beamer für den gemeinsamen Gesang projizieren zu können. Hierbei war es wichtig, ein einfaches Liedformat zu haben, über das Texte schnell und auch spontan hinzugefügt werden könnten.
 Ende des Jahres 2015 wurde von Jan Martin Reckel die Version 1.0 veröffentlicht und Gemeinden zur Verfügung gestellt.
 
 Ab 2018 erlebte Cantara durch den Einsatz in der SMD Chemnitz (eine christliche Studentengruppe in Deutschland) eine stetige Weiterentwicklung, hauptsächlich durch die Zusammenarbeit verschiedener Studenten der Informatik.
 Ab 2020 wurde Cantara auf GitHub sowie verschiedenen Online-Repositories wie Snap, Winget und Flathub zur Verfügung gestellt. Damit begann eine weltweite Verbreitung. Die Version 2.0 wird heute bekannterweise von Gemeinden in China, Chile, den USA, der Ukraine, den Niederlanden und Deutschland eingesetzt.
 
-Cantara 1 und 2 sind in Lazarus bzw. Free Pascal geschrieben. Obwohl dies tolle Projekte bzw. Programmiersprachen sind, stoßen sie an Grenzen: Unterstützung für Smartphones und Webassembly sind nur schwer implementierbar. Zudem zeichnete sich immer weiter ab, dass eine webbasierte Darstellung viele Vorteile bietet, vor allem, wenn die Software um weitere Darstellungsmöglichkeiten und -formate erweitert werden sollte.
+Cantara 1 und 2 sind in Lazarus bzw. Free Pascal geschrieben. Obwohl dies tolle Projekte bzw. Programmiersprachen sind, stoßen sie an Grenzen: Unterstützung für Smartphones und WebAssembly ist nur schwer implementierbar. Zudem zeichnete sich immer weiter ab, dass eine webbasierte Darstellung viele Vorteile bietet, vor allem, wenn die Software um weitere Darstellungsmöglichkeiten und -formate erweitert werden sollte.
 
 {{< shot name="cantara2" alt="Cantara 2 während einer Präsentation: links die Liedauswahl, in der Mitte die Folien, rechts die Vorschau mit „Amazing Grace“" >}}
 Cantara 2 während einer Präsentation
