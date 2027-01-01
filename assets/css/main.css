@@ -75,9 +75,9 @@ a { color: var(--link); text-underline-offset: .18em; }
 .site-footer blockquote { flex-basis: 100%; max-width: 44rem; margin: 0 auto .8rem; text-align: center; font-family: var(--serif); text-wrap: balance; }
 .site-footer cite { display: block; font-style: normal; }
 .site-footer nav { display: flex; gap: 1.5rem; }
-@media (max-width: 40rem) {
+@media (max-width: 46rem) {
   .site-header { flex-wrap: wrap; position: static; }
-  .site-header nav { order: 3; width: 100%; }
+  .site-header nav { order: 3; width: 100%; flex-wrap: wrap; row-gap: 0; }
   .langs { margin-inline-start: auto; }
 }
 
