@@ -1,72 +1,72 @@
-# Webseite für Cantara 3
+# Website for Cantara 3
 
-Startseite und Handbuch von [Cantara 3](https://github.com/CantaraProject/Cantara) in zehn Sprachen: Englisch, Deutsch, Spanisch, Portugiesisch, Französisch, Ukrainisch, Russisch, Arabisch, Farsi und Chinesisch. Unter der Startadresse öffnet sich die Sprache, die im Browser eingestellt ist, sonst Englisch. Die Seite wird mit [Hugo](https://gohugo.io) aus Markdown-Dateien erzeugt und braucht weder ein fremdes Theme noch Node.js.
+Home page and handbook of [Cantara 3](https://github.com/CantaraProject/Cantara) in ten languages: English, German, Spanish, Portuguese, French, Ukrainian, Russian, Arabic, Farsi and Chinese. The root address opens the language set in the browser, or English if that language is not available. The site is generated from Markdown files with [Hugo](https://gohugo.io) and needs neither a third-party theme nor Node.js.
 
-## Lokal ansehen
+## Viewing the site locally
 
-Nötig ist Hugo *extended*, getestet mit Version 0.173.2.
+You need Hugo *extended*; version 0.173.2 has been tested.
 
 ```bash
 hugo server
 ```
 
-Die Seite steht dann unter <http://localhost:1313>. `hugo` ohne weitere Angaben schreibt sie nach `public/`.
+The site is then available at <http://localhost:1313>. Running `hugo` without further arguments writes it to `public/`.
 
-## Aufbau
+## Structure
 
-| Pfad | Inhalt |
+| Path | Contents |
 |---|---|
-| `content/<sprache>` | alle Texte, das Handbuch unter `handbook/` |
-| `i18n/` | kurze Beschriftungen wie „Nächstes Kapitel“ |
-| `layouts/`, `assets/css`, `assets/js` | Vorlagen, Gestaltung, Suche |
-| `assets/img/shots/<sprache>` | Bildschirmfotos für das Handbuch |
-| `tools/shots` | Programme, die diese Bildschirmfotos aufnehmen, siehe [Anleitung](tools/shots/README.md) |
-| `static/media` | Vorführvideo |
-| `hugo.toml` | Sprachen, Adressen und Einstellungen |
+| `content/<language>` | all texts, with the handbook under `handbook/` |
+| `i18n/` | short labels such as “Next chapter” |
+| `layouts/`, `assets/css`, `assets/js` | templates, styling, search |
+| `assets/img/shots/<language>` | screenshots for the handbook |
+| `tools/shots` | programs that take these screenshots, see the [instructions](tools/shots/README.md) |
+| `static/media` | demonstration video |
+| `hugo.toml` | languages, addresses and settings |
 
-## Texte schreiben
+## Writing texts
 
-Ein Handbuchkapitel beginnt mit diesen Angaben:
+A handbook chapter starts with these fields:
 
 ```yaml
 ---
-title: Überschrift der Seite
-linkTitle: Kurzer Name für die Navigation
-description: Ein Satz zum Inhalt.
-weight: 50  # Reihenfolge, in Zehnerschritten
-part: 2     # Abschnitt in der Navigation, Namen in i18n/*.toml
+title: Heading of the page
+linkTitle: Short name for the navigation
+description: One sentence about the contents.
+weight: 50  # order, in steps of ten
+part: 2     # section in the navigation, names in i18n/*.toml
 ---
 ```
 
-Verweise auf andere Seiten nennen den Pfad ohne Sprache: `[Designs](handbook/designs#monitor)`. Fehlt die Zielseite, bricht der Bau mit einer Meldung ab. Sprungmarken werden nicht geprüft.
+Links to other pages give the path without the language: `[Designs](handbook/designs#monitor)`. If the target page does not exist, the build stops with an error message. Anchors are not checked.
 
-Hinweise schreibt man als `> [!NOTE]`, `> [!TIP]` oder `> [!WARNING]`.
+Write notes as `> [!NOTE]`, `> [!TIP]` or `> [!WARNING]`.
 
-Ein Bildschirmfoto mit Erklärung der roten Nummern:
+A screenshot with an explanation of the red numbers:
 
 ```markdown
-{{< shot name="selection" alt="Beschreibung des Bildes" >}}
-1. Erklärung zur ersten Markierung
-2. Erklärung zur zweiten Markierung
+{{< shot name="selection" alt="Description of the image" >}}
+1. Explanation of the first marker
+2. Explanation of the second marker
 {{< /shot >}}
 ```
 
-Die Markierungen gehören zum Bild. Die Startseite und die Beispiele verwenden eigene Bilder ohne Markierungen (`plain-…`). Ändert sich die Oberfläche von Cantara, nehmen die Programme in [`tools/shots`](tools/shots/README.md) die Bilder in allen Sprachen neu auf. Fehlt ein Bild in einer Sprache, erscheint das englische. Das gilt nur noch für `share` (aus dem englischen Vorführvideo).
+The markers are part of the image. The home page and the examples use separate images without markers (`plain-…`). If Cantara's interface changes, the programs in [`tools/shots`](tools/shots/README.md) retake the images in all languages. If an image is missing in a language, the English one is shown. This now applies only to `share` (taken from the English demonstration video).
 
-Schräg gesetzte Namen wie `*Einstellungen*` stehen so in der Oberfläche von Cantara. Ändert sich dort eine Übersetzung, muss auch das Handbuch angepasst werden.
+Names in italics such as `*Settings*` appear exactly like that in Cantara's interface. If a translation changes there, the handbook has to be updated as well.
 
-## Eine Sprache hinzufügen
+## Adding a language
 
-1. In `hugo.toml` einen Abschnitt `[languages.xx]` nach dem Muster der vorhandenen anlegen. `shots` nennt den Ordner mit den Bildschirmfotos. Sprachen, die von rechts nach links geschrieben werden, brauchen zusätzlich `direction = "rtl"`.
-2. `i18n/en.toml` nach `i18n/xx.toml` kopieren und übersetzen.
-3. `content/en` nach `content/xx` kopieren und übersetzen. Die Dateinamen bleiben gleich, damit die Sprachauswahl die passende Seite findet.
+1. In `hugo.toml`, add a section `[languages.xx]` modelled on the existing ones. `shots` names the folder with the screenshots. Languages written from right to left also need `direction = "rtl"`.
+2. Copy `i18n/en.toml` to `i18n/xx.toml` and translate it.
+3. Copy `content/en` to `content/xx` and translate it. Keep the file names the same so that the language menu finds the matching page.
 
-## Veröffentlichen
+## Publishing
 
-`.github/workflows/pages.yml` baut die Seite bei jedem Push auf `master` oder `main` und veröffentlicht sie auf GitHub Pages. Dafür muss im Repository unter *Settings → Pages* als Quelle „GitHub Actions“ gewählt sein. Die Adresse übernimmt der Workflow von GitHub, auch bei einer eigenen Domain oder einem Unterpfad.
+`.github/workflows/pages.yml` builds the site on every push to `master` or `main` and publishes it on GitHub Pages. For this, “GitHub Actions” must be selected as the source under *Settings → Pages* in the repository. The workflow takes the address from GitHub, including when a custom domain or a subpath is used.
 
-Die Seite erscheint zunächst unter `new.cantara.app`. Sobald Cantara 3 als stabile Version veröffentlicht ist, übernimmt sie `cantara.app`, und die bisherige Webseite zieht auf `old.cantara.app` um. Dann sind anzupassen:
+The site will first be available at `new.cantara.app`. Once Cantara 3 has been released as a stable version, it will take over `cantara.app`, and the existing website will move to `old.cantara.app`. The following then needs to be changed:
 
-1. in `hugo.toml` `baseURL` auf `https://cantara.app/` und `oldsite` auf `https://old.cantara.app`,
-2. in `.github/workflows/pages.yml` die Ersatzadresse hinter `BASE_URL`,
-3. im Repository unter *Settings → Pages* die eigene Domain.
+1. in `hugo.toml`, set `baseURL` to `https://cantara.app/` and `oldsite` to `https://old.cantara.app`,
+2. in `.github/workflows/pages.yml`, the fallback address after `BASE_URL`,
+3. in the repository, the custom domain under *Settings → Pages*.

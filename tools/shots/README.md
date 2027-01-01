@@ -1,29 +1,29 @@
-# Bildschirmfotos neu aufnehmen
+# Retaking the screenshots
 
-Diese Programme bedienen Cantara im Browser und nehmen die Bilder des Handbuchs in allen Sprachen auf, samt den roten Nummern. Die Beschriftungen liest `labels.mjs` aus den Übersetzungen von Cantara. Beispieltexte und Bibeln je Sprache stehen in `texts.mjs`.
+These programs operate Cantara in the browser and take the handbook's images in all languages, including the red numbers. `labels.mjs` reads the labels from Cantara's translations. Sample texts and Bibles for each language are listed in `texts.mjs`.
 
-## Vorbereiten
+## Preparation
 
-- Ein Klon von [Cantara](https://github.com/CantaraProject/Cantara), darin `npm ci`. Von dort kommen Playwright und die Werkzeuge für die Beispielfolien.
-- `ffmpeg` mit WebP sowie die Schriften Georgia (oder ein gleich benannter Ersatz) und Noto einschließlich Arabisch und Chinesisch.
-- Zwei Web-Builds von Cantara, einer mit den Liedern aus `hymns-de`, einer mit `hymns-en`. Jeden liefert `node serve.mjs <ordner> <port>` unter `/Cantara/` aus.
-- Die in `texts.mjs` unter `bible` und `second` genannten Bibeln. Jede liegt als `<name>_usfm.zip` auf <https://ebible.org/Scriptures/>.
-- Für die Bilder des Servers ein laufender Cantara-Server mit leerer Datenbank. Wie man ihn startet, zeigt `tests/server/start-server.mjs` in Cantara.
+- A clone of [Cantara](https://github.com/CantaraProject/Cantara) in which you have run `npm ci`. It provides Playwright and the tools for the sample slides.
+- `ffmpeg` with WebP support, and the fonts Georgia (or a substitute with the same name) and Noto, including Arabic and Chinese.
+- Two web builds of Cantara, one with the songs from `hymns-de` and one with `hymns-en`. `node serve.mjs <folder> <port>` serves each of them under `/Cantara/`.
+- The Bibles named under `bible` and `second` in `texts.mjs`. Each is available as `<name>_usfm.zip` at <https://ebible.org/Scriptures/>.
+- For the images of the server, a running Cantara server with an empty database. `tests/server/start-server.mjs` in Cantara shows how to start one.
 
-| Variable | Bedeutung |
+| Variable | Meaning |
 |---|---|
-| `CANTARA` | Ordner mit dem Klon von Cantara |
-| `BIBLES` | Ordner mit den Bibeldateien |
-| `DECKS` | Ordner für die Beispielfolien, wird gefüllt |
-| `SITE_DE`, `SITE_EN` | Adressen der beiden Web-Builds, etwa `http://127.0.0.1:8101/Cantara/` |
-| `SERVER` | Adresse des Cantara-Servers, nur für `server.mjs` |
-| `LIBRARIES` | Ordner, der `hymns-de` und `hymns-en` enthält, nur für `server.mjs` |
-| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | Anmeldung am Server, nur für `server.mjs` |
-| `OUT` | Zielordner, sonst `assets/img/shots` |
-| `ONLY` | nur diese Bilder aufnehmen, durch Kommas getrennt |
-| `DEBUG` | Ordner für Bilder der Stellen, an denen etwas nicht ging |
+| `CANTARA` | folder with the clone of Cantara |
+| `BIBLES` | folder with the Bible files |
+| `DECKS` | folder for the sample slides, will be filled |
+| `SITE_DE`, `SITE_EN` | addresses of the two web builds, such as `http://127.0.0.1:8101/Cantara/` |
+| `SERVER` | address of the Cantara server, only for `server.mjs` |
+| `LIBRARIES` | folder containing `hymns-de` and `hymns-en`, only for `server.mjs` |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | login for the server, only for `server.mjs` |
+| `OUT` | destination folder, `assets/img/shots` by default |
+| `ONLY` | take only these images, separated by commas |
+| `DEBUG` | folder for images of the places where something went wrong |
 
-## Aufnehmen
+## Taking the screenshots
 
 ```bash
 node demo.mjs de en es pt fr uk ru ar fa zh
@@ -31,6 +31,6 @@ node server.mjs de en es pt fr uk ru ar fa zh
 ONLY=bible,bible-read node demo.mjs de
 ```
 
-Eine Sprache dauert einige Minuten. Mehrere Aufrufe mit verschiedenen Sprachen dürfen gleichzeitig laufen, bei `server.mjs` nur einer. Zeilen mit `FEHLER` nennen Bilder, die nicht gelungen sind.
+Each language takes a few minutes. You may run several calls with different languages at the same time, but only one of `server.mjs`. Lines containing `FEHLER` (German for “error”) name images that could not be taken.
 
-`share` entsteht nicht hier. Das Bild stammt aus dem Vorführvideo und zeigt eine Einstellung, die es nur in der installierten Fassung gibt.
+`share` is not created here. The image comes from the demonstration video and shows a setting that exists only in the installed version.
