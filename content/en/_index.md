@@ -1,6 +1,6 @@
 ---
 title: Cantara
-lead: A free and program for the comprehensive display of songs, sheet music and presentations in Christian churches.
+lead: A free and open source program for the comprehensive display of songs, sheet music and presentations in Christian churches.
 platforms: Cantara is free of charge and open source. It runs on Linux, Windows, macOS, Android and in the web browser.
 film:
   title: Cantara 3 demonstration
