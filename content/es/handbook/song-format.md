@@ -1,7 +1,7 @@
 ---
 title: "Los formatos de canción"
 description: "Estructura de los archivos .song y .song.yml con partitura, acordes, idiomas y órdenes."
-weight: 14
+weight: 140
 part: 5
 ---
 

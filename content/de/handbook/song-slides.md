@@ -2,7 +2,7 @@
 title: "Liedfolien: wie Lieder aufgeteilt werden"
 linkTitle: Liedfolien
 description: Zeilen je Folie, mehrere Sprachen, Noten, Titelfolie und Angaben zum Lied.
-weight: 8
+weight: 80
 part: 3
 ---
 
@@ -27,6 +27,17 @@ Unter *Layout* wählen Sie eine von drei Möglichkeiten:
 - **Noten und Sprachen:** Sie stellen Zeile für Zeile zusammen, was erscheint. Die Noten enthalten den Text der ersten Sprache, weitere Sprachen folgen darunter.
 
 Fehlt einem Lied die gewünschte Sprache, zeigt Cantara die Standardsprache an. Der Schalter für *Jianpu* ersetzt auf den Folien die Notenlinien durch Ziffern.
+
+Mit dem Schalter *Text mit Akkorden* stehen auf den Folien die Akkorde über den Silben. Meist ist das nicht für den Beamer gedacht, sondern für einen Bildschirm der Band: Legen Sie dafür eigene Liedfolieneinstellungen an und weisen Sie sie der passenden [Darstellung](handbook/network#darstellungen) zu.
+
+### Beispiel: Deutsch und Englisch zusammen {#bilingual}
+
+1. Markieren Sie eine der Einstellungen, klicken Sie auf *Duplizieren* und nennen Sie die Kopie „Deutsch und Englisch“.
+2. Wählen Sie unter *Layout* die Möglichkeit *Mehrere Sprachen* und geben Sie nacheinander `de` und `en` ein.
+3. Setzen Sie *Maximale Zeilen pro Folie* auf 2. Jede Folie enthält dann zwei Zeilen je Sprache.
+4. Wählen Sie diese Einstellung im Auswahlfenster unter *Allgemein*.
+
+Das Lied selbst muss den Text in beiden Sprachen enthalten. Wie Sie die zweite ergänzen, steht in [Lieder bearbeiten](handbook/songs) und [Die Liedformate](handbook/song-format).
 
 ## Metainformationen: Autor, Copyright und mehr {#metainformationen}
 

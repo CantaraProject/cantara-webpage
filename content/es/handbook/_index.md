@@ -8,9 +8,11 @@ Este manual empieza por el caso más habitual: quiere mostrar unas canciones en 
 | Quiero… | Capítulo |
 |---|---|
 | crear rápidamente una presentación con algunas canciones | [Inicio rápido](handbook/quick-start) |
+| ver cómo usan otros Cantara | [Ejemplos prácticos](handbook/scenarios) |
 | instalar Cantara | [Instalación](handbook/installation) |
 | añadir mis canciones o usar colecciones ya preparadas | [Repositorios de canciones](handbook/repositories) |
 | añadir imágenes, vídeos y diapositivas de la predicación | [Preparar el programa](handbook/running-order) |
+| mostrar o leer textos bíblicos | [Pasajes bíblicos](handbook/bible) |
 | mostrar y controlar la presentación | [Presentar](handbook/presenting) |
 | escribir, corregir o transportar una canción | [Editar canciones](handbook/songs) |
 | cambiar colores, letra y fondo | [Diseños](handbook/designs) |
@@ -21,4 +23,4 @@ Este manual empieza por el caso más habitual: quiere mostrar unas canciones en 
 | gestionar un servidor propio | [Gestionar un servidor de Cantara](handbook/server-host) |
 
 > [!NOTE]
-> El manual describe el estado de desarrollo de diciembre de 2026. En una versión preliminar más antigua pueden faltar funciones o tener otro nombre. Las imágenes proceden de la versión para el navegador, que no tiene algunos botones de la aplicación instalada.
+> El manual describe el estado de desarrollo de enero de 2027. En una versión preliminar más antigua pueden faltar funciones o tener otro nombre. Las imágenes proceden de la versión para el navegador, que no tiene algunos botones de la aplicación instalada.

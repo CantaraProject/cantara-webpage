@@ -1,7 +1,7 @@
 ---
 title: Presenting
 description: The presenter console, keys, several screens, and changes during the presentation.
-weight: 5
+weight: 50
 part: 2
 ---
 
@@ -36,6 +36,10 @@ If you play or sing while controlling the presentation, you can read the notes r
 The verses and refrains appear in the order in which they are sung. Clicking a verse shows its slide. If a verse is spread over several slides, its notes appear once above them, followed by the sections of text for you to click. Songs without notes still appear as text.
 
 The button is visible in the *Text* view as soon as the running order contains at least one song with notes. Cantara remembers whether it is switched on. For making music from a device of your own, the [team view](handbook/network#teamview) is the better choice.
+
+### Chords in the console {#chords}
+
+If the running order contains a song with chords and a melody, the button *Text with chords* appears next to it. It puts the chords above the syllables on which they are played. The projector still shows what you have set for it.
 
 ## Keys
 

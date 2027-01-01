@@ -1,7 +1,7 @@
 ---
 title: Import und Export
 description: Abläufe speichern, nach PowerPoint und PDF exportieren, Liedblätter drucken und Dateien übernehmen.
-weight: 9
+weight: 90
 part: 3
 ---
 
@@ -30,6 +30,8 @@ Beide Schaltflächen finden Sie unten im Auswahlfenster.
 **Cantara-Folien** ist das richtige Format, wenn Sie am Samstag vorbereiten und am Sonntag vorführen. Die Datei enthält alles Nötige und lässt sich auf jedem Computer mit Cantara 3 öffnen. Für Cantara 2 gibt es im selben Dialog die Formate `.songtex` und `.json`. Sie nehmen nur Lieder auf.
 
 Beim **PowerPoint**-Export werden Folien aus vorhandenen `.pptx`-Dateien samt Animationen übernommen. Weichen sie im Seitenformat ab oder stammen sie aus einer `.odp`-Datei, werden sie als Bilder eingefügt.
+
+Akkorde über dem Text erscheinen weder im PowerPoint-Export noch im PDF der Folien, dort steht nur der Text. Bibelstellen speichert Cantara mit ihrem Wortlaut. Sie lassen sich deshalb auch auf einem Computer zeigen, auf dem die Übersetzung fehlt.
 
 ### Eigene Textvorlagen
 

@@ -2,7 +2,7 @@
 title: "Preparar el programa"
 linkTitle: "El programa"
 description: "Buscar canciones, añadir imágenes, vídeos, PDF y PowerPoint, y ajustar cada elemento por separado."
-weight: 4
+weight: 40
 part: 2
 ---
 
@@ -19,9 +19,11 @@ No hace falta hacer clic antes en el campo de búsqueda. Simplemente empiece a e
 
 Con <kbd>↓</kbd> y <kbd>↑</kbd> recorre los resultados, y con <kbd>Intro</kbd> añade el que está marcado. <kbd>Alt</kbd> junto con una cifra toma el resultado de ese número, y <kbd>Esc</kbd> vacía el campo.
 
+En el mismo campo puede introducir también la dirección de una presentación que se ejecuta en otro ordenador. Cantara le ofrece entonces unirse a ella, véase [Otros dispositivos de la red](handbook/network#remote).
+
 ## Los tipos de contenido
 
-Los símbolos del borde izquierdo alternan entre canciones, imágenes, vídeos, archivos PDF, presentaciones y textos Markdown. Todo se añade de la misma manera, con un clic.
+Los símbolos del borde izquierdo alternan entre canciones, imágenes, vídeos, archivos de presentación, textos Markdown y la Biblia. Casi todo se añade de la misma manera, con un clic. Solo en la Biblia se elige antes el pasaje, véase [Pasajes bíblicos](handbook/bible).
 
 Los archivos que no están en ningún repositorio se arrastran desde el gestor de archivos a la ventana. En ese caso pertenecen solo al programa actual y desaparecen al cerrar Cantara. Para conservarlos, use [*Importar...*](handbook/import-export#import).
 
@@ -41,13 +43,15 @@ Haga clic en un elemento del programa. La zona *Específico* muestra entonces lo
 
 {{< shot name="song-options" alt="Zona Específico con las estrofas de una canción" >}}
 1. Todo lo que hay en *Específico* vale solo para el elemento marcado y en ese lugar del programa.
-2. Desmarque las estrofas que no se vayan a cantar.
+2. En *Orden* están las partes de la canción tal como se cantan. Arrastre una parte a otro lugar, duplíquela o quítela.
 {{< /shot >}}
+
+Las partes quitadas aparecen debajo, en *Fuera del orden*, y se pueden recuperar desde allí. Si una canción tiene varios órdenes guardados, elija uno encima de la lista.
 
 Para las canciones hay además:
 
 - **Idiomas:** qué idiomas de una canción multilingüe aparecen y en qué orden.
-- **Texto y notas:** solo texto, partitura y texto, o también acordes. Si una canción no tiene partitura, aparece el texto.
+- **Texto y notas:** solo texto, *Texto con acordes*, partitura o partitura con acordes. Se ofrece lo que contiene la canción. Sin partitura, aparece el texto.
 - **Tonalidad:** más alta o más baja, por semitonos.
 
 Para todos los elementos puede ajustar:
@@ -56,11 +60,17 @@ Para todos los elementos puede ajustar:
 - **Transición de diapositivas:** fundido, deslizamiento, ampliación o metamorfosis, en la que una diapositiva se transforma en la siguiente.
 - **Avanzar automáticamente:** Indique los segundos por diapositiva y si después de la última sigue el elemento siguiente o vuelve a empezar el actual. Con una imagen por anuncio se obtiene un bucle continuo para antes del culto.
 
-## Archivos PDF
+En [Un culto completo](handbook/scenarios#service) hay un ejemplo detallado de un bucle de este tipo.
+
+## Archivos de presentación: PDF, PowerPoint y LibreOffice {#powerpoint}
+
+Los archivos PDF y las presentaciones están juntos en la lista *Archivos de presentación*. Para el programa no importa en qué formato llegue una predicación: se hace clic en ella, aparece diapositiva a diapositiva y se configura igual.
+
+### PDF
 
 Cada página se convierte en una diapositiva. Si solo quiere mostrar una parte, indíquela en *Específico*, en el campo *Páginas*, por ejemplo `1-4`, `1,3-5` o `1-3+6`. Si el campo está vacío, se muestra todo el documento.
 
-## PowerPoint y LibreOffice {#powerpoint}
+### PowerPoint y LibreOffice
 
 Cantara muestra por sí mismo las presentaciones en formato `.pptx` y `.odp`. No hace falta tener instalado PowerPoint ni LibreOffice. Las animaciones se reproducen: *Siguiente* ejecuta primero el siguiente efecto y pasa de diapositiva cuando ya no queda ninguno.
 
@@ -96,3 +106,5 @@ El culto empieza a las **10:00**.
 - Café en el vestíbulo
 - Ensayo del coro a las 12:00
 ```
+
+Las oraciones, el credo y otros textos litúrgicos también encajan bien aquí. Para los textos bíblicos hay [elementos propios](handbook/bible), que conocen los números de versículo y la traducción.

@@ -2,7 +2,7 @@
 title: "Diseños: el aspecto de las diapositivas"
 linkTitle: "Diseños"
 description: "Usar los diseños incluidos, crear los propios y compartirlos."
-weight: 7
+weight: 70
 part: 3
 ---
 
@@ -50,7 +50,7 @@ En el editor se ajustan:
 
 ## Un diseño distinto según el contenido
 
-En *Diseño predeterminado para cada tipo de fuente* asigna un diseño predeterminado a canciones, imágenes, vídeos, archivos PDF, presentaciones y textos Markdown. Se aplica mientras un elemento del programa no tenga un diseño propio.
+En *Diseño predeterminado para cada tipo de fuente* asigna un diseño predeterminado a canciones, imágenes, archivos de presentación, textos Markdown, vídeos y pasajes bíblicos. Se aplica mientras un elemento del programa no tenga un diseño propio.
 
 ## Diseños para quienes participan {#monitor}
 

@@ -2,7 +2,7 @@
 title: "Ver, criar e editar cânticos"
 linkTitle: "Editar cânticos"
 description: "A vista detalhada, novos cânticos a partir de texto colado, partituras, transposição e números de hinário."
-weight: 6
+weight: 60
 part: 3
 ---
 
@@ -14,7 +14,15 @@ Os cânticos veem-se e editam-se na vista detalhada. Abre-se com o botão *Vista
 3. *Exportar* cria uma folha com o cântico ou outro ficheiro, ver [Importar e exportar](handbook/import-export#songsheet).
 {{< /shot >}}
 
-Se um cântico tiver partitura, mude de vista com *Texto* e *Partitura*. O tamanho de ambas pode ser ajustado.
+Em cima alterna entre *Texto*, *Texto com acordes* e *Partitura*, conforme o que o cântico contém. O tamanho de cada vista pode ser ajustado.
+
+### Texto com acordes {#chords}
+
+{{< shot name="chords" alt="Cântico na vista detalhada com os acordes sobre as sílabas" >}}
+1. *Texto com acordes* mostra os acordes exatamente sobre as sílabas em que são tocados.
+{{< /shot >}}
+
+O Cantara calcula estes lugares a partir das notas. Por isso, um cântico precisa de acordes e de melodia. Ao transpor, os acordes mudam também. A mesma vista existe na [consola do apresentador](handbook/presenting#chords), na [vista da equipa](handbook/network#teamview) e nos [diapositivos](handbook/song-slides).
 
 ## Criar um cântico novo {#new}
 

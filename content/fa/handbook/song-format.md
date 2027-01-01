@@ -1,7 +1,7 @@
 ---
 title: "قالب‌های سرود"
 description: "ساختار پرونده‌های .song و .song.yml با نت، آکورد، زبان و ترتیب."
-weight: 14
+weight: 140
 part: 5
 ---
 

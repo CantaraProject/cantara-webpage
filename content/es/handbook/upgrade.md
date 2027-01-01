@@ -1,7 +1,7 @@
 ---
 title: "Pasar de Cantara 2 a Cantara 3"
 description: "Qué adopta Cantara 3 y qué ha cambiado respecto a la versión anterior."
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Los programas guardados en Cantara 2 con las extensiones `.songtex` y `.json` se
 | `{author}` en la línea de metadatos (según la versión) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (según la versión) | `{{#if author}}Author: {{author}}{{/if}}` |
 | segunda ventana para el control | [consola del presentador](handbook/presenting#console), también desde el teléfono |
-| solo canciones | además imágenes, PDF, PowerPoint, vídeos y Markdown |
+| solo canciones | además pasajes bíblicos, imágenes, PDF, PowerPoint, vídeos y Markdown |

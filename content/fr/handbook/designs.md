@@ -2,7 +2,7 @@
 title: "Designs : l’apparence des diapositives"
 linkTitle: "Designs"
 description: "Utiliser les designs fournis, créer les siens et les partager."
-weight: 7
+weight: 70
 part: 3
 ---
 
@@ -50,7 +50,7 @@ Dans l’éditeur, vous réglez :
 
 ## Un design différent selon le contenu
 
-Sous *Design par défaut pour chaque type de source*, vous attribuez un design par défaut aux chants, images, vidéos, fichiers PDF, présentations et textes Markdown. Il s’applique tant qu’un élément du déroulé n’a pas son propre design.
+Sous *Design par défaut pour chaque type de source*, vous attribuez un design par défaut aux chants, images, fichiers de présentation, textes Markdown, vidéos et passages bibliques. Il s’applique tant qu’un élément du déroulé n’a pas son propre design.
 
 ## Designs pour les participants {#monitor}
 

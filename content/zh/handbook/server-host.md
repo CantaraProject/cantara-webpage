@@ -2,7 +2,7 @@
 title: 架设 Cantara 服务器
 linkTitle: 架设服务器
 description: 用 Docker 安装，配置 HTTPS、成员与权限、登录、邮件和备份。
-weight: 12
+weight: 120
 part: 4
 ---
 
@@ -28,11 +28,11 @@ cp deploy/.env.example deploy/.env
 
 | 变量 | 含义 |
 |---|---|
-| `POSTGRES_PASSWORD` | 数据库密码 |
+| `POSTGRES_PASSWORD` | 数据库密码，只用字母和数字 |
 | `CANTARA_PUBLIC_URL` | 服务器的访问网址，末尾不带斜杠 |
 | `CANTARA_TENANT_NAME` | 教会名称 |
 | `CANTARA_BOOTSTRAP_ADMIN_EMAIL` | 第一位管理员的电子邮箱 |
-| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | 该管理员首次登录的密码 |
+| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | 管理员首次登录的密码，至少 10 个字符 |
 
 然后启动服务器：
 
@@ -43,7 +43,9 @@ docker compose -f deploy/docker-compose.yml up -d
 第一次启动会在您的机器上构建镜像，需要一些时间。之后可以通过 `http://localhost:8080` 访问。请以管理员身份登录并更改密码。
 
 > [!WARNING]
-> 示例文件中有 `change-me` 这样的占位内容。在服务器对外开放之前，请全部替换。
+> 示例文件中的密码是空的。请自己设定，例如用 `openssl rand -hex 24` 生成。没有自己设定管理员密码，服务器不会启动。
+
+服务器起初只能在运行它的电脑上访问。其他设备要通过反向代理连接，见下一节。如果只是在自己的网络中试用，可以用 `CANTARA_BIND=0.0.0.0` 开放访问，但这时密码会以未加密的方式传输。
 
 ## 通过反向代理使用 HTTPS
 
@@ -77,10 +79,9 @@ server {
 
 ```ini
 CANTARA_PUBLIC_URL=https://songs.example.org
-CANTARA_BEHIND_PROXY=true
 ```
 
-只有前面确实有反向代理时，才能打开 `CANTARA_BEHIND_PROXY`。打开后，服务器也会按网络地址统计登录尝试次数。请确保外部无法直接访问 8080 端口。
+如果地址以 `https://` 开头，服务器会认为前面有代理，并按网络地址统计登录尝试。如果不是这样，请设置 `CANTARA_BEHIND_PROXY=false`。`CANTARA_BIND` 请保留默认值，以免外部还能直接访问 8080 端口。
 
 ## 成员、小组与资料库 {#admin}
 
@@ -99,6 +100,16 @@ CANTARA_BEHIND_PROXY=true
 
 管理员在自己的组织内拥有全部权限。权限针对整个资料库。如果某首诗歌只供少数人查看，请把它放在单独的资料库中。
 
+### 组织的默认设置 {#defaults}
+
+管理员在同一页面上还可以设置：
+
+- *共享的演示*：共享时没有另外选择的情况下，成员对共享的演示可以做什么。各个级别见[使用 Cantara 服务器](handbook/server-use#order)。
+- *文件大小上限*：以 MB 为单位，分别用于诗歌、图片、视频和其他类型的文件。不填写时，诗歌和 Markdown 文本最大 5 MB，其他文件以服务器允许的大小为限。
+- *此服务器上的账号*：只供运行服务器的人使用。在这里可以停用账号，并用 *新密码链接* 为忘记密码的人创建链接。
+
+[圣经译本](handbook/bible)和诗歌一样放进资料库，所有能读取这个资料库的人都可以使用。
+
 ## 用邮件发送邀请
 
 ```ini
@@ -110,6 +121,8 @@ CANTARA_MAIL_FROM=Cantara <cantara@example.org>
 ```
 
 `starttls` 使用 587 端口，`tls` 使用 465 端口。如果邮件发送失败，邀请仍然有效，您可以手动转发链接。
+
+设置好邮件发送后，新用户还会确认自己的邮箱地址，忘记的密码也可以自行重设，不需要您帮忙。
 
 ## 使用现有账号登录（OpenID Connect）
 
@@ -125,7 +138,7 @@ CANTARA_MAIL_FROM=Cantara <cantara@example.org>
 | `CANTARA_ALLOW_SHARING` | `true` | 允许通过链接共享演示 |
 | `CANTARA_SINGLE_TENANT` | `true` | 每台服务器一个组织，`false` 表示多个 |
 | `CANTARA_DATA` | Docker 卷 | 文件目录，例如 `/srv/cantara/files` |
-| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | 单个文件的上限 |
+| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | 允许的最大文件，还可以[按文件类型](#defaults)进一步限制 |
 | `CANTARA_MAX_ORGANISATION_BYTES` | 不限 | 每个组织的存储空间 |
 | `CANTARA_SESSION_DAYS` | 30 | 浏览器闲置多少天后退出登录 |
 | `CANTARA_PROGRAM_DAYS` | 180 | 安装版闲置多少天后退出登录 |

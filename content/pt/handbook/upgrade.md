@@ -1,7 +1,7 @@
 ---
 title: "Passar do Cantara 2 para o Cantara 3"
 description: "O que o Cantara 3 aproveita e o que mudou em relação à versão anterior."
-weight: 13
+weight: 130
 part: 5
 ---
 
@@ -33,4 +33,4 @@ Os alinhamentos guardados no Cantara 2 com as extensões `.songtex` e `.json` ab
 | `{author}` na linha de metadados (conforme a versão) | `{{author}}` |
 | `{%author%}Author: {author}{%end%}` (conforme a versão) | `{{#if author}}Author: {{author}}{{/if}}` |
 | segunda janela para o controlo | [consola do apresentador](handbook/presenting#console), também a partir do telemóvel |
-| só cânticos | também imagens, PDF, PowerPoint, vídeos e Markdown |
+| só cânticos | também passagens bíblicas, imagens, PDF, PowerPoint, vídeos e Markdown |

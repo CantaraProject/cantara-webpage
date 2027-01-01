@@ -2,7 +2,7 @@
 title: Liederverzeichnisse einrichten
 linkTitle: Liederverzeichnisse
 description: Ordner, öffentliche Sammlungen, GitHub und ZIP-Archive als Quellen einbinden.
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -49,9 +49,9 @@ Beide Arten werden auf Ihrem Gerät gespeichert und funktionieren deshalb auch o
 | Lieder | `.song`, `.song.yml`, `.song.yaml`, `.ccli` (CCLI SongSelect), `.sng` (SongBeamer) |
 | Bilder | `.png`, `.jpg`, `.jpeg` |
 | Videos | `.mp4`, `.m4v`, `.webm`, `.ogv`, `.mov` |
-| PDF | `.pdf` |
-| Präsentationen | `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
+| Präsentationsdateien | `.pdf`, `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
 | Markdown | `.md` |
+| [Bibelübersetzungen](handbook/bible) | `.bible.json`, `.osis`, `.osis.xml`, `.usfm`, `.sfm`, `_usfm.zip`, `.usfm.zip` |
 
 Dateien von CCLI SongSelect werden oft mit der Endung `.txt` heruntergeladen. Benennen Sie sie in `.ccli` um, damit Cantara sie findet.
 

@@ -2,7 +2,7 @@
 title: "Diapositives de chant : comment le texte se répartit"
 linkTitle: "Diapositives de chant"
 description: "Lignes par diapositive, plusieurs langues, partition, diapositive de titre et informations du chant."
-weight: 8
+weight: 80
 part: 3
 ---
 
@@ -27,6 +27,8 @@ Sous *Disposition*, vous avez le choix entre trois possibilités :
 - **Partition et langues :** Vous composez ligne par ligne ce qui apparaît. La partition comprend les paroles de la première langue, les autres suivent en dessous.
 
 Si la langue souhaitée manque dans un chant, Cantara affiche la langue par défaut. L’interrupteur du jianpu remplace la portée par des chiffres sur les diapositives.
+
+Avec l’interrupteur *Texte avec accords*, les diapositives affichent les accords au-dessus des syllabes. En général, ce n’est pas destiné au vidéoprojecteur mais à un écran pour les musiciens : créez pour cela des paramètres de diapositives à part et attribuez-les à la [vue](handbook/network#views) voulue.
 
 ### Exemple : français et anglais ensemble {#bilingual}
 

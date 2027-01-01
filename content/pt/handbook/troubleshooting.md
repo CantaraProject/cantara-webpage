@@ -2,7 +2,7 @@
 title: "Quando algo não funciona"
 linkTitle: "Resolução de problemas"
 description: "Respostas a dificuldades frequentes, localização das definições e registo."
-weight: 15
+weight: 150
 part: 5
 ---
 
@@ -22,6 +22,14 @@ O Cantara precisa de um lugar onde possa escrever. Acrescente uma pasta do seu c
 ### Um vídeo fica preto
 
 Geralmente, a causa é o formato. Converta o vídeo para MP4 com H.264. Se no Linux isso não ajudar, provavelmente faltam suplementos do GStreamer na sua distribuição. A AppImage inclui-os.
+
+### Não há nenhuma tradução da Bíblia
+
+O Cantara não traz nenhuma Bíblia. [Acrescente uma tradução](handbook/bible#add) em *Definições → Bíblia*.
+
+### «Texto com acordes» não é oferecido
+
+Os acordes são colocados sobre as sílabas de acordo com a melodia. Se faltarem ao cântico os acordes ou as notas, esta vista não existe. Ambos podem ser acrescentados no formato [`.song.yml`](handbook/song-format).
 
 ## Ecrãs
 

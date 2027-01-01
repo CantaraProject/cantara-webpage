@@ -20,7 +20,7 @@ defaultContentLanguageInSubdir = true
   [languages.en.params]
     # Ordner der Bildschirmfotos in assets/img/shots/. Fehlt dort eines, erscheint das englische.
     shots = "en"
-    description = "Cantara shows songs, sheet music, sermon slides and videos in church services. Free software for Windows, macOS, Linux, Android and the browser."
+    description = "Cantara shows songs, sheet music, Bible passages, sermon slides and videos in church services. Free software for Windows, macOS, Linux, Android and the browser."
 
 [languages.de]
   label = "Deutsch"
@@ -30,7 +30,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.de.params]
     shots = "de"
-    description = "Cantara zeigt Lieder, Noten, Predigtfolien und Videos im Gottesdienst. Freie Software für Windows, macOS, Linux, Android und den Browser."
+    description = "Cantara zeigt Lieder, Noten, Bibeltexte, Predigtfolien und Videos im Gottesdienst. Freie Software für Windows, macOS, Linux, Android und den Browser."
 
 [languages.es]
   label = "Español"
@@ -40,7 +40,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.es.params]
     shots = "es"
-    description = "Cantara muestra canciones, partituras, diapositivas de predicación y vídeos en el culto. Software libre para Windows, macOS, Linux, Android y el navegador."
+    description = "Cantara muestra canciones, partituras, textos bíblicos, diapositivas de predicación y vídeos en el culto. Software libre para Windows, macOS, Linux, Android y el navegador."
 
 [languages.pt]
   label = "Português"
@@ -50,7 +50,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.pt.params]
     shots = "pt"
-    description = "O Cantara mostra cânticos, partituras, diapositivos de pregação e vídeos no culto. Software livre para Windows, macOS, Linux, Android e o navegador."
+    description = "O Cantara mostra cânticos, partituras, textos bíblicos, diapositivos de pregação e vídeos no culto. Software livre para Windows, macOS, Linux, Android e o navegador."
 
 [languages.fr]
   label = "Français"
@@ -60,7 +60,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.fr.params]
     shots = "fr"
-    description = "Cantara affiche les chants, les partitions, les diapositives de prédication et les vidéos pendant le culte. Logiciel libre pour Windows, macOS, Linux, Android et le navigateur."
+    description = "Cantara affiche les chants, les partitions, les textes bibliques, les diapositives de prédication et les vidéos pendant le culte. Logiciel libre pour Windows, macOS, Linux, Android et le navigateur."
 
 [languages.uk]
   label = "Українська"
@@ -70,7 +70,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.uk.params]
     shots = "uk"
-    description = "Cantara показує пісні, ноти, слайди до проповіді та відео на богослужінні. Вільна програма для Windows, macOS, Linux, Android і браузера."
+    description = "Cantara показує пісні, ноти, біблійні тексти, слайди до проповіді та відео на богослужінні. Вільна програма для Windows, macOS, Linux, Android і браузера."
 
 [languages.ru]
   label = "Русский"
@@ -80,7 +80,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.ru.params]
     shots = "ru"
-    description = "Cantara показывает песни, ноты, слайды к проповеди и видео на богослужении. Свободная программа для Windows, macOS, Linux, Android и браузера."
+    description = "Cantara показывает песни, ноты, библейские тексты, слайды к проповеди и видео на богослужении. Свободная программа для Windows, macOS, Linux, Android и браузера."
 
 [languages.ar]
   label = "العربية"
@@ -91,7 +91,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.ar.params]
     shots = "ar"
-    description = "يعرض Cantara الترانيم والنوتات وشرائح العظات ومقاطع الفيديو في الاجتماعات الكنسية. برنامج حر لأنظمة Windows وmacOS وLinux وAndroid وللمتصفح."
+    description = "يعرض Cantara الترانيم والنوتات ونصوص الكتاب المقدس وشرائح العظات ومقاطع الفيديو في الاجتماعات الكنسية. برنامج حر لأنظمة Windows وmacOS وLinux وAndroid وللمتصفح."
 
 [languages.fa]
   label = "فارسی"
@@ -102,7 +102,7 @@ defaultContentLanguageInSubdir = true
   title = "Cantara"
   [languages.fa.params]
     shots = "fa"
-    description = "Cantara سرودها، نت‌ها، اسلایدهای موعظه و ویدئوها را در جلسه‌های کلیسایی نمایش می‌دهد. نرم‌افزار آزاد برای Windows، macOS، Linux، Android و مرورگر."
+    description = "Cantara سرودها، نت‌ها، متن کتاب مقدس، اسلایدهای موعظه و ویدئوها را در جلسه‌های کلیسایی نمایش می‌دهد. نرم‌افزار آزاد برای Windows، macOS، Linux، Android و مرورگر."
 
 [languages.zh]
   label = "中文"
@@ -113,7 +113,7 @@ defaultContentLanguageInSubdir = true
   hasCJKLanguage = true
   [languages.zh.params]
     shots = "zh"
-    description = "Cantara 是用于教会聚会的自由软件，可投影诗歌、乐谱、讲道幻灯片和视频，支持 Windows、macOS、Linux、Android 和浏览器。"
+    description = "Cantara 是用于教会聚会的自由软件，可投影诗歌、乐谱、经文、讲道幻灯片和视频，支持 Windows、macOS、Linux、Android 和浏览器。"
 
 [params]
   demo = "https://cantaraproject.github.io/Cantara/"

@@ -1,7 +1,7 @@
 ---
 title: "Les formats de chant"
 description: "Structure des fichiers .song et .song.yml avec partition, accords, langues et ordres."
-weight: 14
+weight: 140
 part: 5
 ---
 

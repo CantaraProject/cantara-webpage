@@ -2,7 +2,7 @@
 title: "Autres appareils du réseau"
 linkTitle: "Autres appareils"
 description: "Afficher et piloter des présentations sur le réseau local, utiliser la vue d’équipe et des écrans de scène."
-weight: 10
+weight: 100
 part: 4
 ---
 
@@ -50,7 +50,7 @@ La vue d’équipe s’adresse à celles et ceux qui jouent et chantent. Elle ne
 3. Chacun règle la taille pour soi. L’appareil la retient.
 {{< /shot >}}
 
-Entre les deux, vous choisissez ce que vous voulez voir : *Partition*, *Texte*, *Diapositives* ou *Vue d'ensemble*.
+Entre les deux, vous choisissez ce que vous voulez voir : *Partition*, *Texte*, *Texte avec accords*, *Diapositives* ou *Vue d'ensemble*.
 
 ### Partition compacte ou écrite en entier {#notation-layout}
 
@@ -63,7 +63,26 @@ La partition a deux présentations :
 
 *Compact* convient si vous connaissez le chant et souhaitez une vue d’ensemble. *Comme chanté* est plus facile avec de nombreuses strophes ou un ordre inhabituel, car on lit simplement de haut en bas. Dans les deux cas, lorsque vous suivez la présentation, le passage chanté est mis en évidence. Sur les écrans étroits, les deux sont réunies dans une liste de choix, par exemple sous la forme *Partition · Compact*.
 
+### Texte avec accords et colonnes {#chords}
+
+{{< shot name="team-chords" alt="Vue d’équipe avec les accords au-dessus du texte sur deux colonnes" >}}
+1. *Texte avec accords* place les accords au-dessus des syllabes. Cette vue est proposée pour les chants qui contiennent des accords et une mélodie.
+2. Le curseur *Largeur des colonnes* rétrécit la partition et le texte. S’il y a assez de place, plusieurs colonnes se côtoient et vous faites moins défiler.
+{{< /shot >}}
+
+Le bouton à double flèche ouvre le curseur ; sur les écrans très larges, celui-ci est toujours visible. L’appareil retient la taille et la largeur séparément pour chaque vue.
+
 Sur l’ordinateur doté de Cantara, ouvrez cette vue avec *Ouvrir la vue d'équipe*. Tant qu’aucune présentation n’est en cours, elle montre le déroulé actuel et sert donc aussi aux répétitions.
+
+## Ouvrir une présentation d’un autre ordinateur {#remote}
+
+Un ordinateur où Cantara est installé peut lui aussi suivre ou piloter. Il dessine lui-même les diapositives et ne transmet donc que peu de données.
+
+1. Saisissez l’adresse de la présentation dans le champ de recherche, par exemple `192.168.1.20:8420` ou le lien d’un [serveur Cantara](handbook/server-use#share).
+2. Cantara indique ce qui est partagé à cette adresse : la présentation, la console de présentation et la vue d’équipe.
+3. Cliquez sur ce que vous voulez. Cela s’ouvre dans une fenêtre à part, même à côté de votre propre présentation.
+
+Si un mot de passe est nécessaire, Cantara le demande. Si la connexion est coupée, la dernière diapositive reste affichée et Cantara se reconnecte tout seul. Sur le téléphone et dans la version pour navigateur, c’est la page web de la présentation qui s’ouvre. Sur le réseau local, les deux ordinateurs ont besoin d’une version récente.
 
 ## Vues : le bon contenu pour chaque écran {#views}
 

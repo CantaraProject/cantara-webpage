@@ -2,7 +2,7 @@
 title: 设置存储库
 linkTitle: 存储库
 description: 添加文件夹、公共存储库、GitHub 仓库和 ZIP 压缩包。
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -52,9 +52,9 @@ Cantara 从**存储库**读取诗歌和其他文件。存储库可以是电脑�
 | 诗歌 | `.song`、`.song.yml`、`.song.yaml`、`.ccli`（CCLI SongSelect）、`.sng`（SongBeamer） |
 | 图片 | `.png`、`.jpg`、`.jpeg` |
 | 视频 | `.mp4`、`.m4v`、`.webm`、`.ogv`、`.mov` |
-| PDF | `.pdf` |
-| 演示文稿 | `.pptx`、`.ppsx`、`.pptm`、`.ppsm`、`.potx`、`.odp`、`.otp` |
+| 演示文件 | `.pdf`、`.pptx`、`.ppsx`、`.pptm`、`.ppsm`、`.potx`、`.odp`、`.otp` |
 | Markdown | `.md` |
+| [圣经译本](handbook/bible) | `.bible.json`、`.osis`、`.osis.xml`、`.usfm`、`.sfm`、`_usfm.zip`、`.usfm.zip` |
 
 从 CCLI SongSelect 下载的文件扩展名通常是 `.txt`。请改为 `.ccli`，Cantara 才能识别。
 

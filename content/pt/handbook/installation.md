@@ -1,7 +1,7 @@
 ---
 title: "Instalação"
 description: "Instalar o Cantara em Windows, macOS, Linux e Android, ou usá-lo no navegador."
-weight: 2
+weight: 20
 part: 1
 ---
 
@@ -71,7 +71,7 @@ Se uma versão nova não se puder instalar sobre a anterior, terá de desinstala
 
 ## No navegador {#browser}
 
-A [versão para o navegador](https://cantaraproject.github.io/Cantara/) não precisa de instalação e traz cânticos do domínio público. Abre na vista detalhada, porque é muitas vezes usada para consulta. O botão *Seleção*, em baixo à direita, leva à janela de seleção. A apresentação abre-se num novo separador. Se não aparecer, provavelmente o navegador bloqueou uma janela de contexto.
+A [versão para navegador](https://cantaraproject.github.io/Cantara/) dispensa instalação e traz cânticos do domínio público. A apresentação abre-se num novo separador. Se não aparecer, o navegador bloqueou provavelmente uma janela pop-up.
 
 Em comparação com a aplicação instalada, tem estas limitações:
 
@@ -79,12 +79,15 @@ Em comparação com a aplicação instalada, tem estas limitações:
 - Não permite mostrar nem controlar apresentações na rede local.
 - Não consegue exportar um alinhamento como PDF.
 - Acrescentar repositórios do GitHub pode falhar, porque os navegadores nem sempre permitem a transferência a partir do GitHub.
+- Uma tradução da Bíblia do eBible.org é primeiro transferida e depois [acrescentada à mão](handbook/bible#add).
 
 A versão para o navegador oferecida por um [servidor Cantara](handbook/server-use) consegue fazer mais: trabalha com as bibliotecas desse servidor e guarda lá as alterações.
 
 ## Idioma da interface {#language}
 
 O Cantara usa o idioma do seu sistema. Para escolher outro, abra *Definições → Interface do utilizador*. A alteração tem efeito imediato e não afeta os seus cânticos.
+
+No mesmo lugar, *Vista predefinida* determina se o Cantara começa com a janela de seleção ou com a vista detalhada. Quem usa o Cantara sobretudo para consultar cânticos poupa assim um clique.
 
 ## Compilar por si próprio
 

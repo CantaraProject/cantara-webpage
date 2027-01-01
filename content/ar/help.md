@@ -20,6 +20,6 @@ description: "أين تطرح الأسئلة وتبلّغ عن الأخطاء، 
 ## المشاركة
 
 - **إضافة ترانيم:** تضم المجموعتان العامتان [hymns-de](https://github.com/CantaraProject/hymns-de) و[hymns-en](https://github.com/CantaraProject/hymns-en) ترانيم من الملكية العامة. ويمكنك أيضًا تسجيل مجموعتك في [دليل المجموعات](https://github.com/CantaraProject/song-repository-directory). لا توجد مجموعة عربية حتى الآن.
-- **الترجمة:** تتوفر الواجهة بإحدى وثلاثين لغة، ونرحب بتصحيحات الناطقين بها. الترجمات في مجلد `translations` ضمن [الشيفرة المصدرية](https://github.com/CantaraProject/Cantara)، والنصوص الأصلية بالإنجليزية والألمانية في `locales`.
+- **الترجمة:** تتوفر الواجهة بأربعين لغة، ونرحب بتصحيحات الناطقين بها. الترجمات في مجلد `translations` ضمن [الشيفرة المصدرية](https://github.com/CantaraProject/Cantara)، والنصوص الأصلية بالإنجليزية والألمانية في `locales`.
 - **البرمجة:** كُتب Cantara 3 بلغة Rust وإطار العمل Dioxus. ويصف ملف [CONTRIBUTING.md](https://github.com/CantaraProject/Cantara/blob/master/CONTRIBUTING.md) كيفية فحص التغييرات.
 - **التعريف بالبرنامج:** أخبر كنائس أخرى عن Cantara.

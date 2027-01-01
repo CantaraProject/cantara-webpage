@@ -2,7 +2,7 @@
 title: Wenn etwas nicht funktioniert
 linkTitle: Fehlerbehebung
 description: Antworten auf häufige Schwierigkeiten, Speicherort der Einstellungen und Protokoll.
-weight: 15
+weight: 150
 part: 5
 ---
 
@@ -22,6 +22,14 @@ Cantara braucht einen Ort zum Schreiben. Fügen Sie einen Ordner auf Ihrem Compu
 ### Ein Video bleibt schwarz
 
 Meist liegt es am Format. Wandeln Sie das Video in MP4 mit H.264 um. Hilft das unter Linux nicht, fehlen vermutlich GStreamer-Erweiterungen Ihrer Distribution. Das AppImage bringt sie mit.
+
+### Es ist keine Bibelübersetzung vorhanden
+
+Cantara bringt keine Bibel mit. Fügen Sie unter *Einstellungen → Bibel* [eine Übersetzung hinzu](handbook/bible#add).
+
+### „Text mit Akkorden“ wird nicht angeboten
+
+Die Akkorde werden nach der Melodie über die Silben gesetzt. Fehlen dem Lied die Akkorde oder die Noten, gibt es diese Ansicht nicht. Beides lässt sich im Format [`.song.yml`](handbook/song-format) ergänzen.
 
 ## Bildschirme
 

@@ -1,7 +1,7 @@
 ---
 title: "صيغ الترانيم"
 description: "بنية ملفات .song و.song.yml بالنوتة والتآلفات واللغات والترتيبات."
-weight: 14
+weight: 140
 part: 5
 ---
 

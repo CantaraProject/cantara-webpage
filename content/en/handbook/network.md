@@ -2,7 +2,7 @@
 title: Other devices on the network
 linkTitle: Other devices
 description: Show and control presentations on the local network, use the team view and stage monitors.
-weight: 10
+weight: 100
 part: 4
 ---
 
@@ -50,7 +50,7 @@ The team view is meant for everyone who plays and sings. It does not control the
 3. Everyone sets the size for themselves. The device remembers it.
 {{< /shot >}}
 
-In between, you choose what to see: *Notation*, *Text*, *Slides* or the *Overview*.
+In between, you choose what to see: *Notation*, *Text*, *Text with chords*, *Slides* or the *Overview*.
 
 ### Notes in compact form or one after the other {#notation-layout}
 
@@ -63,7 +63,26 @@ There are two ways to show the notes:
 
 *Compact* is right if you know the song and want to keep an overview. *As sung* is more comfortable with many verses or an unusual order, because you simply read from top to bottom. In both layouts, following the presentation highlights what is being sung. On narrow screens, the two are combined in one selection field, for example as *Notation · Compact*.
 
+### Text with chords and columns {#chords}
+
+{{< shot name="team-chords" alt="Team view with chords above the text in two columns" >}}
+1. *Text with chords* puts the chords above the syllables. This is offered for songs that contain chords and a melody.
+2. The slider *Width of the columns* makes notes and text narrower. If there is enough room, several columns stand side by side and you scroll less.
+{{< /shot >}}
+
+The button with the double arrow opens the slider, which is always visible on very wide screens. The device remembers size and width for each display separately.
+
 On the computer running Cantara, open the view with *Open the team view*. As long as no presentation is running, it shows the current running order there, which makes it useful for rehearsals as well.
+
+## Opening a presentation from another computer {#remote}
+
+A computer with Cantara installed can follow or control as well. It draws the slides itself and therefore transfers only little data.
+
+1. Enter the address of the presentation in the search field, for example `192.168.1.20:8420` or the link of a [Cantara server](handbook/server-use#share).
+2. Cantara shows what is shared at this address: the presentation, the presenter console and the team view.
+3. Click what you want. It opens in a window of its own, even next to a presentation of yours.
+
+If a password is needed, Cantara asks for it. If the connection breaks, the last slide stays and Cantara reconnects by itself. On a phone and in the browser version, the web page of the presentation opens instead. On the local network, both computers need an up-to-date version.
 
 ## Views: the right content for each screen {#views}
 

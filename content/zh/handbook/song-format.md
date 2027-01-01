@@ -2,7 +2,7 @@
 title: 诗歌文件格式
 linkTitle: 诗歌格式
 description: .song 和 .song.yml 文件的结构，包括乐谱、和弦、语言和演唱顺序。
-weight: 14
+weight: 140
 part: 5
 ---
 

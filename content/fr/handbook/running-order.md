@@ -2,7 +2,7 @@
 title: "Préparer le déroulé"
 linkTitle: "Le déroulé"
 description: "Chercher des chants, ajouter des images, des vidéos, des PDF et des fichiers PowerPoint, et régler chaque élément séparément."
-weight: 4
+weight: 40
 part: 2
 ---
 
@@ -19,9 +19,11 @@ Inutile de cliquer d’abord dans le champ de recherche. Commencez simplement à
 
 Avec <kbd>↓</kbd> et <kbd>↑</kbd>, vous parcourez les résultats, et <kbd>Entrée</kbd> ajoute celui qui est marqué. <kbd>Alt</kbd> avec un chiffre prend le résultat portant ce numéro, et <kbd>Échap</kbd> vide le champ.
 
+Dans le même champ, vous pouvez aussi saisir l’adresse d’une présentation qui tourne sur un autre ordinateur. Cantara propose alors de la rejoindre, voir [Autres appareils du réseau](handbook/network#remote).
+
 ## Les types de contenu
 
-Les symboles du bord gauche permettent de passer des chants aux images, vidéos, fichiers PDF, présentations et textes Markdown. Tout s’ajoute de la même façon, d’un clic.
+Les symboles du bord gauche permettent de passer des chants aux images, vidéos, fichiers de présentation, textes Markdown et à la Bible. Presque tout s’ajoute de la même façon, d’un clic. Pour la Bible seulement, vous choisissez d’abord le passage, voir [Passages bibliques](handbook/bible).
 
 Les fichiers qui ne sont dans aucun dépôt se glissent depuis le gestionnaire de fichiers dans la fenêtre. Ils n’appartiennent alors qu’au déroulé actuel et disparaissent à la fermeture de Cantara. Pour les conserver, utilisez [*Importer...*](handbook/import-export#import).
 
@@ -41,13 +43,15 @@ Cliquez sur un élément du déroulé. La zone *Spécifique* montre alors ce que
 
 {{< shot name="song-options" alt="Zone des réglages particuliers avec les strophes d’un chant" >}}
 1. Tout ce qui figure sous *Spécifique* ne vaut que pour l’élément marqué, à cet endroit du déroulé.
-2. Décochez les strophes qui ne seront pas chantées.
+2. Sous *Ordre* figurent les parties du chant telles qu’elles sont chantées. Faites glisser une partie à un autre endroit, dupliquez-la ou retirez-la.
 {{< /shot >}}
+
+Les parties retirées figurent en dessous, sous *Hors de l'ordre*, et peuvent être reprises de là. Si un chant a plusieurs ordres enregistrés, choisissez-en un au-dessus de la liste.
 
 Pour les chants, il y a en plus :
 
 - **Langues :** quelles langues d’un chant multilingue apparaissent, et dans quel ordre.
-- **Texte et notes :** le texte seul, la partition avec le texte, ou aussi les accords. Si un chant n’a pas de partition, le texte s’affiche.
+- **Texte et notes :** le texte seul, *Texte avec accords*, la partition ou la partition avec les accords. Seul ce que contient le chant est proposé. Sans partition, le texte s’affiche.
 - **Tonalité :** plus haut ou plus bas, par demi-tons.
 
 Pour tous les éléments, vous pouvez régler :
@@ -56,11 +60,17 @@ Pour tous les éléments, vous pouvez régler :
 - **Transition entre diapositives :** fondu, glissement, zoom ou morphose, où une diapositive se transforme en la suivante.
 - **Avancer automatiquement :** Indiquez le nombre de secondes par diapositive et si, après la dernière, l’élément suivant prend le relais ou si l’élément actuel recommence. Avec une image par annonce, vous obtenez une boucle continue avant le culte.
 
-## Fichiers PDF
+Vous trouverez un exemple détaillé d’une telle boucle sous [Un culte complet](handbook/scenarios#service).
+
+## Fichiers de présentation : PDF, PowerPoint et LibreOffice {#powerpoint}
+
+Les fichiers PDF et les présentations se trouvent ensemble dans la liste *Fichiers de présentation*. Pour le déroulé, peu importe le format d’une prédication : on clique dessus, elle apparaît diapositive par diapositive et se règle de la même façon.
+
+### PDF
 
 Chaque page devient une diapositive. Pour n’en montrer qu’une partie, indiquez-la sous *Spécifique*, dans le champ *Pages*, par exemple `1-4`, `1,3-5` ou `1-3+6`. Si le champ est vide, tout le document est affiché.
 
-## PowerPoint et LibreOffice {#powerpoint}
+### PowerPoint et LibreOffice
 
 Cantara affiche lui-même les présentations aux formats `.pptx` et `.odp`. Ni PowerPoint ni LibreOffice n’ont besoin d’être installés. Les animations sont lues : *Suivant* exécute d’abord l’effet suivant et ne change de diapositive que lorsqu’il n’en reste plus.
 
@@ -96,3 +106,5 @@ Le culte commence à **10 h**.
 - Café dans le hall
 - Répétition de la chorale à 12 h
 ```
+
+Les prières, le credo et d’autres textes liturgiques ont aussi leur place ici. Pour les textes bibliques, il existe des [éléments à part](handbook/bible), qui connaissent les numéros de versets et la traduction.

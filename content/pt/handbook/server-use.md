@@ -2,7 +2,7 @@
 title: "Usar um servidor Cantara"
 linkTitle: "Usar um servidor"
 description: "Utilizar bibliotecas, alinhamentos e designs comuns, e partilhar apresentações pela internet."
-weight: 11
+weight: 110
 part: 4
 ---
 
@@ -13,6 +13,8 @@ Precisa de um servidor? Para uma pessoa com um computador basta uma pasta. Um se
 ## Iniciar sessão no navegador
 
 Abra o endereço do servidor. Se recebeu um convite, crie a sua conta através da ligação que lhe enviaram. Depois de iniciar sessão, pode usar o Cantara no navegador com as bibliotecas que foram partilhadas consigo.
+
+Se esqueceu a palavra-passe, peça na página de início de sessão uma ligação para uma nova. Se o servidor não enviar correio eletrónico, a pessoa que o gere cria-lhe essa ligação.
 
 ## Ligar a aplicação instalada {#login}
 
@@ -55,6 +57,33 @@ Ao contrário da [rede local](handbook/network), aqui quem assiste pode estar em
 3. Partilhe a ligação. Há uma para ver e outra para controlar.
 
 Quem tem a ligação para ver acompanha a apresentação sem conta e pode também abrir a vista da equipa. Para controlar é preciso iniciar sessão, a menos que ative *Controlar sem iniciar sessão*. Quando a apresentação termina, a ligação deixa de ser válida.
+
+### Associar a apresentação ao seu alinhamento {#order}
+
+Se o alinhamento estiver guardado no servidor, a apresentação partilhada pode ser-lhe atribuída. Os membros da sua igreja deixam então de precisar de uma ligação.
+
+{{< shot name="server-share" alt="Partilha através do servidor com alinhamento e permissões" >}}
+1. *Pertence ao alinhamento* indica o alinhamento. Se o abriu a partir do servidor ou o guardou lá, já está selecionado.
+2. Em *Permissões dos membros* define quem pode fazer o quê. Os valores iniciais vêm da sua igreja.
+{{< /shot >}}
+
+| Permissão | Permite |
+|---|---|
+| *Sem acesso* | nada, mas o alinhamento mostra que está a ser apresentado |
+| *Ver* | acompanhar a apresentação |
+| *Ver e vista da equipa* | também partitura, textos e diapositivos na vista da equipa |
+| *Controlar* | também a consola do apresentador |
+
+A permissão vale para todos os membros, para um grupo ou para pessoas individuais. Se várias se aplicarem, conta a mais ampla. Quem partilha a apresentação pode sempre controlá-la, tal como os administradores.
+
+### Participar numa apresentação a decorrer {#join}
+
+{{< shot name="server-join" alt="Lista dos alinhamentos no servidor, um deles está a ser apresentado" >}}
+1. Em *Servidor* vê, para cada alinhamento, se está a ser apresentado e por quem.
+2. Com *Participar*, *Controlar* ou *Vista da equipa* abre o que foi partilhado consigo.
+{{< /shot >}}
+
+Os mesmos botões aparecem por cima do alinhamento assim que o abrir. Se a apresentação só começar mais tarde, aparecem sozinhos ao fim de pouco tempo.
 
 ## Terminar sessão
 

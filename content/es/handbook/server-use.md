@@ -2,7 +2,7 @@
 title: "Usar un servidor de Cantara"
 linkTitle: "Usar un servidor"
 description: "Utilizar bibliotecas, programas y diseños comunes, y compartir presentaciones por internet."
-weight: 11
+weight: 110
 part: 4
 ---
 
@@ -13,6 +13,8 @@ Un servidor de Cantara es el lugar común para las canciones, los diseños y los
 ## Iniciar sesión en el navegador
 
 Abra la dirección del servidor. Si ha recibido una invitación, cree su cuenta con el enlace que le enviaron. Una vez iniciada la sesión, puede usar Cantara en el navegador con las bibliotecas que se han compartido con usted.
+
+Si ha olvidado la contraseña, solicite en la página de inicio de sesión un enlace para una nueva. Si el servidor no envía correos, la persona que lo administra le crea ese enlace.
 
 ## Conectar la aplicación instalada {#login}
 
@@ -55,6 +57,33 @@ A diferencia de la [red local](handbook/network), aquí quienes miran pueden est
 3. Comparta el enlace. Hay uno para ver y otro para controlar.
 
 Quien tiene el enlace para ver sigue la presentación sin cuenta y también puede abrir la vista del equipo. Para controlar hay que iniciar sesión, a menos que active *Controlar sin iniciar sesión*. Cuando termina la presentación, el enlace deja de ser válido.
+
+### Vincular la presentación con su programa {#order}
+
+Si el programa está guardado en el servidor, la presentación compartida se le puede asignar. Entonces los miembros de su iglesia ya no necesitan ningún enlace.
+
+{{< shot name="server-share" alt="Compartir a través del servidor con programa y permisos" >}}
+1. *Pertenece al programa* indica el programa. Si lo abrió desde el servidor o lo guardó allí, ya está seleccionado.
+2. En *Permisos de los miembros* decide quién puede hacer qué. Los valores iniciales provienen de su iglesia.
+{{< /shot >}}
+
+| Permiso | Permite |
+|---|---|
+| *Sin acceso* | nada, pero el programa muestra que se está presentando |
+| *Ver* | seguir la presentación |
+| *Ver y vista del equipo* | además, partitura, textos y diapositivas en la vista del equipo |
+| *Controlar* | además, la consola del presentador |
+
+El permiso vale para todos los miembros, para un grupo o para personas concretas. Si se aplican varios, cuenta el más amplio. Quien comparte la presentación siempre puede controlarla, igual que los administradores.
+
+### Unirse a una presentación en curso {#join}
+
+{{< shot name="server-join" alt="Lista de programas en el servidor, uno de ellos se está presentando" >}}
+1. En *Servidor* ve, para cada programa, si se está presentando y quién lo hace.
+2. Con *Unirse*, *Controlar* o *Vista del equipo* abre lo que se ha compartido con usted.
+{{< /shot >}}
+
+Los mismos botones aparecen encima del programa en cuanto lo abre. Si la presentación empieza más tarde, aparecen solos al poco tiempo.
 
 ## Cerrar la sesión
 

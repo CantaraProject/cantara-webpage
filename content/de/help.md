@@ -20,6 +20,6 @@ Hilfreich sind drei Angaben: was Sie getan haben, was Sie erwartet haben und was
 ## Mitarbeiten
 
 - **Lieder beitragen:** Die öffentlichen Sammlungen [hymns-de](https://github.com/CantaraProject/hymns-de) und [hymns-en](https://github.com/CantaraProject/hymns-en) enthalten gemeinfreie Lieder. Eine eigene Sammlung lässt sich in das [Verzeichnis der Sammlungen](https://github.com/CantaraProject/song-repository-directory) aufnehmen.
-- **Übersetzen:** Die Oberfläche gibt es in 31 Sprachen. Verbesserungen durch Muttersprachler sind willkommen. Die Übersetzungen stehen im Ordner `translations` des [Quellcodes](https://github.com/CantaraProject/Cantara), die englischen und deutschen Ausgangstexte in `locales`.
+- **Übersetzen:** Die Oberfläche gibt es in 40 Sprachen. Verbesserungen durch Muttersprachler sind willkommen. Die Übersetzungen stehen im Ordner `translations` des [Quellcodes](https://github.com/CantaraProject/Cantara), die englischen und deutschen Ausgangstexte in `locales`.
 - **Programmieren:** Cantara 3 ist in Rust mit dem Framework Dioxus geschrieben. Die Datei [CONTRIBUTING.md](https://github.com/CantaraProject/Cantara/blob/master/CONTRIBUTING.md) beschreibt, wie Änderungen geprüft werden.
 - **Weitersagen:** Erzählen Sie anderen Gemeinden von Cantara.

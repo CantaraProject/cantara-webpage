@@ -2,7 +2,7 @@
 title: "Gestionar un servidor de Cantara"
 linkTitle: "Gestionar un servidor"
 description: "Instalación con Docker, HTTPS, miembros y permisos, inicio de sesión, correo y copias de seguridad."
-weight: 12
+weight: 120
 part: 4
 ---
 
@@ -28,11 +28,11 @@ Abra `deploy/.env` e indique al menos estos valores:
 
 | Variable | Significado |
 |---|---|
-| `POSTGRES_PASSWORD` | contraseña de la base de datos |
+| `POSTGRES_PASSWORD` | contraseña de la base de datos, solo letras y cifras |
 | `CANTARA_PUBLIC_URL` | dirección en la que se accede al servidor, sin barra al final |
 | `CANTARA_TENANT_NAME` | nombre de su iglesia |
 | `CANTARA_BOOTSTRAP_ADMIN_EMAIL` | correo del primer administrador |
-| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | su contraseña para el primer inicio de sesión |
+| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | su contraseña para el primer inicio de sesión, al menos 10 caracteres |
 
 Después inicie el servidor:
 
@@ -43,7 +43,9 @@ docker compose -f deploy/docker-compose.yml up -d
 La primera vez, la imagen se construye en su máquina, lo que puede tardar un rato. Después el servidor responde en `http://localhost:8080`. Inicie sesión como administrador y cambie la contraseña.
 
 > [!WARNING]
-> El archivo de ejemplo contiene valores provisionales como `change-me`. Sustitúyalos todos antes de que el servidor sea accesible desde internet.
+> En el archivo de ejemplo las contraseñas están vacías. Elija las suyas, por ejemplo con `openssl rand -hex 24`. Sin una contraseña de administrador elegida por usted, el servidor no arranca.
+
+Al principio solo se puede acceder al servidor desde el ordenador en el que funciona. Los demás dispositivos se conectan a través de un proxy inverso, como muestra el apartado siguiente. Solo para una prueba en la propia red, ábralo con `CANTARA_BIND=0.0.0.0`. Las contraseñas se transmiten entonces sin cifrar.
 
 ## HTTPS con un proxy inverso
 
@@ -77,10 +79,9 @@ Las líneas con `Upgrade` hacen falta para las presentaciones compartidas. Ponga
 
 ```ini
 CANTARA_PUBLIC_URL=https://songs.example.org
-CANTARA_BEHIND_PROXY=true
 ```
 
-`CANTARA_BEHIND_PROXY` solo debe activarse si realmente hay un proxy delante. El servidor cuenta entonces los intentos de inicio de sesión también por dirección de red. Asegúrese de que el puerto 8080 no sea además accesible desde fuera.
+Si la dirección empieza por `https://`, el servidor supone que hay un proxy delante y cuenta los intentos de inicio de sesión también por dirección de red. Si no es así, ponga `CANTARA_BEHIND_PROXY=false`. Deje `CANTARA_BIND` en su valor predeterminado para que el puerto 8080 no sea accesible también desde fuera.
 
 ## Miembros, grupos y bibliotecas {#admin}
 
@@ -99,6 +100,16 @@ La administración se abre en el navegador en `/admin`, o en la aplicación con 
 
 Los administradores siempre pueden hacerlo todo en su organización. Los permisos valen para bibliotecas enteras. Si solo unas pocas personas deben ver una canción, póngala en una biblioteca propia.
 
+### Valores para la organización {#defaults}
+
+En la misma página, los administradores configuran además:
+
+- *Presentaciones compartidas*: lo que pueden hacer los miembros con una presentación compartida mientras no se elija otra cosa al compartir. Los niveles se explican en [Usar un servidor de Cantara](handbook/server-use#order).
+- *Tamaño máximo de los archivos*: en megabytes, para canciones, imágenes, vídeos y los demás tipos de archivo. Si no se indica nada, las canciones y los textos Markdown pueden ocupar 5 MB, y todo lo demás, lo que permita el servidor.
+- *Cuentas de este servidor*: solo para la persona que administra el servidor. Aquí bloquea cuentas y crea con *Enlace para una contraseña nueva* un enlace para quien haya olvidado su contraseña.
+
+Las [traducciones de la Biblia](handbook/bible) se guardan en una biblioteca, igual que las canciones. Quedan disponibles para todos los que pueden leer esa biblioteca.
+
 ## Invitaciones por correo electrónico
 
 ```ini
@@ -110,6 +121,8 @@ CANTARA_MAIL_FROM=Cantara <cantara@example.org>
 ```
 
 `starttls` usa el puerto 587 y `tls` el 465. Si un mensaje no se puede enviar, la invitación sigue siendo válida y usted entrega el enlace a mano.
+
+Con el envío de correo configurado, los usuarios nuevos confirman además su dirección, y una contraseña olvidada se puede restablecer sin su ayuda.
 
 ## Inicio de sesión con cuentas existentes (OpenID Connect)
 
@@ -125,7 +138,7 @@ Si lo desea, quien inicie sesión por esa vía se convierte en miembro incluso s
 | `CANTARA_ALLOW_SHARING` | `true` | compartir presentaciones mediante enlaces |
 | `CANTARA_SINGLE_TENANT` | `true` | una organización por servidor, `false` para varias |
 | `CANTARA_DATA` | volumen de Docker | directorio de los archivos, por ejemplo `/srv/cantara/files` |
-| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | tamaño máximo de un archivo |
+| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | tamaño máximo de un archivo, se puede limitar más [por tipo de archivo](#defaults) |
 | `CANTARA_MAX_ORGANISATION_BYTES` | sin límite | espacio por organización |
 | `CANTARA_SESSION_DAYS` | 30 | días hasta cerrar la sesión de un navegador sin uso |
 | `CANTARA_PROGRAM_DAYS` | 180 | lo mismo para la aplicación instalada |

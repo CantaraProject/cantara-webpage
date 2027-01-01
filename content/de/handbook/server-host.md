@@ -2,7 +2,7 @@
 title: Einen Cantara-Server betreiben
 linkTitle: Einen Server betreiben
 description: Installation mit Docker, HTTPS, Mitglieder und Rechte, Anmeldung, E-Mail und Datensicherung.
-weight: 12
+weight: 120
 part: 4
 ---
 
@@ -28,11 +28,11 @@ cp deploy/.env.example deploy/.env
 
 | Variable | Bedeutung |
 |---|---|
-| `POSTGRES_PASSWORD` | Passwort der Datenbank |
+| `POSTGRES_PASSWORD` | Passwort der Datenbank, nur aus Buchstaben und Ziffern |
 | `CANTARA_PUBLIC_URL` | Adresse, unter der der Server erreichbar ist, ohne Schrägstrich am Ende |
 | `CANTARA_TENANT_NAME` | Name Ihrer Gemeinde |
 | `CANTARA_BOOTSTRAP_ADMIN_EMAIL` | E-Mail-Adresse des ersten Administrators |
-| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | dessen Passwort für die erste Anmeldung |
+| `CANTARA_BOOTSTRAP_ADMIN_PASSWORD` | dessen Passwort für die erste Anmeldung, mindestens 10 Zeichen |
 
 Starten Sie dann den Server:
 
@@ -43,7 +43,9 @@ docker compose -f deploy/docker-compose.yml up -d
 Beim ersten Mal wird das Abbild auf Ihrem Rechner gebaut. Das kann eine Weile dauern. Danach antwortet der Server unter `http://localhost:8080`. Melden Sie sich als Administrator an und ändern Sie das Passwort.
 
 > [!WARNING]
-> Die Beispieldatei enthält Platzhalter wie `change-me`. Ersetzen Sie alle, bevor der Server aus dem Internet erreichbar ist.
+> In der Beispieldatei sind die Passwörter leer. Wählen Sie eigene, zum Beispiel mit `openssl rand -hex 24`. Ohne ein selbst gewähltes Administratorpasswort startet der Server nicht.
+
+Der Server ist zunächst nur von dem Computer aus erreichbar, auf dem er läuft. Andere Geräte verbinden sich über einen Reverse Proxy, wie der nächste Abschnitt zeigt. Nur für einen Versuch im eigenen Netzwerk öffnen Sie ihn mit `CANTARA_BIND=0.0.0.0`. Passwörter werden dann unverschlüsselt übertragen.
 
 ## HTTPS mit einem Reverse Proxy
 
@@ -77,10 +79,9 @@ Die Zeilen mit `Upgrade` werden für geteilte Präsentationen gebraucht. Setzen 
 
 ```ini
 CANTARA_PUBLIC_URL=https://lieder.example.org
-CANTARA_BEHIND_PROXY=true
 ```
 
-`CANTARA_BEHIND_PROXY` darf nur eingeschaltet sein, wenn tatsächlich ein Proxy davorsteht. Der Server zählt Anmeldeversuche dann auch je Netzwerkadresse. Sorgen Sie dafür, dass der Port 8080 nicht zusätzlich von außen erreichbar ist.
+Beginnt die Adresse mit `https://`, geht der Server davon aus, dass ein Proxy davorsteht, und zählt Anmeldeversuche auch je Netzwerkadresse. Trifft das nicht zu, setzen Sie `CANTARA_BEHIND_PROXY=false`. Lassen Sie `CANTARA_BIND` auf der Vorgabe, damit der Port 8080 nicht zusätzlich von außen erreichbar ist.
 
 ## Mitglieder, Gruppen und Bibliotheken {#verwaltung}
 
@@ -99,6 +100,16 @@ Die Verwaltung öffnen Sie im Browser unter `/admin` oder im Programm mit *Verwa
 
 Administratoren dürfen in ihrer Organisation immer alles. Rechte gelten für ganze Bibliotheken. Sollen nur wenige ein Lied sehen, gehört es in eine eigene Bibliothek.
 
+### Vorgaben für die Organisation {#defaults}
+
+Auf derselben Seite stellen Administratoren außerdem ein:
+
+- *Geteilte Präsentationen*: was Mitglieder mit einer geteilten Präsentation dürfen, solange beim Teilen nichts anderes gewählt wird. Die Stufen erklärt [Einen Cantara-Server nutzen](handbook/server-use#order).
+- *Maximale Dateigrößen*: in Megabyte für Lieder, Bilder, Videos und die übrigen Dateiarten. Ohne Angabe dürfen Lieder und Markdown-Texte 5 MB groß sein, alles andere so groß, wie es der Server zulässt.
+- *Konten auf diesem Server*: nur für die Person, die den Server betreibt. Hier sperren Sie Konten und erstellen mit *Link für ein neues Passwort* einen Link für jemanden, der sein Passwort vergessen hat.
+
+[Bibelübersetzungen](handbook/bible) legen Sie wie Lieder in eine Bibliothek. Sie stehen dann allen zur Verfügung, die diese Bibliothek lesen dürfen.
+
 ## Einladungen per E-Mail
 
 ```ini
@@ -110,6 +121,8 @@ CANTARA_MAIL_FROM=Cantara <cantara@example.org>
 ```
 
 `starttls` verwendet Port 587, `tls` Port 465. Kann eine Nachricht nicht verschickt werden, bleibt die Einladung gültig, und Sie geben den Link von Hand weiter.
+
+Mit eingerichtetem E-Mail-Versand bestätigen neue Nutzer außerdem ihre Adresse, und ein vergessenes Passwort lässt sich ohne Ihre Hilfe zurücksetzen.
 
 ## Anmeldung mit vorhandenen Konten (OpenID Connect)
 
@@ -125,7 +138,7 @@ Auf Wunsch wird jeder Mitglied, der sich darüber anmeldet, auch ohne Einladung.
 | `CANTARA_ALLOW_SHARING` | `true` | Präsentationen über Links teilen |
 | `CANTARA_SINGLE_TENANT` | `true` | eine Organisation je Server, `false` für mehrere |
 | `CANTARA_DATA` | Docker-Volume | Verzeichnis für die Dateien, zum Beispiel `/srv/cantara/files` |
-| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | größte erlaubte Datei |
+| `CANTARA_MAX_UPLOAD_BYTES` | 2 GiB | größte erlaubte Datei, [je Dateiart](#defaults) weiter begrenzbar |
 | `CANTARA_MAX_ORGANISATION_BYTES` | unbegrenzt | Speicherplatz je Organisation |
 | `CANTARA_SESSION_DAYS` | 30 | Tage bis zur Abmeldung eines unbenutzten Browsers |
 | `CANTARA_PROGRAM_DAYS` | 180 | dasselbe für das installierte Programm |

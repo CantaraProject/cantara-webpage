@@ -2,7 +2,7 @@
 title: "Voir, créer et modifier des chants"
 linkTitle: "Modifier des chants"
 description: "La vue détaillée, de nouveaux chants à partir d’un texte collé, partitions, transposition et numéros de recueil."
-weight: 6
+weight: 60
 part: 3
 ---
 
@@ -14,7 +14,15 @@ Les chants se consultent et se modifient dans la vue détaillée. Elle s’ouvre
 3. *Exporter* crée une feuille de chant ou un autre fichier, voir [Importer et exporter](handbook/import-export#songsheet).
 {{< /shot >}}
 
-Si un chant a une partition, changez de vue avec *Texte* et *Partition*. La taille des deux est réglable.
+En haut, vous passez de *Texte* à *Texte avec accords* et à *Partition*, selon ce que contient le chant. La taille de chaque vue est réglable.
+
+### Texte avec accords {#chords}
+
+{{< shot name="chords" alt="Chant dans la vue détaillée, avec les accords au-dessus des syllabes" >}}
+1. *Texte avec accords* affiche les accords exactement au-dessus des syllabes sur lesquelles ils sont joués.
+{{< /shot >}}
+
+Cantara calcule ces emplacements à partir des notes. Un chant a donc besoin d’accords et d’une mélodie. Quand vous le transposez, les accords changent aussi. La même vue existe dans la [console de présentation](handbook/presenting#chords), dans la [vue d’équipe](handbook/network#teamview) et sur les [diapositives](handbook/song-slides).
 
 ## Créer un nouveau chant {#new}
 

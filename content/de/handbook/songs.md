@@ -2,7 +2,7 @@
 title: Lieder ansehen, anlegen und bearbeiten
 linkTitle: Lieder bearbeiten
 description: Die Detailansicht, neue Lieder aus eingefügtem Text, Noten, Transponieren und Liederbuchnummern.
-weight: 6
+weight: 60
 part: 3
 ---
 
@@ -14,7 +14,15 @@ Zum Ansehen und Bearbeiten dient die Detailansicht. Sie öffnen sie mit der Scha
 3. *Exportieren* erzeugt ein Liedblatt oder eine andere Datei aus diesem Lied, siehe [Import und Export](handbook/import-export#liedblatt).
 {{< /shot >}}
 
-Enthält ein Lied Noten, wechseln Sie mit *Text* und *Noten* die Ansicht. Die Größe beider lässt sich einstellen.
+Oben wechseln Sie zwischen *Text*, *Text mit Akkorden* und *Noten*, je nachdem, was das Lied enthält. Die Größe lässt sich jeweils einstellen.
+
+### Text mit Akkorden {#chords}
+
+{{< shot name="chords" alt="Lied in der Detailansicht, die Akkorde stehen über den Silben" >}}
+1. *Text mit Akkorden* zeigt die Akkorde genau über den Silben, auf denen sie gespielt werden.
+{{< /shot >}}
+
+Cantara berechnet diese Stellen aus den Noten. Ein Lied braucht dafür also Akkorde und eine Melodie. Beim Transponieren ändern sich die Akkorde mit. Dieselbe Darstellung gibt es in der [Moderatorenkonsole](handbook/presenting#chords), in der [Mitarbeiteransicht](handbook/network#mitarbeiteransicht) und auf den [Folien](handbook/song-slides).
 
 ## Ein neues Lied anlegen {#neu}
 

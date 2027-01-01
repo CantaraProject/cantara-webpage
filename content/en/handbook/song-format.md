@@ -1,7 +1,7 @@
 ---
 title: The song formats
 description: Structure of .song and .song.yml files with notes, chords, languages and orders.
-weight: 14
+weight: 140
 part: 5
 ---
 

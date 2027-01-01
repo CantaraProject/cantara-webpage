@@ -1,7 +1,7 @@
 ---
 title: Installation
 description: Install Cantara on Windows, macOS, Linux and Android, or use it in the browser.
-weight: 2
+weight: 20
 part: 1
 ---
 
@@ -71,7 +71,7 @@ If a new version cannot be installed over the old one, you have to uninstall the
 
 ## In the browser {#browser}
 
-The [browser version](https://cantaraproject.github.io/Cantara/) needs no installation and comes with songs in the public domain. It opens in the detail view, because it is often used to look things up. The *Selection* button at the bottom right takes you to the selection window. The presentation opens in a new tab. If it does not appear, your browser has probably blocked a pop-up.
+The [browser version](https://cantaraproject.github.io/Cantara/) needs no installation and comes with songs in the public domain. The presentation opens in a new tab. If it does not appear, your browser has probably blocked a pop-up.
 
 Compared with the installed program, these limits apply:
 
@@ -79,12 +79,15 @@ Compared with the installed program, these limits apply:
 - Showing and controlling presentations on the local network is not available.
 - A running order cannot be exported as a PDF.
 - Adding GitHub repositories may fail, because browsers do not always allow the download from GitHub.
+- You first download a Bible translation from eBible.org and then [add the file by hand](handbook/bible#add).
 
 The browser version provided by a [Cantara server](handbook/server-use) can do more. It works with the libraries on that server and saves changes there.
 
 ## Language of the interface {#language}
 
 Cantara uses the language of your system. To choose another one, open *Settings → User interface*. The change takes effect at once and does not affect your songs.
+
+In the same place, *Default view* decides whether Cantara opens with the selection window or the detail view. If you mainly use Cantara to look up songs, this saves you a click.
 
 ## Building it yourself
 

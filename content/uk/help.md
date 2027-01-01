@@ -20,6 +20,6 @@ Cantara — проєкт волонтерів, професійної підтр
 ## Долучитися
 
 - **Додавати пісні:** Відкриті зібрання [hymns-de](https://github.com/CantaraProject/hymns-de) і [hymns-en](https://github.com/CantaraProject/hymns-en) містять пісні, що є суспільним надбанням. Власне зібрання можна внести до [каталогу зібрань](https://github.com/CantaraProject/song-repository-directory). Українського зібрання поки що немає.
-- **Перекладати:** Інтерфейс доступний 31 мовою, і ми раді виправленням від носіїв мови. Переклади лежать у папці `translations` [вихідного коду](https://github.com/CantaraProject/Cantara), англійські та німецькі оригінали — у `locales`.
+- **Перекладати:** Інтерфейс доступний 40 мовами, і ми раді виправленням від носіїв мови. Переклади лежать у папці `translations` [вихідного коду](https://github.com/CantaraProject/Cantara), англійські та німецькі оригінали — у `locales`.
 - **Програмувати:** Cantara 3 написано мовою Rust із використанням фреймворку Dioxus. Файл [CONTRIBUTING.md](https://github.com/CantaraProject/Cantara/blob/master/CONTRIBUTING.md) описує, як перевіряють зміни.
 - **Розповідати:** Розкажіть про Cantara іншим церквам.

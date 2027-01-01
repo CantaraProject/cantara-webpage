@@ -2,7 +2,7 @@
 title: Putting together the running order
 linkTitle: The running order
 description: Find songs, add pictures, videos, PDF and PowerPoint files, and adjust each element individually.
-weight: 4
+weight: 40
 part: 2
 ---
 
@@ -19,9 +19,11 @@ There is no need to click the search field first. Just start typing.
 
 Use <kbd>↓</kbd> and <kbd>↑</kbd> to move through the results and <kbd>Enter</kbd> to add the highlighted one. <kbd>Alt</kbd> together with a digit takes the result with that number, and <kbd>Esc</kbd> clears the search field.
 
+In the same field you can also enter the address of a presentation that runs on another computer. Cantara then offers to join it, see [Other devices on the network](handbook/network#remote).
+
 ## Kinds of content
 
-The symbols on the left edge switch between songs, pictures, videos, PDF files, presentations and Markdown texts. Everything is added in the same way, with a click.
+The symbols on the left edge switch between songs, pictures, videos, presentation files, Markdown texts and the Bible. Almost everything is added in the same way, with a click. Only for the Bible you choose the passage first, see [Bible passages](handbook/bible).
 
 Files that are not in any repository can be dragged into the window from your file manager. They then belong only to the current running order and are gone once you quit Cantara. To keep them, use [*Import...*](handbook/import-export#import).
 
@@ -41,13 +43,15 @@ Click an element in the running order. The *Specific* area then shows what you c
 
 {{< shot name="song-options" alt="Specific area with the verses of a song" >}}
 1. Everything under *Specific* applies only to the selected element at this place in the running order.
-2. Untick the verses that will not be sung.
+2. Under *Order* you see the parts of the song as they are sung. Drag a part to another place, duplicate it or take it out.
 {{< /shot >}}
+
+Parts you have taken out are listed below under *Not in the order* and can be brought back from there. If a song has several saved orders, choose one above the list.
 
 For songs, there are also:
 
 - **Languages:** which languages of a multilingual song appear, and in what order.
-- **Text and notes:** text only, notes and text, or chords as well. If a song has no notes, the text appears.
+- **Text and notes:** text only, *Text with chords*, notes, or notes with chords. You are offered what the song contains. Without notes, the text appears.
 - **Key:** higher or lower in semitones.
 
 For all elements, you can set:
@@ -56,11 +60,17 @@ For all elements, you can set:
 - **Slide Transition:** fade, slide, zoom, or morph, in which one slide turns into the next.
 - **Advance automatically:** You enter the seconds per slide and decide whether the last slide is followed by the next element or by the current one from the beginning. With one picture per announcement, this gives you an endless loop before the service.
 
-## PDF files
+A detailed example of such an endless loop is given under [A complete service](handbook/scenarios#service).
+
+## Presentation files: PDF, PowerPoint and LibreOffice {#powerpoint}
+
+PDF files and presentations share the list *Presentation files*. For the running order it makes no difference in which format a sermon comes: you click it, it appears slide by slide, and it has the same settings.
+
+### PDF
 
 Each page becomes a slide. To show only a part, enter it under *Specific* in the field *Pages*, for example `1-4`, `1,3-5` or `1-3+6`. An empty field shows the whole document.
 
-## PowerPoint and LibreOffice {#powerpoint}
+### PowerPoint and LibreOffice
 
 Cantara displays presentations in `.pptx` and `.odp` format itself. Neither PowerPoint nor LibreOffice has to be installed. Animations are played: *Next* first runs the next effect and turns to the following slide when none are left.
 
@@ -96,3 +106,5 @@ The service begins at **10 o'clock**.
 - Coffee in the foyer
 - Choir rehearsal at 12 noon
 ```
+
+Prayers, the creed and other liturgical texts fit in well here, too. For Bible texts there are [elements of their own](handbook/bible), which know about verse numbers and translations.

@@ -2,7 +2,7 @@
 title: "Налаштування сховищ пісень"
 linkTitle: "Сховища пісень"
 description: "Як додати папки, відкриті зібрання, GitHub та архіви ZIP."
-weight: 3
+weight: 30
 part: 1
 ---
 
@@ -49,9 +49,9 @@ Cantara читає пісні та інші файли зі **сховищ**. С
 | Пісні | `.song`, `.song.yml`, `.song.yaml`, `.ccli` (CCLI SongSelect), `.sng` (SongBeamer) |
 | Зображення | `.png`, `.jpg`, `.jpeg` |
 | Відео | `.mp4`, `.m4v`, `.webm`, `.ogv`, `.mov` |
-| PDF | `.pdf` |
-| Презентації | `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
+| Файли презентацій | `.pdf`, `.pptx`, `.ppsx`, `.pptm`, `.ppsm`, `.potx`, `.odp`, `.otp` |
 | Markdown | `.md` |
+| [Переклади Біблії](handbook/bible) | `.bible.json`, `.osis`, `.osis.xml`, `.usfm`, `.sfm`, `_usfm.zip`, `.usfm.zip` |
 
 Файли CCLI SongSelect зазвичай завантажуються з розширенням `.txt`. Замініть його на `.ccli`, щоб Cantara їх знайшла.
 
