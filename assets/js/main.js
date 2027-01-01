@@ -9,7 +9,11 @@ document.querySelectorAll('.stage[data-demo]').forEach((stage) => {
       return;
     }
     const frame = document.createElement('iframe');
-    frame.src = stage.dataset.demo;
+    // Im Rahmen muss die Präsentation in demselben Tab bleiben: Ein neuer Tab
+    // sieht den Speicher des Rahmens nicht und zeigte ein altes Lied oder nichts.
+    const address = new URL(stage.dataset.demo);
+    address.searchParams.set('presentation', 'same-tab');
+    frame.src = address;
     frame.title = stage.dataset.title;
     frame.allow = 'fullscreen';
     stage.replaceChildren(frame);

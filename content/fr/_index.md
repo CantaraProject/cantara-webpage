@@ -46,7 +46,7 @@ features:
       Avec votre propre serveur Cantara, cela dépasse les murs du bâtiment. Le serveur gère aussi la collection commune de chants et les déroulés prévus d’une Église. Une présentation partagée y fait partie de son déroulé : les membres de l’équipe l’ouvrent et la rejoignent d’un clic.
 live:
   title: "Essayez Cantara dans le navigateur"
-  text: "La version pour navigateur contient plusieurs centaines de chants du domaine public et fonctionne sans installation. Préparez un déroulé et lancez la présentation, qui s’ouvre dans un nouvel onglet."
+  text: "La version pour navigateur contient plusieurs centaines de chants du domaine public et fonctionne sans installation. Préparez un déroulé et lancez la présentation. La touche Échap y met fin."
   alt: "Fenêtre de sélection de Cantara avec trois chants dans le déroulé"
   button: "Lancer Cantara ici"
   note: "Au lancement, des données sont chargées depuis GitHub Pages. Certaines fonctions n’existent que dans l’application installée, notamment la diffusion sur le réseau et la modification de vos propres fichiers."

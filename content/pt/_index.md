@@ -46,7 +46,7 @@ features:
       Com um servidor Cantara próprio, isto vai além do edifício. O servidor também gere a coleção comum de cânticos e os alinhamentos previstos de uma igreja. Ali, uma apresentação partilhada pertence ao seu alinhamento: os colaboradores abrem-no e participam com um clique.
 live:
   title: "Experimente o Cantara no navegador"
-  text: "A versão para o navegador contém várias centenas de cânticos do domínio público e funciona sem instalação. Prepare um alinhamento e inicie a apresentação, que se abre num novo separador."
+  text: "A versão para o navegador contém várias centenas de cânticos do domínio público e funciona sem instalação. Prepare um alinhamento e inicie a apresentação. A tecla Esc termina-a."
   alt: "Janela de seleção do Cantara com três cânticos no alinhamento"
   button: "Iniciar o Cantara aqui"
   note: "Ao iniciar, são carregados dados do GitHub Pages. Algumas funções só existem na aplicação instalada, entre elas a transmissão pela rede e a edição de ficheiros próprios."
