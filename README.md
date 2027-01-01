@@ -24,6 +24,8 @@ The site is then available at <http://localhost:1313>. Running `hugo` without fu
 | `static/media` | demonstration video |
 | `hugo.toml` | languages, addresses and settings |
 
+The home page shows the web version of Cantara (`demo` in `hugo.toml`) in a frame and adds `?presentation=same-tab` to its address, so that presentations stay in the frame.
+
 ## Writing texts
 
 A handbook chapter starts with these fields:

@@ -46,7 +46,7 @@ features:
       Mit einem eigenen Cantara-Server reicht das über das Gebäude hinaus. Er verwaltet außerdem die gemeinsame Liedersammlung und die geplanten Abläufe einer Gemeinde. Eine geteilte Präsentation gehört dort zu ihrem Ablauf: Mitarbeiter öffnen ihn und treten mit einem Klick bei.
 live:
   title: Cantara im Browser ausprobieren
-  text: Die Browser-Version enthält mehrere hundert gemeinfreie Lieder und läuft ohne Installation. Stellen Sie einen Ablauf zusammen und starten Sie die Präsentation. Sie öffnet sich in einem neuen Tab.
+  text: Die Browser-Version enthält mehrere hundert gemeinfreie Lieder und läuft ohne Installation. Stellen Sie einen Ablauf zusammen und starten Sie die Präsentation. Mit der Esc-Taste beenden Sie sie wieder.
   alt: Auswahlfenster von Cantara mit drei Liedern im Ablauf
   button: Cantara hier starten
   note: Beim Start werden Daten von GitHub Pages geladen. Einige Funktionen gibt es nur im installierten Programm, darunter die Netzwerkübertragung und das Bearbeiten eigener Dateien.

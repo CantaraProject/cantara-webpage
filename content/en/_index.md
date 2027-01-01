@@ -46,7 +46,7 @@ features:
       With a Cantara server of your own, it reaches beyond the building. The server also looks after a church's shared song collection and the services it has planned. A shared presentation belongs to its running order there: team members open it and join with one click.
 live:
   title: Try Cantara in the browser
-  text: The browser version contains several hundred songs in the public domain and runs without installation. Put together a running order and start the presentation. It opens in a new tab.
+  text: The browser version contains several hundred songs in the public domain and runs without installation. Put together a running order and start the presentation. Press Esc to end it.
   alt: Cantara's selection window with three songs in the running order
   button: Start Cantara here
   note: Starting it loads data from GitHub Pages. Some features exist only in the installed program, among them presenting over the network and editing your own files.

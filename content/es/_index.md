@@ -46,7 +46,7 @@ features:
       Con un servidor de Cantara propio, esto llega más allá del edificio. El servidor también administra la colección común de canciones y los programas previstos de una iglesia. Allí, una presentación compartida pertenece a su programa: los colaboradores lo abren y se unen con un clic.
 live:
   title: "Pruebe Cantara en el navegador"
-  text: "La versión para el navegador contiene varios cientos de canciones de dominio público y funciona sin instalación. Prepare un programa e inicie la presentación, que se abrirá en una pestaña nueva."
+  text: "La versión para el navegador contiene varios cientos de canciones de dominio público y funciona sin instalación. Prepare un programa e inicie la presentación. Con la tecla Esc la termina."
   alt: "Ventana de selección de Cantara con tres canciones en el programa"
   button: "Iniciar Cantara aquí"
   note: "Al iniciarse se cargan datos de GitHub Pages. Algunas funciones solo existen en la aplicación instalada, entre ellas la transmisión por red y la edición de archivos propios."
