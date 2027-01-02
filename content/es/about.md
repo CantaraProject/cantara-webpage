@@ -10,6 +10,10 @@ A finales de 2015, Jan Martin Reckel publicó la versión 1.0 y la puso a dispos
 A partir de 2018, gracias a su uso en la SMD Chemnitz (un grupo cristiano de estudiantes en Alemania), Cantara se siguió desarrollando de forma constante, sobre todo por la colaboración de varios estudiantes de informática.
 Desde 2020, Cantara está disponible en GitHub y en varios repositorios en línea como Snap, Winget y Flathub. Así comenzó su difusión por todo el mundo. Hoy se sabe que utilizan la versión 2.0 iglesias de China, Chile, Estados Unidos, Ucrania, los Países Bajos y Alemania.
 
+{{< shot name="cantara2-chile" class="narrow" alt="Interior de una iglesia durante el culto: sobre el púlpito se proyecta en la pared una estrofa de un himno en español" >}}
+Cantara 2 durante un culto en una iglesia de Chile
+{{< /shot >}}
+
 Cantara 1 y 2 están escritos en Lazarus y Free Pascal. Aunque son proyectos y lenguajes de programación estupendos, tienen sus límites: la compatibilidad con teléfonos inteligentes y WebAssembly es difícil de implementar. Además, cada vez era más evidente que una representación basada en tecnología web ofrece muchas ventajas, sobre todo si se quería ampliar el programa con más posibilidades y formatos de presentación.
 
 {{< shot name="cantara2" alt="Cantara 2 durante una presentación: a la izquierda las canciones elegidas, en el centro las diapositivas y a la derecha la vista previa con «Amazing Grace»" >}}

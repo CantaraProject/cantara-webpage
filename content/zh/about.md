@@ -12,6 +12,10 @@ Cantara 的构想始于 2015 年，源自德国开姆尼茨的一个新教青年
 
 从 2020 年起，Cantara 在 GitHub 以及 Snap、Winget、Flathub 等多个在线软件仓库上提供，由此开始传播到世界各地。据我们所知，如今中国、智利、美国、乌克兰、荷兰和德国都有教会在使用 2.0 版。
 
+{{< shot name="cantara2-chile" class="narrow" alt="礼拜中的教堂内景：讲台上方的墙上投影着一段西班牙语诗歌" >}}
+Cantara 2 在智利一间教堂的礼拜中使用
+{{< /shot >}}
+
 Cantara 1 和 2 是用 Lazarus 和 Free Pascal 编写的。它们都是很棒的项目和编程语言，但也有局限：很难实现对智能手机和 WebAssembly 的支持。此外，基于网页技术的显示方式有许多优点，这一点也越来越明显，尤其是在要为软件增加更多显示方式和格式的时候。
 
 {{< shot name="cantara2" alt="Cantara 2 放映时的界面：左侧是已选诗歌，中间是幻灯片，右侧是《Amazing Grace》的预览" >}}

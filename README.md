@@ -53,7 +53,7 @@ A screenshot with an explanation of the red numbers:
 {{< /shot >}}
 ```
 
-The markers are part of the image. The home page and the examples use separate images without markers (`plain-…`). If Cantara's interface changes, the programs in [`tools/shots`](tools/shots/README.md) retake the images in all languages. If an image is missing in a language, the English one is shown. This now applies only to `share` (taken from the English demonstration video) and `cantara2` (Cantara 2 on the page `about.md`, taken from the previous website).
+The markers are part of the image. The home page and the examples use separate images without markers (`plain-…`). If Cantara's interface changes, the programs in [`tools/shots`](tools/shots/README.md) retake the images in all languages. If an image is missing in a language, the English one is shown. This now applies only to `share` (taken from the English demonstration video), `cantara2` (Cantara 2 on the page `about.md`, taken from the previous website) and `cantara2-chile` (photo of a church service on the same page).
 
 Names in italics such as `*Settings*` appear exactly like that in Cantara's interface. If a translation changes there, the handbook has to be updated as well.
 
