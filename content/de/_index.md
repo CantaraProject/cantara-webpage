@@ -66,6 +66,6 @@ closing:
 Herzlich willkommen auf dieser Webseite!
 
 Cantara ist eine Software zur umfassenden Unterstützung gottesdienstlicher Abläufe in christlichen Gemeinden. Ursprünglich in den [Versionen 1 und 2]({{% param "oldsite" %}}) als reine Liedpräsentationssoftware entwickelt, wird es weltweit in vielen Gemeinden und Hauskreisen eingesetzt.
-Mit Version 3 folgen umfassende Erweiterungen wie Noten- und Akkordanzeige, verschiedene Views und Präsentationsfreigaben, umfassende Eingangsformatunterstützung sowie kollaborative Zusammenarbeit mittels eines Servers.
+Mit Version 3 folgen umfangreiche Erweiterungen wie Noten- und Akkordanzeige, verschiedene Ansichten und Präsentationsfreigaben, vielseitige Eingangsformatunterstützung sowie kollaborative Zusammenarbeit mittels eines Servers.
 Cantara wird von Freiwilligen entwickelt, die es selbst im Gottesdienst einsetzen.
 Die Webseite enthält umfassende Ressourcen zur Installation, Einrichtung und Verwendung von Cantara. Wir wünschen beim Ausprobieren und Verwenden viel Freude und Gottes Segen!
